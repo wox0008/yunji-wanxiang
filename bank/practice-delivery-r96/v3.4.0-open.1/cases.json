@@ -1,0 +1,123 @@
+{
+  "cases": [
+    {
+      "schemaVersion": "WOX_QuestionBankCase_v1",
+      "caseId": "PERSON-POLITICS-JFK",
+      "episodeId": "public-person:JFK",
+      "subjectRef": "person:JFK",
+      "eventRef": "public-event:JFK:1960",
+      "informationCutoffUtc": "1960-01-01T00:00:00.000Z",
+      "cohort": "HISTORICAL",
+      "revision": {
+        "type": "NEW_DOMAIN",
+        "note": "已故公开人物；出生时间与公开事件均保留来源与评级。"
+      },
+      "domain": "PERSON",
+      "group": "POLITICS",
+      "topic": "政途",
+      "subject": {
+        "name": "John F. Kennedy",
+        "nameZh": "约翰·F·肯尼迪",
+        "gender": "男"
+      },
+      "birthData": {
+        "localDate": "1917-05-29",
+        "localTime": "15:00",
+        "place": "Brookline, Massachusetts, USA",
+        "lat": 42.333,
+        "lon": -71.117,
+        "tz": "America/New_York",
+        "utcOffset": "-05:00",
+        "instantUtc": "1917-05-29T20:00:00.000Z",
+        "url": "https://www.nps.gov/articles/000/kennedy-mantle-clock.htm",
+        "timeZoneNote": "肯尼迪出生于布鲁克莱恩。美国国家公园管理局依据其母亲回忆记为下午约三点。题盘以当地 15:00（标准时）作为固定练习输入；出生时刻近时辰界线。",
+        "precision": "APPROXIMATE_HOUR_MODEL_INPUT",
+        "dataSource": "NPS：家属回忆，约 15:00；图表是固定输入练习"
+      },
+      "askedAtUtc": "1960-01-01T00:00:00.000Z",
+      "cutoffUtc": "1960-01-01T00:00:00.000Z",
+      "targetWindow": {
+        "startUtc": "1960-01-01T00:00:00.000Z",
+        "endUtc": "1960-12-31T23:59:59.000Z"
+      },
+      "timezone": "UTC",
+      "originalQuestion": "该命主在 1960 年当选美国总统。",
+      "questionType": "PERSON_PUBLIC_EVENT_JUDGMENT",
+      "construction": {
+        "constructedQuestion": true,
+        "questionTimeRule": "EVENT_YEAR_START_00_00_UTC",
+        "placeConvention": "BIRTH_PLACE_FROM_ASTRO_DATABANK",
+        "note": "以事件发生年年初可见的本命/流年/行运盘作判断；不是当时真实发出的占问。",
+        "boundarySensitive": false
+      },
+      "eligibleMethods": [
+        "BAZI",
+        "ZIWEI",
+        "WESTERN"
+      ],
+      "nativeLayers": [
+        "target"
+      ],
+      "event": {
+        "year": 1960,
+        "answer": "YES",
+        "statement": "该命主在 1960 年当选美国总统。",
+        "sourceRef": "https://www.archives.gov/electoral-college/1960",
+        "note": null
+      },
+      "knownAtCutoff": [
+        "肯尼迪出生于布鲁克莱恩。美国国家公园管理局依据其母亲回忆记为下午约三点。题盘以当地 15:00（标准时）作为固定练习输入；出生时刻近时辰界线。",
+        "四柱：丁巳 乙巳 辛未 丙申；日主 辛；1960 流年 庚子。",
+        "紫微十二宫、流年四化与西占本命点/行运已排；各卡只给盘面，请按本卡要求读取。",
+        "待判断题：该命主在 1960 年当选美国总统。（1960 年内）。",
+        "结局在提问时点不可见；出生资料与事件来源分别记录。"
+      ],
+      "findings": [
+        "出生时间为家属回忆的约时，可能落在时辰边界两侧。"
+      ],
+      "evidence": {
+        "birthSource": {
+          "url": "https://www.nps.gov/articles/000/kennedy-mantle-clock.htm"
+        },
+        "eventSource": {
+          "url": "https://www.archives.gov/electoral-college/1960"
+        }
+      },
+      "label": {
+        "status": "RESOLVED",
+        "value": "YES",
+        "sourceRef": "https://www.archives.gov/electoral-college/1960",
+        "adjudicatedAtUtc": "2026-11-08T12:00:00.000Z",
+        "adjudicator": "practice-person-public-record-audit-20261108"
+      },
+      "labelBasis": "PUBLIC_RECORD_FACT",
+      "outcomeEvidence": {
+        "sourceType": "PUBLIC_RECORD",
+        "subject": "John F. Kennedy",
+        "eventYear": 1960,
+        "statement": "该命主在 1960 年当选美国总统。",
+        "answer": "YES",
+        "sourceUrl": "https://www.archives.gov/electoral-college/1960"
+      },
+      "caseIdentity": {
+        "schemaVersion": "WOX_CaseIdentity_v1",
+        "caseId": "PERSON-POLITICS-JFK",
+        "subjectRef": "person:JFK",
+        "eventRef": "public-event:JFK:1960",
+        "informationCutoffUtc": "1960-01-01T00:00:00.000Z",
+        "birthDataSha256": "6b8486b6038bccc34cad4c73835deec1accc677b8cac3775ed14bdc5d93c8c44",
+        "sourceClass": "PUBLIC_RECORD_APPROXIMATE_BIRTH_TIME",
+        "note": "稳定标识只用 caseId/subjectRef/eventRef；packVersion 单独记录，不参与同一性判断。"
+      },
+      "timeSemantics": {
+        "schemaVersion": "WOX_TimeSemantics_v1",
+        "askedAtUtc": "1960-01-01T00:00:00.000Z",
+        "targetYear": 1960,
+        "targetWindowStartUtc": "1960-01-01T00:00:00.000Z",
+        "targetWindowEndUtc": "1960-12-31T23:59:59.000Z",
+        "note": "人物题：判断时点为年初/信息截止；目标年份为事件年；事件截止为该年 12-31 23:59:59Z。"
+      },
+      "auditRevision": "R9.9.2-20261109"
+    }
+  ]
+}

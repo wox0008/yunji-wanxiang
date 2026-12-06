@@ -1,0 +1,110 @@
+{
+  "cases": [
+    {
+      "caseId": "WOX-OPEN-DEBT-01",
+      "episodeId": "public-event:WOX-OPEN-DEBT-01",
+      "subjectRef": "public-subject:WOX-OPEN-DEBT-01",
+      "eventRef": "public-event:WOX-OPEN-DEBT-01",
+      "informationCutoffUtc": "2025-06-21T02:00:00Z",
+      "domain": "DEBT",
+      "knownAtCutoff": [
+        "一审判决支付本金及逾期利息，2025 年 5 月终审维持。",
+        "只核这两案的本金到账，不计利息、迟延履行金或另案存款。"
+      ],
+      "cohort": "R",
+      "construction": {
+        "constructedQuestion": true,
+        "note": "历史资料切点用于练习；当前起盘不称历史原盘。"
+      },
+      "timeSemantics": {
+        "schemaVersion": "WOX_TimeSemantics_v1",
+        "askedAtUtc": "2025-06-21T02:00:00Z",
+        "judgmentAtUtc": "2025-06-21T02:00:00Z",
+        "windowStartUtc": "2025-06-21T02:00:00Z",
+        "windowEndUtc": "2025-07-21T15:59:59Z",
+        "eventDeadlineUtc": "2025-07-21T15:59:59Z",
+        "deadlineIsNotJudgmentAt": true
+      },
+      "questionType": "PUBLIC_RECORD_PRACTICE",
+      "subject": {
+        "nameZh": "科远智慧 · 本金回收"
+      },
+      "topic": "债务",
+      "targetWindow": {
+        "startUtc": "2025-06-21T02:00:00Z",
+        "endUtc": "2025-07-21T15:59:59Z"
+      },
+      "inputSources": []
+    },
+    {
+      "caseId": "WOX-OPEN-EQUITY-01",
+      "episodeId": "public-event:WOX-OPEN-EQUITY-01",
+      "subjectRef": "public-subject:WOX-OPEN-EQUITY-01",
+      "eventRef": "public-event:WOX-OPEN-EQUITY-01",
+      "informationCutoffUtc": "2012-05-18T14:00:00Z",
+      "domain": "EQUITY",
+      "knownAtCutoff": [
+        "约定比较的是开盘集合成交价。38 美元是题设基准，不代表已有配售、可成交或实际回款。"
+      ],
+      "cohort": "R",
+      "construction": {
+        "constructedQuestion": true,
+        "note": "历史资料切点用于练习；当前起盘不称历史原盘。"
+      },
+      "timeSemantics": {
+        "schemaVersion": "WOX_TimeSemantics_v1",
+        "askedAtUtc": "2012-05-18T14:00:00Z",
+        "judgmentAtUtc": "2012-05-18T14:00:00Z",
+        "windowStartUtc": "2012-05-18T14:00:00Z",
+        "windowEndUtc": "2012-05-18T20:00:00Z",
+        "eventDeadlineUtc": "2012-05-18T20:00:00Z",
+        "deadlineIsNotJudgmentAt": true
+      },
+      "questionType": "PUBLIC_RECORD_PRACTICE",
+      "subject": {
+        "nameZh": "Facebook · 上市首笔价格"
+      },
+      "topic": "股票",
+      "targetWindow": {
+        "startUtc": "2012-05-18T14:00:00Z",
+        "endUtc": "2012-05-18T20:00:00Z"
+      },
+      "inputSources": []
+    },
+    {
+      "caseId": "WOX-OPEN-MARKET-01",
+      "episodeId": "public-event:WOX-OPEN-MARKET-01",
+      "subjectRef": "public-subject:WOX-OPEN-MARKET-01",
+      "eventRef": "public-event:WOX-OPEN-MARKET-01",
+      "informationCutoffUtc": "2024-01-17T00:00:00Z",
+      "domain": "PREDICTION_MARKET",
+      "knownAtCutoff": [
+        "取题时点设为 2024 年 1 月。只核 NASA 年度记录，不按合约赔率、结算时间或投注收益计分。"
+      ],
+      "cohort": "R",
+      "construction": {
+        "constructedQuestion": true,
+        "note": "历史资料切点用于练习；当前起盘不称历史原盘。"
+      },
+      "timeSemantics": {
+        "schemaVersion": "WOX_TimeSemantics_v1",
+        "askedAtUtc": "2024-01-17T00:00:00Z",
+        "judgmentAtUtc": "2024-01-17T00:00:00Z",
+        "windowStartUtc": "2024-01-17T00:00:00Z",
+        "windowEndUtc": "2025-02-28T23:59:59Z",
+        "eventDeadlineUtc": "2025-02-28T23:59:59Z",
+        "deadlineIsNotJudgmentAt": true
+      },
+      "questionType": "PUBLIC_RECORD_PRACTICE",
+      "subject": {
+        "nameZh": "全球地表温度 · 预测市场题材"
+      },
+      "topic": "预测市场",
+      "targetWindow": {
+        "startUtc": "2024-01-17T00:00:00Z",
+        "endUtc": "2025-02-28T23:59:59Z"
+      },
+      "inputSources": []
+    }
+  ]
+}

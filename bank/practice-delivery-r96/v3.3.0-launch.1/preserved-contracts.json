@@ -1,0 +1,149 @@
+{
+  "parentVersion": "v3.2.2",
+  "parentManifestSha256": "bc38867b54cef0360738791ef6552366692f3ad8ccf24f4f1f8ebe913a60dd3a",
+  "contractKeys": [
+    "caseId",
+    "cardId",
+    "questionRevision",
+    "originalQuestion",
+    "practiceQuestion",
+    "knownAtCutoff",
+    "inputSources",
+    "practiceHint",
+    "target",
+    "questionIdentity",
+    "timeSemantics",
+    "label",
+    "labelBasis",
+    "outcomeEvidence",
+    "reference",
+    "terminalType",
+    "terminalOutcome",
+    "mode",
+    "condition",
+    "askedAtUtc",
+    "chartInput"
+  ],
+  "cards": [
+    {
+      "cardId": "TE-01::entry",
+      "contractSha256": "123b05b89fdb7c48f1812f41fb5ec7c786b46f8dc8a1dfefad74a82fee28ba2c"
+    },
+    {
+      "cardId": "TE-01::wealth",
+      "contractSha256": "cc55cdb6299ce6b56254d70058647a996e4d1fbadeabcdc358ffe69a8dd5d444"
+    },
+    {
+      "cardId": "TE-01::milestone",
+      "contractSha256": "6b173114cbbc2985e32403af3797df4fe34fb3977782f7539e06d95a1be2fa66"
+    },
+    {
+      "cardId": "TE-01::operations",
+      "contractSha256": "d1a9982beffcba3a12cf6b14a0b36567e09972774c17020cec2be35bb3e4d71b"
+    },
+    {
+      "cardId": "TE-01::exit_judgment",
+      "contractSha256": "4b84d955033646dade3418a2688741a403480c6d1cc0a234af5d4187edeb8020"
+    },
+    {
+      "cardId": "TE-02::entry",
+      "contractSha256": "efe1a8d6ee682a174c81f78c932ccf4b65d64f28b4b77ad9365e7547a1d76005"
+    },
+    {
+      "cardId": "TE-02::wealth",
+      "contractSha256": "846d4f6bdc5fb05e7b3031d27438f946c0f3dc86ed1d8d946e15d0e3c01fcc44"
+    },
+    {
+      "cardId": "TE-02::milestone",
+      "contractSha256": "f7410c566f3fe7c3df0d29a70bcd57ababf387ef889e56e8f3310259eff6556e"
+    },
+    {
+      "cardId": "TE-02::operations",
+      "contractSha256": "152ef0d8911e08775031df25a7363d89dc4a429ad843cd19325ec476cbbb4b90"
+    },
+    {
+      "cardId": "TE-02::exit_judgment",
+      "contractSha256": "e9c2e22ae2f069a78b4c841ac24704c4663f8a1b4fa8e1e3a879fb5ff2e55242"
+    },
+    {
+      "cardId": "TE-03::entry",
+      "contractSha256": "77db6174180e060ed4c890ffee780b8cd1aa9f5dea78983784041ecf906fefc0"
+    },
+    {
+      "cardId": "TE-03::wealth",
+      "contractSha256": "bb1ea6cae36ade18f6914037c6a19d7d7e04fbe066e99f20915dd7351251fae4"
+    },
+    {
+      "cardId": "TE-03::milestone",
+      "contractSha256": "4856736aca2520ff302a04aa205d05ae0d4ac071bafa3402e769e5a5104a7722"
+    },
+    {
+      "cardId": "TE-03::operations",
+      "contractSha256": "bef77206781aab95bf300b981317b42127d5dd7344c411b765bf998c9069942d"
+    },
+    {
+      "cardId": "TE-03::exit_judgment",
+      "contractSha256": "0d5ea979ecafaa297f11a3429f60c883fe4d71a5b05889a8b0167b36720fc250"
+    },
+    {
+      "cardId": "TE-04::entry",
+      "contractSha256": "fa40a66fed1619bf9e9f8cd3ede43911c21ca0cdabea36ce1511be74ef2ff10a"
+    },
+    {
+      "cardId": "TE-04::wealth",
+      "contractSha256": "1d1d203b058cc889d4484e321a2c3759c09ddfa856ee9aa6cda2a075d0400454"
+    },
+    {
+      "cardId": "TE-04::milestone",
+      "contractSha256": "41587a7fdd608c9220c480c7c3d6ff491f59bc373e7215eed34f70bad5eb3996"
+    },
+    {
+      "cardId": "TE-04::operations",
+      "contractSha256": "db75c78935e0254bb526f9ce04a1725a9a3b753cf7cd342e6a9d2a562afd8d94"
+    },
+    {
+      "cardId": "TE-04::exit_judgment",
+      "contractSha256": "693ee1061f68db9328b8568e85677121c3fc91b46ed5b2748376e2d3a414fe26"
+    },
+    {
+      "cardId": "TE-05::entry",
+      "contractSha256": "bdf2b86142d1481536d225bbb40a3cdc060155cfa6475af9fe1cb7f8b8aa727e"
+    },
+    {
+      "cardId": "TE-05::wealth",
+      "contractSha256": "b94be9af9d5fe63b39ab6f684433d719ad416ff820fa38e9f8ada55a44cbeb89"
+    },
+    {
+      "cardId": "TE-05::milestone",
+      "contractSha256": "2b8e57197924a091caf8ab78423156d43687b6edd3b48cb474416e325e56047a"
+    },
+    {
+      "cardId": "TE-05::operations",
+      "contractSha256": "c1182c438d69a83f079f8398989ea6f3bd72103685133731c93d53252cee278b"
+    },
+    {
+      "cardId": "TE-05::exit_judgment",
+      "contractSha256": "f4eeea996e9d0b3f5f336af40afb3a6e635cadf2d59433fe11b62c0cc2e75122"
+    },
+    {
+      "cardId": "TE-06::entry",
+      "contractSha256": "897f92a160a0e99b523eceb27dc27b29cb14d51a3cd3cec172b69e74f518762d"
+    },
+    {
+      "cardId": "TE-06::wealth",
+      "contractSha256": "c2f7fa3e2fd4e529071cb850b03ec7205f5e177b41c771076f75ae5e2865087e"
+    },
+    {
+      "cardId": "TE-06::milestone",
+      "contractSha256": "79714833d77b5112aa6fe93a65885955032d071b2e31fad3e42b9add4f7451cf"
+    },
+    {
+      "cardId": "TE-06::operations",
+      "contractSha256": "a051baf33d72f0c0a57f854f1bd412d08d5fad9400bd3ac23ef1cc370c1a9477"
+    },
+    {
+      "cardId": "TE-06::exit_judgment",
+      "contractSha256": "af2fa73f3d67a7b6484f9d1f9a51c5980843112e001948a032e804dd55ac9f8d"
+    }
+  ]
+}

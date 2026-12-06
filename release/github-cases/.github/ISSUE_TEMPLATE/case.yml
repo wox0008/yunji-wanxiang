@@ -1,0 +1,32 @@
+name: 案例校勘
+description: 从一题、一条出处或一处口径分歧开始
+body:
+  - type: markdown
+    attributes:
+      value: "请只提供公开或脱敏信息，不上传私人案卷、完整出生资料、签名、账号或备份。"
+  - type: input
+    id: question
+    attributes:
+      label: 题号与题包版本
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: 原表述、建议修改与影响
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: 可核对来源与具体位置
+      description: 说明出处如何支持目标、单位、日期和判断条件。
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: 公开范围
+      options:
+        - label: 我确认此反馈未包含私人信息或未经授权的原文附件。
+          required: true

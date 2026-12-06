@@ -1,0 +1,47 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {fileURLToPath,pathToFileURL} from 'node:url';
+const root=process.env.YUNJI_AUDIT_ROOT||fileURLToPath(new URL('../',import.meta.url));
+if(!process.env.YUNJI_BROWSER_HELPER||!process.env.WOX_TASK_RUN_DIR)throw Error('External scratch launcher and browser helper required');
+const helper=fs.readFileSync(process.env.YUNJI_BROWSER_HELPER,'utf8')
+ .replace(/^const root='[^'\n]+';$/m,()=> 'const root='+JSON.stringify(root)+';')
+ .replace(/^import (\{connect,sleep\}) from '([^'\n]+)';$/m,(_,n,s)=>'import '+n+' from '+JSON.stringify(pathToFileURL(s).href)+';');
+const {runAudit}=await import('data:text/javascript;base64,'+Buffer.from(helper).toString('base64'));
+const j=JSON.stringify;
+await runAudit(async({client,url,js,wait,route,store,button,set,check,screenshot,report,run})=>{
+ report.scope='BANK_METHOD_SOURCE_SEALED_SYNTHETIC_TEACHING_JUDGMENT';
+ const click=async selector=>js('(()=>{const x=document.querySelector('+j(selector)+');if(!x||x.disabled)throw Error("Missing audit target");x.click();})()');
+ await js('go({name:"chartpresets"})');await route('chartpresets');await set('chart-preset-name','合成题库来源');await set('preset-source-name','参读法');await set('preset-source-sourceText','合成公开来源');await set('preset-source-lineage','PRIVATE_BANK_LINEAGE');await click('[data-preset-save]');const preset=(await store()).chartPresets[0];
+ await client.navigate(new URL('intro/example.html',url).href);await wait('document.readyState==="complete"');
+ await click('a.primary[href*="entry=technology"]');await wait('typeof bankPackInfo==="function"&&bankPackInfo().status==="ready"');await route('bank');
+ await click('[data-ui-click="bankAction(\'start\',\'TE-01::exit_judgment\')"]');await route('bankflow');
+ await button('下一步：选法看盘');await button('梅花');
+ await wait('Object.values(JSON.parse(localStorage.getItem("xiaowo-practice-app-r9")).bankDrafts["TE-01::exit_judgment"].charts).some(c=>!!c.hash)');
+ await button('进入判断');
+ const d=(await store()).bankDrafts['TE-01::exit_judgment'];const key=d.selectedMethods[0];
+ check('当前梅花实际生成，示范参阅仍为复盘',d.knownCase&&d.attemptType==='REVIEW'&&key.includes('MEIHUA')&&!!d.charts[key].hash);
+ await js('document.getElementById('+j('bank-method-source-')+'+'+j(key)+').closest("details").open=true');await set('bank-method-source-'+key,preset.id);
+ check('题库选法来源落到当前草稿',(await store()).bankDrafts['TE-01::exit_judgment'].methodSources[key].details.name==='参读法');
+ await click('[data-ui-click="bankAction(\'methodValue\',\''+key+'|YES\')"]');
+ await set('basis-'+key,'教学回归，已知 Google 的公开结局，仅检查复盘封存与计分归类，不作为预测或断法依据。');
+ await button('封存判断并揭晓');
+ await wait('JSON.parse(localStorage.getItem("xiaowo-practice-app-r9")).bankRecords.some(r=>r.cardId==="TE-01::exit_judgment"&&!!r.labelAtReveal)');
+ const row=(await store()).bankRecords.find(r=>r.cardId==='TE-01::exit_judgment');
+ check('题库来源与独断同时封存',row.sealVersion===3&&row.methodSources[key].details.name==='参读法'&&row.methodJudgments[0].methodSource.details.lineage==='PRIVATE_BANK_LINEAGE');
+ check('浏览器验算题库指纹有效',await js('(async()=>{const m=await import(new URL("./core/record-integrity.mjs",location.href).href);const r=JSON.parse(localStorage.getItem("xiaowo-practice-app-r9")).bankRecords.find(x=>x.cardId==="TE-01::exit_judgment");return await m.verifyBankSeal(r)==="VERIFIED";})()'));
+ check('科技题封存及揭晓后明确按复盘保存',row.knownCase===true&&row.attemptType==='REVIEW'&&!!row.sealHash);
+ check('封存答题批次也为复盘，不混入首答',row.sealedBatch.answers.length>0&&row.sealedBatch.answers.every(a=>a.attemptType==='REVIEW'));
+ report.recordSummary={recordId:row.recordId,attemptType:row.attemptType,knownCase:row.knownCase,sealedAnswers:row.sealedBatch.answers.map(a=>({cardId:a.cardId,attemptType:a.attemptType})),synthetic:true};
+ fs.writeFileSync(path.join(run,'output','synthetic-sealed-bank.json'),j(row));
+ await screenshot('known-google-sealed');
+ await js('go({name:"score"})');await route('score');
+ await click('details.score-breakdown>summary');
+ await wait('document.querySelector("details.score-breakdown").open===true');
+ await click('details.score-tech>summary');
+ await wait('document.querySelector("details.score-tech").open===true');
+ report.scoreText=await js('document.body.innerText');
+ check('实际成绩明细将此案列入股权投资复盘栏',report.scoreText.includes('股权投资判断（复盘）')&&!report.scoreText.includes('股权投资判断（首次）'));
+ check('实际成绩分母为首答0条、复习1条、独立案例0个',report.scoreText.includes('首次独立作答 0 条')&&report.scoreText.includes('复习 1 条')&&report.scoreText.includes('当前分栏独立案例 0 个'));
+ await screenshot('known-google-score');
+ report.runtimeErrors=client.errors();check('没有脚本运行错误',report.runtimeErrors.length===0);
+});

@@ -1,0 +1,33 @@
+# Local secrets and formal signing
+build/private/
+*.pem
+*.key
+*.p12
+.env
+.env.*
+!.env.example
+
+# Internal history, evidence, exports and records
+professional-receipt/
+reports/
+.worktrees/
+backups/
+*.sqlite
+*.sqlite3
+*.db
+*.zip
+*.log
+.DS_Store
+
+# Generated dependencies and temporary work
+node_modules/
+coverage/
+dist/
+.cache/
+
+# User exports and private permission records
+*卦例本*.json
+*加密备份*.json
+*案笺*.json
+private/
+permissions-private/

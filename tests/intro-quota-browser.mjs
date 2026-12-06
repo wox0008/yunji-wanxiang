@@ -1,0 +1,40 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {fileURLToPath,pathToFileURL} from 'node:url';
+const root=process.env.YUNJI_AUDIT_ROOT||fileURLToPath(new URL('../',import.meta.url));
+if(!process.env.YUNJI_BROWSER_HELPER||!process.env.WOX_TASK_RUN_DIR)throw Error('External scratch launcher and browser helper required');
+const helper=fs.readFileSync(process.env.YUNJI_BROWSER_HELPER,'utf8')
+ .replace(/^const root='[^'\n]+';$/m,()=> 'const root='+JSON.stringify(root)+';')
+ .replace(/^import (\{connect,sleep\}) from '([^'\n]+)';$/m,(_,n,s)=>'import '+n+' from '+JSON.stringify(pathToFileURL(s).href)+';');
+const {runAudit}=await import('data:text/javascript;base64,'+Buffer.from(helper).toString('base64'));
+const j=JSON.stringify;
+await runAudit(async({client,url,js,wait,route,store,check,finding,screenshot,report})=>{
+ report.scope='STORAGE_FAILURE_RECOVERY_AFTER_LOCAL_REPAIR';
+ const click=async selector=>js('(()=>{const x=document.querySelector('+j(selector)+');if(!x||x.disabled)throw Error("Missing target");x.click();})()');
+ const quotaScript=await client.send('Page.addScriptToEvaluateOnNewDocument',{source:`(()=>{const original=Storage.prototype.setItem;Storage.prototype.setItem=function(key,value){if(key==='xiaowo-practice-app-r9'||key==='xiaowo-intro-exposure-v1')throw new DOMException('Synthetic quota for local residual audit','QuotaExceededError');return original.call(this,key,value);};})();`});
+ await client.navigate(new URL('intro/example.html',url).href);await wait('document.readyState==="complete"');
+ report.exampleSeen=await js('({title:document.title,body:document.body.innerText.slice(0,2500),marker:localStorage.getItem("xiaowo-intro-exposure-v1")})');
+ check('示范页确实显示公开结局',report.exampleSeen.body.includes('IPO')&&report.exampleSeen.body.includes('2004'));
+ check('模拟存储失败未写入参阅标记',report.exampleSeen.marker===null);
+ await click('a.primary[href*="entry=technology"]');
+ await wait('typeof bankPackInfo==="function"&&bankPackInfo().status==="ready"');await route('bank');
+ report.failureState=await js('({url:location.href,notice:document.getElementById("book-save-notice")?.innerText,stored:JSON.parse(localStorage.getItem("xiaowo-practice-app-r9")||"{}").bankMeta?.introExposures||[],marker:localStorage.getItem("xiaowo-intro-exposure-v1")})');
+ check('页面提示保存失败',report.failureState.notice.includes('保存失败'));
+ check('未写入时保留 URL 参阅恢复信息',new URL(report.failureState.url).searchParams.get('demo')==='google-ipo');
+ await screenshot('quota-before-reload');
+ await client.send('Page.removeScriptToEvaluateOnNewDocument',{identifier:quotaScript.identifier});
+ const previousDocument=await js('performance.timeOrigin');await client.send('Page.reload');await wait('performance.timeOrigin!=='+previousDocument+'&&typeof bankPackInfo==="function"&&bankPackInfo().status==="ready"&&document.querySelectorAll(".bank-case").length>0');await route('bank');
+ await click('[data-ui-click="bankAction(\'start\',\'TE-01::exit_judgment\')"]');await route('bankflow');
+ const after=(await store()).bankDrafts['TE-01::exit_judgment'];
+ report.recoveredDraft={knownCase:after.knownCase,attemptType:after.attemptType};
+ await screenshot('quota-recovered-draft');
+ check('保存恢复后仍为复盘',after.attemptType==='REVIEW'&&after.knownCase);
+ check('成功写入后才消费临时参数',await js('!new URL(location.href).searchParams.has(\"demo\")'));
+ await client.navigate(new URL('intro/example.html',url).href);await wait('document.readyState==="complete"');
+ await click('a.primary[href*="entry=technology"]');await wait('typeof bankPackInfo==="function"&&bankPackInfo().status==="ready"');await route('bank');
+ await click('[data-ui-click="bankAction(\'start\',\'TE-01::exit_judgment\')"]');await route('bankflow');
+ const normal=(await store()).bankDrafts['TE-01::exit_judgment'];
+ check('可写情况下参阅后同一旧稿归复盘',normal.knownCase&&normal.attemptType==='REVIEW');
+ report.expectedInjectedStorageFailure=true;
+ report.predictionEvidence=false;
+});

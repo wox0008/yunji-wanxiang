@@ -1,0 +1,572 @@
+{
+  "packId": "PBL-PRACTICE-TECH-EQUITY",
+  "version": "v3.3.0-launch.1",
+  "generatedAtUtc": "2026-11-10T19:36:07.416Z",
+  "revision": "PRACTICE-TECH-EQUITY-LAUNCH-20261111",
+  "schemaVersion": "WOX_PracticeCases_v1",
+  "uniqueCaseCount": 10,
+  "cases": [
+    {
+      "caseId": "TE-01",
+      "episodeId": "tech-equity:TE-01",
+      "subjectRef": "issuer:tech-equity:TE-01",
+      "eventRef": "public:tech-equity-exit:TE-01",
+      "informationCutoffUtc": "1999-06-08T00:00:00.000Z",
+      "cutoffDate": "1999-06-08",
+      "cutoffPrecision": "DATE",
+      "cohort": "R",
+      "domain": "TECH_EQUITY",
+      "questionType": "TECH_EQUITY_EXIT",
+      "subject": {
+        "name": "Google",
+        "nameZh": "Google"
+      },
+      "topic": "TECH_EQUITY",
+      "industry": "互联网搜索",
+      "investmentStage": "PRE_IPO_EQUITY",
+      "investment": {
+        "instrument": "私募股权",
+        "disclosedAmount": 25000000,
+        "currency": "USD"
+      },
+      "targetWindow": {
+        "startDate": "1999-06-08",
+        "endDate": "2005-06-08"
+      },
+      "timeSemantics": {
+        "schemaVersion": "WOX_TimeSemantics_v1",
+        "askedAtUtc": null,
+        "judgmentAtUtc": null,
+        "judgmentDate": "1999-06-08",
+        "windowStartUtc": null,
+        "windowEndUtc": null,
+        "eventDeadlineUtc": null,
+        "targetEndDate": "2005-06-08",
+        "deadlineBasis": "DATE_ONLY_END",
+        "deadlineIsNotJudgmentAt": true
+      },
+      "inputSources": [
+        {
+          "publishedDate": "1999-06-07",
+          "url": "https://googlepress.blogspot.com/1999/06/google-receives-25-million-in-equity.html"
+        }
+      ],
+      "sourceCaseId": "TE-01",
+      "provenance": {
+        "origin": "PROJECT_ORIGINAL",
+        "author": "WOX",
+        "questionLicense": "CC-BY-SA-4.0",
+        "backgroundHandling": "INDEPENDENT_FACTUAL_SUMMARY_WITH_LINKS",
+        "upstreamArticlesRedistributed": false,
+        "parentPackVersion": "v3.2.2"
+      }
+    },
+    {
+      "caseId": "TE-02",
+      "episodeId": "tech-equity:TE-02",
+      "subjectRef": "issuer:tech-equity:TE-02",
+      "eventRef": "public:tech-equity-exit:TE-02",
+      "informationCutoffUtc": "2022-01-06T00:00:00.000Z",
+      "cutoffDate": "2022-01-06",
+      "cutoffPrecision": "DATE",
+      "cohort": "R",
+      "domain": "TECH_EQUITY",
+      "questionType": "TECH_EQUITY_EXIT",
+      "subject": {
+        "name": "Virgin Orbit",
+        "nameZh": "Virgin Orbit"
+      },
+      "topic": "TECH_EQUITY",
+      "industry": "商业航天",
+      "investmentStage": "DE_SPAC_PIPE",
+      "investment": {
+        "instrument": "SPAC 合并配套普通股 PIPE",
+        "disclosedAmount": null,
+        "currency": "USD"
+      },
+      "targetWindow": {
+        "startDate": "2022-01-06",
+        "endDate": "2028-01-06"
+      },
+      "timeSemantics": {
+        "schemaVersion": "WOX_TimeSemantics_v1",
+        "askedAtUtc": null,
+        "judgmentAtUtc": null,
+        "judgmentDate": "2022-01-06",
+        "windowStartUtc": null,
+        "windowEndUtc": null,
+        "eventDeadlineUtc": null,
+        "targetEndDate": "2028-01-06",
+        "deadlineBasis": "DATE_ONLY_END",
+        "deadlineIsNotJudgmentAt": true
+      },
+      "inputSources": [
+        {
+          "publishedDate": "2022-01-05",
+          "url": "https://www.sec.gov/Archives/edgar/data/1843388/000121390022000703/ea153398-8k_virginorbit.htm"
+        }
+      ],
+      "sourceCaseId": "TE-02",
+      "provenance": {
+        "origin": "PROJECT_ORIGINAL",
+        "author": "WOX",
+        "questionLicense": "CC-BY-SA-4.0",
+        "backgroundHandling": "INDEPENDENT_FACTUAL_SUMMARY_WITH_LINKS",
+        "upstreamArticlesRedistributed": false,
+        "parentPackVersion": "v3.2.2"
+      }
+    },
+    {
+      "caseId": "TE-03",
+      "episodeId": "tech-equity:TE-03",
+      "subjectRef": "issuer:tech-equity:TE-03",
+      "eventRef": "public:tech-equity-exit:TE-03",
+      "informationCutoffUtc": "2011-01-22T00:00:00.000Z",
+      "cutoffDate": "2011-01-22",
+      "cutoffPrecision": "DATE",
+      "cohort": "R",
+      "domain": "TECH_EQUITY",
+      "questionType": "TECH_EQUITY_EXIT",
+      "subject": {
+        "name": "Facebook",
+        "nameZh": "Facebook"
+      },
+      "topic": "TECH_EQUITY",
+      "industry": "社交网络",
+      "investmentStage": "PRE_IPO_EQUITY",
+      "investment": {
+        "instrument": "私募股权，两部分合计",
+        "disclosedAmount": 1500000000,
+        "currency": "USD"
+      },
+      "targetWindow": {
+        "startDate": "2011-01-22",
+        "endDate": "2017-01-22"
+      },
+      "timeSemantics": {
+        "schemaVersion": "WOX_TimeSemantics_v1",
+        "askedAtUtc": null,
+        "judgmentAtUtc": null,
+        "judgmentDate": "2011-01-22",
+        "windowStartUtc": null,
+        "windowEndUtc": null,
+        "eventDeadlineUtc": null,
+        "targetEndDate": "2017-01-22",
+        "deadlineBasis": "DATE_ONLY_END",
+        "deadlineIsNotJudgmentAt": true
+      },
+      "inputSources": [
+        {
+          "publishedDate": "2011-01-21",
+          "url": "https://about.fb.com/news/2011/01/facebook-raises-1-5-billion/"
+        }
+      ],
+      "sourceCaseId": "TE-03",
+      "provenance": {
+        "origin": "PROJECT_ORIGINAL",
+        "author": "WOX",
+        "questionLicense": "CC-BY-SA-4.0",
+        "backgroundHandling": "INDEPENDENT_FACTUAL_SUMMARY_WITH_LINKS",
+        "upstreamArticlesRedistributed": false,
+        "parentPackVersion": "v3.2.2"
+      }
+    },
+    {
+      "caseId": "TE-04",
+      "episodeId": "tech-equity:TE-04",
+      "subjectRef": "issuer:tech-equity:TE-04",
+      "eventRef": "public:tech-equity-exit:TE-04",
+      "informationCutoffUtc": "2009-12-19T00:00:00.000Z",
+      "cutoffDate": "2009-12-19",
+      "cutoffPrecision": "DATE",
+      "cohort": "R",
+      "domain": "TECH_EQUITY",
+      "questionType": "TECH_EQUITY_EXIT",
+      "subject": {
+        "name": "Solyndra",
+        "nameZh": "Solyndra"
+      },
+      "topic": "TECH_EQUITY",
+      "industry": "薄膜光伏",
+      "investmentStage": "PRE_IPO_EQUITY",
+      "investment": {
+        "instrument": "F 轮可转换优先股",
+        "disclosedAmount": 286000000,
+        "currency": "USD"
+      },
+      "targetWindow": {
+        "startDate": "2009-12-19",
+        "endDate": "2015-12-19"
+      },
+      "timeSemantics": {
+        "schemaVersion": "WOX_TimeSemantics_v1",
+        "askedAtUtc": null,
+        "judgmentAtUtc": null,
+        "judgmentDate": "2009-12-19",
+        "windowStartUtc": null,
+        "windowEndUtc": null,
+        "eventDeadlineUtc": null,
+        "targetEndDate": "2015-12-19",
+        "deadlineBasis": "DATE_ONLY_END",
+        "deadlineIsNotJudgmentAt": true
+      },
+      "inputSources": [
+        {
+          "publishedDate": "2009-12-18",
+          "url": "https://www.sec.gov/Archives/edgar/data/1443115/000119312509255919/ds1.htm"
+        }
+      ],
+      "sourceCaseId": "TE-04",
+      "provenance": {
+        "origin": "PROJECT_ORIGINAL",
+        "author": "WOX",
+        "questionLicense": "CC-BY-SA-4.0",
+        "backgroundHandling": "INDEPENDENT_FACTUAL_SUMMARY_WITH_LINKS",
+        "upstreamArticlesRedistributed": false,
+        "parentPackVersion": "v3.2.2"
+      }
+    },
+    {
+      "caseId": "TE-05",
+      "episodeId": "tech-equity:TE-05",
+      "subjectRef": "issuer:tech-equity:TE-05",
+      "eventRef": "public:tech-equity-exit:TE-05",
+      "informationCutoffUtc": "2021-01-20T00:00:00.000Z",
+      "cutoffDate": "2021-01-20",
+      "cutoffPrecision": "DATE",
+      "cohort": "R",
+      "domain": "TECH_EQUITY",
+      "questionType": "TECH_EQUITY_EXIT",
+      "subject": {
+        "name": "Rivian",
+        "nameZh": "Rivian"
+      },
+      "topic": "TECH_EQUITY",
+      "industry": "电动汽车",
+      "investmentStage": "PRE_IPO_EQUITY",
+      "investment": {
+        "instrument": "私募股权。具体股类见复盘证据",
+        "disclosedAmount": 2650000000,
+        "currency": "USD"
+      },
+      "targetWindow": {
+        "startDate": "2021-01-20",
+        "endDate": "2027-01-20"
+      },
+      "timeSemantics": {
+        "schemaVersion": "WOX_TimeSemantics_v1",
+        "askedAtUtc": null,
+        "judgmentAtUtc": null,
+        "judgmentDate": "2021-01-20",
+        "windowStartUtc": null,
+        "windowEndUtc": null,
+        "eventDeadlineUtc": null,
+        "targetEndDate": "2027-01-20",
+        "deadlineBasis": "DATE_ONLY_END",
+        "deadlineIsNotJudgmentAt": true
+      },
+      "inputSources": [
+        {
+          "publishedDate": "2021-01-19",
+          "url": "https://www.paulweiss.com/insights/client-news/d1-capital-invests-in-rivian-automotive"
+        }
+      ],
+      "sourceCaseId": "TE-05",
+      "provenance": {
+        "origin": "PROJECT_ORIGINAL",
+        "author": "WOX",
+        "questionLicense": "CC-BY-SA-4.0",
+        "backgroundHandling": "INDEPENDENT_FACTUAL_SUMMARY_WITH_LINKS",
+        "upstreamArticlesRedistributed": false,
+        "parentPackVersion": "v3.2.2"
+      }
+    },
+    {
+      "caseId": "TE-06",
+      "episodeId": "tech-equity:TE-06",
+      "subjectRef": "issuer:tech-equity:TE-06",
+      "eventRef": "public:tech-equity-exit:TE-06",
+      "informationCutoffUtc": "2000-06-21T00:00:00.000Z",
+      "cutoffDate": "2000-06-21",
+      "cutoffPrecision": "DATE",
+      "cohort": "R",
+      "domain": "TECH_EQUITY",
+      "questionType": "TECH_EQUITY_EXIT",
+      "subject": {
+        "name": "eToys",
+        "nameZh": "eToys"
+      },
+      "topic": "TECH_EQUITY",
+      "industry": "互联网零售",
+      "investmentStage": "POST_IPO_PRIVATE_PLACEMENT",
+      "investment": {
+        "instrument": "上市后可转换优先股私募",
+        "disclosedAmount": 100000000,
+        "currency": "USD"
+      },
+      "targetWindow": {
+        "startDate": "2000-06-21",
+        "endDate": "2006-06-21"
+      },
+      "timeSemantics": {
+        "schemaVersion": "WOX_TimeSemantics_v1",
+        "askedAtUtc": null,
+        "judgmentAtUtc": null,
+        "judgmentDate": "2000-06-21",
+        "windowStartUtc": null,
+        "windowEndUtc": null,
+        "eventDeadlineUtc": null,
+        "targetEndDate": "2006-06-21",
+        "deadlineBasis": "DATE_ONLY_END",
+        "deadlineIsNotJudgmentAt": true
+      },
+      "inputSources": [
+        {
+          "publishedDate": "2000-06-13",
+          "url": "https://www.sec.gov/Archives/edgar/data/1052245/000091205700028341/ex-99_1.txt"
+        }
+      ],
+      "sourceCaseId": "TE-06",
+      "provenance": {
+        "origin": "PROJECT_ORIGINAL",
+        "author": "WOX",
+        "questionLicense": "CC-BY-SA-4.0",
+        "backgroundHandling": "INDEPENDENT_FACTUAL_SUMMARY_WITH_LINKS",
+        "upstreamArticlesRedistributed": false,
+        "parentPackVersion": "v3.2.2"
+      }
+    },
+    {
+      "caseId": "TE-LAUNCH-AMAZON",
+      "episodeId": "tech-equity:TE-LAUNCH-AMAZON",
+      "subjectRef": "issuer:tech-equity:TE-LAUNCH-AMAZON",
+      "eventRef": "public:tech-equity-exit:TE-LAUNCH-AMAZON",
+      "informationCutoffUtc": "1997-03-25T00:00:00.000Z",
+      "cutoffDate": "1997-03-25",
+      "cutoffPrecision": "DATE",
+      "cohort": "R",
+      "domain": "TECH_EQUITY",
+      "questionType": "TECH_EQUITY_EXIT",
+      "subject": {
+        "name": "Amazon",
+        "nameZh": "Amazon"
+      },
+      "topic": "TECH_EQUITY",
+      "industry": "网上零售",
+      "investmentStage": "IPO_APPLICATION",
+      "investment": {
+        "instrument": "假定取得股权报价",
+        "disclosedAmount": null,
+        "currency": "USD"
+      },
+      "targetWindow": {
+        "startDate": "1997-03-25",
+        "endDate": "1999-12-31"
+      },
+      "timeSemantics": {
+        "schemaVersion": "WOX_TimeSemantics_v1",
+        "askedAtUtc": null,
+        "judgmentAtUtc": null,
+        "judgmentDate": "1997-03-25",
+        "windowStartUtc": null,
+        "windowEndUtc": null,
+        "eventDeadlineUtc": null,
+        "targetEndDate": "1999-12-31",
+        "deadlineBasis": "DATE_ONLY_END",
+        "deadlineIsNotJudgmentAt": true
+      },
+      "inputSources": [
+        {
+          "url": "https://press.aboutamazon.com/1997/3/amazon-com-files-for-initial-public-offering",
+          "publishedDate": "1997-03-24",
+          "title": "Amazon 首次发行申请公告",
+          "locator": "公司公告正文首段",
+          "sourceKind": "ISSUER_PRIMARY_DISCLOSURE"
+        }
+      ],
+      "sourceCaseId": "TE-LAUNCH-AMAZON",
+      "provenance": {
+        "origin": "PROJECT_ORIGINAL",
+        "author": "WOX",
+        "questionLicense": "CC-BY-SA-4.0",
+        "backgroundHandling": "INDEPENDENT_FACTUAL_SUMMARY_WITH_LINKS",
+        "upstreamArticlesRedistributed": false,
+        "parentPackVersion": null
+      }
+    },
+    {
+      "caseId": "TE-LAUNCH-NETFLIX",
+      "episodeId": "tech-equity:TE-LAUNCH-NETFLIX",
+      "subjectRef": "issuer:tech-equity:TE-LAUNCH-NETFLIX",
+      "eventRef": "public:tech-equity-exit:TE-LAUNCH-NETFLIX",
+      "informationCutoffUtc": "2002-03-07T00:00:00.000Z",
+      "cutoffDate": "2002-03-07",
+      "cutoffPrecision": "DATE",
+      "cohort": "R",
+      "domain": "TECH_EQUITY",
+      "questionType": "TECH_EQUITY_EXIT",
+      "subject": {
+        "name": "Netflix",
+        "nameZh": "Netflix"
+      },
+      "topic": "TECH_EQUITY",
+      "industry": "DVD 订阅租赁",
+      "investmentStage": "IPO_APPLICATION",
+      "investment": {
+        "instrument": "假定取得股权报价",
+        "disclosedAmount": null,
+        "currency": "USD"
+      },
+      "targetWindow": {
+        "startDate": "2002-03-07",
+        "endDate": "2003-12-31"
+      },
+      "timeSemantics": {
+        "schemaVersion": "WOX_TimeSemantics_v1",
+        "askedAtUtc": null,
+        "judgmentAtUtc": null,
+        "judgmentDate": "2002-03-07",
+        "windowStartUtc": null,
+        "windowEndUtc": null,
+        "eventDeadlineUtc": null,
+        "targetEndDate": "2003-12-31",
+        "deadlineBasis": "DATE_ONLY_END",
+        "deadlineIsNotJudgmentAt": true
+      },
+      "inputSources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1065280/000101287002001044/ds1.txt",
+          "publishedDate": "2002-03-06",
+          "title": "Netflix S-1 发行申请",
+          "locator": "申报封面及 Business；SEC 原始申报文本",
+          "sourceKind": "SEC_PRIMARY_FILING"
+        }
+      ],
+      "sourceCaseId": "TE-LAUNCH-NETFLIX",
+      "provenance": {
+        "origin": "PROJECT_ORIGINAL",
+        "author": "WOX",
+        "questionLicense": "CC-BY-SA-4.0",
+        "backgroundHandling": "INDEPENDENT_FACTUAL_SUMMARY_WITH_LINKS",
+        "upstreamArticlesRedistributed": false,
+        "parentPackVersion": null
+      }
+    },
+    {
+      "caseId": "TE-LAUNCH-TESLA",
+      "episodeId": "tech-equity:TE-LAUNCH-TESLA",
+      "subjectRef": "issuer:tech-equity:TE-LAUNCH-TESLA",
+      "eventRef": "public:tech-equity-exit:TE-LAUNCH-TESLA",
+      "informationCutoffUtc": "2010-01-30T00:00:00.000Z",
+      "cutoffDate": "2010-01-30",
+      "cutoffPrecision": "DATE",
+      "cohort": "R",
+      "domain": "TECH_EQUITY",
+      "questionType": "TECH_EQUITY_EXIT",
+      "subject": {
+        "name": "Tesla",
+        "nameZh": "Tesla"
+      },
+      "topic": "TECH_EQUITY",
+      "industry": "电动汽车",
+      "investmentStage": "IPO_APPLICATION",
+      "investment": {
+        "instrument": "假定取得股权报价",
+        "disclosedAmount": null,
+        "currency": "USD"
+      },
+      "targetWindow": {
+        "startDate": "2010-01-30",
+        "endDate": "2012-12-31"
+      },
+      "timeSemantics": {
+        "schemaVersion": "WOX_TimeSemantics_v1",
+        "askedAtUtc": null,
+        "judgmentAtUtc": null,
+        "judgmentDate": "2010-01-30",
+        "windowStartUtc": null,
+        "windowEndUtc": null,
+        "eventDeadlineUtc": null,
+        "targetEndDate": "2012-12-31",
+        "deadlineBasis": "DATE_ONLY_END",
+        "deadlineIsNotJudgmentAt": true
+      },
+      "inputSources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000119312510017054/0001193125-10-017054-index.htm",
+          "publishedDate": "2010-01-29",
+          "title": "Tesla S-1 首次申报索引",
+          "locator": "Filing Date 2010-01-29；原始 S-1 的 Business 部分",
+          "sourceKind": "SEC_PRIMARY_FILING"
+        }
+      ],
+      "sourceCaseId": "TE-LAUNCH-TESLA",
+      "provenance": {
+        "origin": "PROJECT_ORIGINAL",
+        "author": "WOX",
+        "questionLicense": "CC-BY-SA-4.0",
+        "backgroundHandling": "INDEPENDENT_FACTUAL_SUMMARY_WITH_LINKS",
+        "upstreamArticlesRedistributed": false,
+        "parentPackVersion": null
+      }
+    },
+    {
+      "caseId": "TE-LAUNCH-NVIDIA",
+      "episodeId": "tech-equity:TE-LAUNCH-NVIDIA",
+      "subjectRef": "issuer:tech-equity:TE-LAUNCH-NVIDIA",
+      "eventRef": "public:tech-equity-exit:TE-LAUNCH-NVIDIA",
+      "informationCutoffUtc": "1998-03-07T00:00:00.000Z",
+      "cutoffDate": "1998-03-07",
+      "cutoffPrecision": "DATE",
+      "cohort": "R",
+      "domain": "TECH_EQUITY",
+      "questionType": "TECH_EQUITY_EXIT",
+      "subject": {
+        "name": "NVIDIA",
+        "nameZh": "NVIDIA"
+      },
+      "topic": "TECH_EQUITY",
+      "industry": "图形处理芯片",
+      "investmentStage": "IPO_APPLICATION",
+      "investment": {
+        "instrument": "假定取得股权报价",
+        "disclosedAmount": null,
+        "currency": "USD"
+      },
+      "targetWindow": {
+        "startDate": "1998-03-07",
+        "endDate": "1999-12-31"
+      },
+      "timeSemantics": {
+        "schemaVersion": "WOX_TimeSemantics_v1",
+        "askedAtUtc": null,
+        "judgmentAtUtc": null,
+        "judgmentDate": "1998-03-07",
+        "windowStartUtc": null,
+        "windowEndUtc": null,
+        "eventDeadlineUtc": null,
+        "targetEndDate": "1999-12-31",
+        "deadlineBasis": "DATE_ONLY_END",
+        "deadlineIsNotJudgmentAt": true
+      },
+      "inputSources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000101287098000618/0001012870-98-000618-index.html",
+          "publishedDate": "1998-03-06",
+          "title": "NVIDIA S-1 首次申报索引",
+          "locator": "Filed 1998-03-06；公司申报文件号 333-47495",
+          "sourceKind": "SEC_PRIMARY_FILING"
+        }
+      ],
+      "sourceCaseId": "TE-LAUNCH-NVIDIA",
+      "provenance": {
+        "origin": "PROJECT_ORIGINAL",
+        "author": "WOX",
+        "questionLicense": "CC-BY-SA-4.0",
+        "backgroundHandling": "INDEPENDENT_FACTUAL_SUMMARY_WITH_LINKS",
+        "upstreamArticlesRedistributed": false,
+        "parentPackVersion": null
+      }
+    }
+  ]
+}

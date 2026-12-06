@@ -1,0 +1,168 @@
+{
+  "schemaVersion": "YunjiMaterialScope_v1",
+  "reviewedAtUtc": "2026-11-10T19:36:07.416Z",
+  "rightsHolder": "WOX",
+  "attribution": "云笈万象 / WOX",
+  "license": "CC-BY-SA-4.0",
+  "licenseAppliesTo": "WOX 的题文、独立摘要及编排；事实本身与来源原件的权利不被据为己有",
+  "thirdPartyGrantsReceived": [],
+  "rows": [
+    {
+      "caseId": "TE-01",
+      "author": "WOX",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "scope": "原创题文、独立事实摘要、判分口径与本项目编排",
+      "basis": "本项目自编设问；公开事件及财务数据独立核对后以自有短文整理，保留原始出处链接",
+      "upstreamContentLicenseGranted": false,
+      "thirdPartyVerbatimIncluded": false,
+      "thirdPartyImagesIncluded": false,
+      "upstreamPDFIncluded": false,
+      "personalBirthDatabaseIncluded": false,
+      "sourceReview": "SOURCE-REVIEW.json#TE-01"
+    },
+    {
+      "caseId": "TE-02",
+      "author": "WOX",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "scope": "原创题文、独立事实摘要、判分口径与本项目编排",
+      "basis": "本项目自编设问；公开事件及财务数据独立核对后以自有短文整理，保留原始出处链接",
+      "upstreamContentLicenseGranted": false,
+      "thirdPartyVerbatimIncluded": false,
+      "thirdPartyImagesIncluded": false,
+      "upstreamPDFIncluded": false,
+      "personalBirthDatabaseIncluded": false,
+      "sourceReview": "SOURCE-REVIEW.json#TE-02"
+    },
+    {
+      "caseId": "TE-03",
+      "author": "WOX",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "scope": "原创题文、独立事实摘要、判分口径与本项目编排",
+      "basis": "本项目自编设问；公开事件及财务数据独立核对后以自有短文整理，保留原始出处链接",
+      "upstreamContentLicenseGranted": false,
+      "thirdPartyVerbatimIncluded": false,
+      "thirdPartyImagesIncluded": false,
+      "upstreamPDFIncluded": false,
+      "personalBirthDatabaseIncluded": false,
+      "sourceReview": "SOURCE-REVIEW.json#TE-03"
+    },
+    {
+      "caseId": "TE-04",
+      "author": "WOX",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "scope": "原创题文、独立事实摘要、判分口径与本项目编排",
+      "basis": "本项目自编设问；公开事件及财务数据独立核对后以自有短文整理，保留原始出处链接",
+      "upstreamContentLicenseGranted": false,
+      "thirdPartyVerbatimIncluded": false,
+      "thirdPartyImagesIncluded": false,
+      "upstreamPDFIncluded": false,
+      "personalBirthDatabaseIncluded": false,
+      "sourceReview": "SOURCE-REVIEW.json#TE-04"
+    },
+    {
+      "caseId": "TE-05",
+      "author": "WOX",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "scope": "原创题文、独立事实摘要、判分口径与本项目编排",
+      "basis": "本项目自编设问；公开事件及财务数据独立核对后以自有短文整理，保留原始出处链接",
+      "upstreamContentLicenseGranted": false,
+      "thirdPartyVerbatimIncluded": false,
+      "thirdPartyImagesIncluded": false,
+      "upstreamPDFIncluded": false,
+      "personalBirthDatabaseIncluded": false,
+      "sourceReview": "SOURCE-REVIEW.json#TE-05"
+    },
+    {
+      "caseId": "TE-06",
+      "author": "WOX",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "scope": "原创题文、独立事实摘要、判分口径与本项目编排",
+      "basis": "本项目自编设问；公开事件及财务数据独立核对后以自有短文整理，保留原始出处链接",
+      "upstreamContentLicenseGranted": false,
+      "thirdPartyVerbatimIncluded": false,
+      "thirdPartyImagesIncluded": false,
+      "upstreamPDFIncluded": false,
+      "personalBirthDatabaseIncluded": false,
+      "sourceReview": "SOURCE-REVIEW.json#TE-06"
+    },
+    {
+      "caseId": "TE-LAUNCH-AMAZON",
+      "author": "WOX",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "scope": "原创题文、独立事实摘要、判分口径与本项目编排",
+      "basis": "本项目自编设问；公开事件及财务数据独立核对后以自有短文整理，保留原始出处链接",
+      "upstreamContentLicenseGranted": false,
+      "thirdPartyVerbatimIncluded": false,
+      "thirdPartyImagesIncluded": false,
+      "upstreamPDFIncluded": false,
+      "personalBirthDatabaseIncluded": false,
+      "sourceReview": "SOURCE-REVIEW.json#TE-LAUNCH-AMAZON"
+    },
+    {
+      "caseId": "TE-LAUNCH-NETFLIX",
+      "author": "WOX",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "scope": "原创题文、独立事实摘要、判分口径与本项目编排",
+      "basis": "本项目自编设问；公开事件及财务数据独立核对后以自有短文整理，保留原始出处链接",
+      "upstreamContentLicenseGranted": false,
+      "thirdPartyVerbatimIncluded": false,
+      "thirdPartyImagesIncluded": false,
+      "upstreamPDFIncluded": false,
+      "personalBirthDatabaseIncluded": false,
+      "sourceReview": "SOURCE-REVIEW.json#TE-LAUNCH-NETFLIX"
+    },
+    {
+      "caseId": "TE-LAUNCH-TESLA",
+      "author": "WOX",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "scope": "原创题文、独立事实摘要、判分口径与本项目编排",
+      "basis": "本项目自编设问；公开事件及财务数据独立核对后以自有短文整理，保留原始出处链接",
+      "upstreamContentLicenseGranted": false,
+      "thirdPartyVerbatimIncluded": false,
+      "thirdPartyImagesIncluded": false,
+      "upstreamPDFIncluded": false,
+      "personalBirthDatabaseIncluded": false,
+      "sourceReview": "SOURCE-REVIEW.json#TE-LAUNCH-TESLA"
+    },
+    {
+      "caseId": "TE-LAUNCH-NVIDIA",
+      "author": "WOX",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "scope": "原创题文、独立事实摘要、判分口径与本项目编排",
+      "basis": "本项目自编设问；公开事件及财务数据独立核对后以自有短文整理，保留原始出处链接",
+      "upstreamContentLicenseGranted": false,
+      "thirdPartyVerbatimIncluded": false,
+      "thirdPartyImagesIncluded": false,
+      "upstreamPDFIncluded": false,
+      "personalBirthDatabaseIncluded": false,
+      "sourceReview": "SOURCE-REVIEW.json#TE-LAUNCH-NVIDIA"
+    }
+  ],
+  "excluded": [
+    "赛事原题、整卷、答案图与第三方断语",
+    "公司公告、SEC 申报和法院文件的全文、截图、商标及 PDF",
+    "Astro-Databank 或其他出生资料库的数据库导出",
+    "项目用户原断、浏览器记录、私钥及发布凭证"
+  ],
+  "legalReferences": [
+    {
+      "url": "https://www.ncac.gov.cn/xxfb/flfg/flfg_532/202103/t20210309_50530.html",
+      "locator": "著作权法第五条第（二）项：单纯事实消息；文章表达与图片分别处理"
+    },
+    {
+      "url": "https://www.copyright.gov/help/faq/faq-general.html",
+      "locator": "What does copyright protect：事实与作者表达的区别"
+    }
+  ],
+  "contact": "WOX00018@gmail.com"
+}

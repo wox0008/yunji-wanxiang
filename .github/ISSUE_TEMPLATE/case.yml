@@ -1,0 +1,32 @@
+name: 贡献一案或一条校勘
+description: 原法占例、公开事实自编、原典出处与失验心得
+title: "[案卷] "
+body:
+  - type: input
+    id: author
+    attributes:
+      label: 署名
+      description: 可用同道代称。
+  - type: textarea
+    id: content
+    attributes:
+      label: 所问、原盘、原断与反馈
+      description: 可参照 docs/CASE_TEMPLATE.md，资料未齐处写待补。
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: 原作者、出处、版本与允许公开的范围
+    validations:
+      required: true
+  - type: dropdown
+    id: rights
+    attributes:
+      label: 此次提交的权利范围
+      options:
+        - 自有题文，愿以 CC BY-SA 4.0 公开
+        - 第三方资料，附有许可或授权依据
+        - 只提供来源线索，材料范围待核
+    validations:
+      required: true

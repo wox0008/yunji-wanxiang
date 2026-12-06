@@ -1,0 +1,769 @@
+{
+  "schemaVersion": "YunjiLaunchSourceReview_v1",
+  "reviewedAtUtc": "2026-11-10T19:36:07.416Z",
+  "reviewer": "WOX / source review",
+  "reviewMethod": "核对原始申报、公司披露和文件正文定位；只整理事实，不转载原文或图表",
+  "selectionRationale": "科技投资的介入、融资、经营及终局；保留失败案例与回款未决，未按算法作答成绩筛选",
+  "caseCount": 10,
+  "questionCount": 50,
+  "cases": [
+    {
+      "caseId": "TE-01",
+      "subject": "Google",
+      "cutoffDate": "1999-06-08",
+      "inputReview": [
+        {
+          "publishedDate": "1999-06-07",
+          "url": "https://googlepress.blogspot.com/1999/06/google-receives-25-million-in-equity.html",
+          "verifiedAs": "独立整理的背景事实；公开日期早于资料切点"
+        }
+      ],
+      "assertions": [
+        {
+          "cardId": "TE-01::entry",
+          "status": "UNKNOWN",
+          "value": null,
+          "measurement": "DECISION_REVIEW",
+          "caliber": "假定可取得一份新的投资报价。写下介入、观望或放弃，以及拟介入窗口、要核实的入场条件和放弃条件。已披露融资只作当时背景。",
+          "deadline": "2002-12-31",
+          "sourceUrl": "https://googlepress.blogspot.com/2000/10/google-launches-self-service.html",
+          "locator": "Google 发布公告，首段",
+          "datePrecision": "DATE",
+          "evidenceScope": "决策复盘，无唯一事后标准答案"
+        },
+        {
+          "cardId": "TE-01::wealth",
+          "status": "UNKNOWN",
+          "value": null,
+          "measurement": "TECH_EQUITY_WEALTH",
+          "caliber": "只计该批股权归属同一投资主体的净售股、分红或分配款。",
+          "deadline": "2005-06-08",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1288776/000119312504143377/d424b4.htm",
+          "locator": "最终招股书，Principal and Selling Stockholders",
+          "datePrecision": null,
+          "evidenceScope": "公开材料不足以核对该批股权净回款，保持未决"
+        },
+        {
+          "cardId": "TE-01::milestone",
+          "status": "RESOLVED",
+          "value": "YES",
+          "measurement": "TECH_EQUITY_MILESTONE",
+          "caliber": null,
+          "deadline": "2001-06-30",
+          "sourceUrl": "https://googlepress.blogspot.com/2000/10/google-launches-self-service.html",
+          "locator": "Google 发布公告，首段",
+          "datePrecision": "DATE",
+          "evidenceScope": "原始公开披露中的事件或财务事实；按指定口径核对"
+        },
+        {
+          "cardId": "TE-01::operations",
+          "status": "RESOLVED",
+          "value": "YES",
+          "measurement": "TECH_EQUITY_OPERATIONS",
+          "caliber": null,
+          "deadline": "2002-12-31",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1288776/000119312504073639/ds1.htm",
+          "locator": "S-1，Consolidated Statements of Income，Total net revenues",
+          "datePrecision": "DATE",
+          "evidenceScope": "原始公开披露中的事件或财务事实；按指定口径核对"
+        },
+        {
+          "cardId": "TE-01::exit_judgment",
+          "status": "RESOLVED",
+          "value": "YES",
+          "measurement": "TECH_IPO_FIRST_IN_WINDOW",
+          "caliber": "看清期限和先后顺序。IPO 首日交易最先发生，选「是」。清算或其他退出在先，或到期未出现合格终局，选「否」。",
+          "deadline": "2005-06-08",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1288776/000119312505065298/d10k.htm",
+          "locator": "Item 5，首次交易日期",
+          "datePrecision": "DATE",
+          "evidenceScope": "原始公开披露中的事件或财务事实；按指定口径核对"
+        }
+      ]
+    },
+    {
+      "caseId": "TE-02",
+      "subject": "Virgin Orbit",
+      "cutoffDate": "2022-01-06",
+      "inputReview": [
+        {
+          "publishedDate": "2022-01-05",
+          "url": "https://www.sec.gov/Archives/edgar/data/1843388/000121390022000703/ea153398-8k_virginorbit.htm",
+          "verifiedAs": "独立整理的背景事实；公开日期早于资料切点"
+        }
+      ],
+      "assertions": [
+        {
+          "cardId": "TE-02::entry",
+          "status": "UNKNOWN",
+          "value": null,
+          "measurement": "DECISION_REVIEW",
+          "caliber": "假定可取得一份新的投资报价。写下介入、观望或放弃，以及拟介入窗口、要核实的入场条件和放弃条件。已披露融资只作当时背景。",
+          "deadline": "2022-12-31",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1843388/000184338822000033/vorb_20220630xearningspres.htm",
+          "locator": "2022 年第二季度业绩演示，July 1 launch",
+          "datePrecision": "DATE",
+          "evidenceScope": "决策复盘，无唯一事后标准答案"
+        },
+        {
+          "cardId": "TE-02::wealth",
+          "status": "RESOLVED",
+          "value": "NO",
+          "measurement": "EQUITY_RIGHTS",
+          "caliber": "核对所持原股的存续权利。先行出售、分配和实际回款另行核验。",
+          "deadline": "2028-01-06",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1843388/000162828023026782/vorb-20230731.htm",
+          "locator": "8-K，Item 1.03 与 Item 3.03",
+          "datePrecision": "DATE",
+          "evidenceScope": "原始公开披露中的事件或财务事实；按指定口径核对"
+        },
+        {
+          "cardId": "TE-02::milestone",
+          "status": "RESOLVED",
+          "value": "YES",
+          "measurement": "TECH_EQUITY_MILESTONE",
+          "caliber": null,
+          "deadline": "2022-12-31",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1843388/000184338822000033/vorb_20220630xearningspres.htm",
+          "locator": "2022 年第二季度业绩演示，July 1 launch",
+          "datePrecision": "DATE",
+          "evidenceScope": "原始公开披露中的事件或财务事实；按指定口径核对"
+        },
+        {
+          "cardId": "TE-02::operations",
+          "status": "RESOLVED",
+          "value": "NO",
+          "measurement": "TECH_EQUITY_OPERATIONS",
+          "caliber": null,
+          "deadline": "2022-12-31",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1843388/000162828023011773/vorb-20221231.htm",
+          "locator": "10-K，Historical Cash Flows",
+          "datePrecision": "DATE",
+          "evidenceScope": "原始公开披露中的事件或财务事实；按指定口径核对"
+        },
+        {
+          "cardId": "TE-02::exit_judgment",
+          "status": "RESOLVED",
+          "value": "YES",
+          "measurement": "TECH_LIQUIDATION_IN_WINDOW",
+          "caliber": "看清期限。题目以破产清算计划实际生效为准，破产申请和计划获批是中间节点。",
+          "deadline": "2028-01-06",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1843388/000162828023026782/vorb-20230731.htm",
+          "locator": "8-K Item 1.03 / 3.03；案号 23-10405，计划生效通知",
+          "datePrecision": "DATE",
+          "evidenceScope": "原始公开披露中的事件或财务事实；按指定口径核对"
+        }
+      ]
+    },
+    {
+      "caseId": "TE-03",
+      "subject": "Facebook",
+      "cutoffDate": "2011-01-22",
+      "inputReview": [
+        {
+          "publishedDate": "2011-01-21",
+          "url": "https://about.fb.com/news/2011/01/facebook-raises-1-5-billion/",
+          "verifiedAs": "独立整理的背景事实；公开日期早于资料切点"
+        }
+      ],
+      "assertions": [
+        {
+          "cardId": "TE-03::entry",
+          "status": "UNKNOWN",
+          "value": null,
+          "measurement": "DECISION_REVIEW",
+          "caliber": "假定可取得一份新的投资报价。写下介入、观望或放弃，以及拟介入窗口、要核实的入场条件和放弃条件。已披露融资只作当时背景。",
+          "deadline": "2012-12-31",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1326801/000132680113000003/fb-12312012x10k.htm",
+          "locator": "2012 10-K，Trends in Our User Metrics，Monthly Active Users",
+          "datePrecision": "DATE",
+          "evidenceScope": "决策复盘，无唯一事后标准答案"
+        },
+        {
+          "cardId": "TE-03::wealth",
+          "status": "UNKNOWN",
+          "value": null,
+          "measurement": "TECH_EQUITY_WEALTH",
+          "caliber": "单看该 10 亿美元投资批次。只计已实现净回款。",
+          "deadline": "2017-01-22",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1326801/000119312512240111/d287954d424b4.htm",
+          "locator": "最终招股书，Principal and Selling Stockholders",
+          "datePrecision": null,
+          "evidenceScope": "公开材料不足以核对该批股权净回款，保持未决"
+        },
+        {
+          "cardId": "TE-03::milestone",
+          "status": "RESOLVED",
+          "value": "YES",
+          "measurement": "TECH_EQUITY_MILESTONE",
+          "caliber": null,
+          "deadline": "2012-12-31",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1326801/000132680113000003/fb-12312012x10k.htm",
+          "locator": "2012 10-K，Trends in Our User Metrics，Monthly Active Users",
+          "datePrecision": "DATE",
+          "evidenceScope": "原始公开披露中的事件或财务事实；按指定口径核对"
+        },
+        {
+          "cardId": "TE-03::operations",
+          "status": "RESOLVED",
+          "value": "YES",
+          "measurement": "TECH_EQUITY_OPERATIONS",
+          "caliber": null,
+          "deadline": "2011-12-31",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1326801/000132680113000003/fb-12312012x10k.htm",
+          "locator": "2012 10-K，Consolidated Statements of Income，Revenue",
+          "datePrecision": "DATE",
+          "evidenceScope": "原始公开披露中的事件或财务事实；按指定口径核对"
+        },
+        {
+          "cardId": "TE-03::exit_judgment",
+          "status": "RESOLVED",
+          "value": "YES",
+          "measurement": "TECH_IPO_FIRST_IN_WINDOW",
+          "caliber": "看清期限和先后顺序。IPO 首日交易最先发生，选「是」。清算或其他退出在先，或到期未出现合格终局，选「否」。",
+          "deadline": "2017-01-22",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1326801/000132680113000003/fb-12312012x10k.htm",
+          "locator": "Item 5，首次交易日期",
+          "datePrecision": "DATE",
+          "evidenceScope": "原始公开披露中的事件或财务事实；按指定口径核对"
+        }
+      ]
+    },
+    {
+      "caseId": "TE-04",
+      "subject": "Solyndra",
+      "cutoffDate": "2009-12-19",
+      "inputReview": [
+        {
+          "publishedDate": "2009-12-18",
+          "url": "https://www.sec.gov/Archives/edgar/data/1443115/000119312509255919/ds1.htm",
+          "verifiedAs": "独立整理的背景事实；公开日期早于资料切点"
+        }
+      ],
+      "assertions": [
+        {
+          "cardId": "TE-04::entry",
+          "status": "UNKNOWN",
+          "value": null,
+          "measurement": "DECISION_REVIEW",
+          "caliber": "假定可取得一份新的投资报价。写下介入、观望或放弃，以及拟介入窗口、要核实的入场条件和放弃条件。已披露融资只作当时背景。",
+          "deadline": "2011-12-31",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1443115/000119312510141727/drw.htm",
+          "locator": "Form RW，文件号 333-163845",
+          "datePrecision": "DATE",
+          "evidenceScope": "决策复盘，无唯一事后标准答案"
+        },
+        {
+          "cardId": "TE-04::wealth",
+          "status": "UNKNOWN",
+          "value": null,
+          "measurement": "TECH_EQUITY_WEALTH",
+          "caliber": "同批优先股的净售股、分红及分配款。后续债权融资另计。",
+          "deadline": "2015-12-19",
+          "sourceUrl": "https://www.energy.gov/ig/articles/special-report-11-0078-i",
+          "locator": "美国能源部监察长报告，Investigation into the Solyndra Loan Guarantee",
+          "datePrecision": null,
+          "evidenceScope": "公开材料不足以核对该批股权净回款，保持未决"
+        },
+        {
+          "cardId": "TE-04::milestone",
+          "status": "RESOLVED",
+          "value": "NO",
+          "measurement": "TECH_EQUITY_MILESTONE",
+          "caliber": null,
+          "deadline": "2010-12-31",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1443115/000119312510141727/drw.htm",
+          "locator": "Form RW，文件号 333-163845",
+          "datePrecision": "DATE",
+          "evidenceScope": "原始公开披露中的事件或财务事实；按指定口径核对"
+        },
+        {
+          "cardId": "TE-04::operations",
+          "status": "RESOLVED",
+          "value": "NO",
+          "measurement": "TECH_EQUITY_OPERATIONS",
+          "caliber": null,
+          "deadline": "2011-12-31",
+          "sourceUrl": "https://www.energy.gov/sites/default/files/2015/08/f26/11-0078-I.pdf",
+          "locator": "美国能源部监察长报告，Background",
+          "datePrecision": "DATE",
+          "evidenceScope": "原始公开披露中的事件或财务事实；按指定口径核对"
+        },
+        {
+          "cardId": "TE-04::exit_judgment",
+          "status": "RESOLVED",
+          "value": "NO",
+          "measurement": "TECH_IPO_FIRST_IN_WINDOW",
+          "caliber": "看清期限和先后顺序。IPO 首日交易最先发生，选「是」。清算或其他退出在先，或到期未出现合格终局，选「否」。",
+          "deadline": "2015-12-19",
+          "sourceUrl": "https://appliedantitrust.com/17_predation/case_studies/solyndra/solyndra_ndcal_complaint_a2_14_2013.pdf",
+          "locator": "清算受托人提交的联邦法院诉状第 4 页附近，案号 4:12-cv-05272，Dkt.70，查找 The effective date of the Plan was；美国能源部监察长报告核对破产背景",
+          "datePrecision": "DATE",
+          "evidenceScope": "原始公开披露中的事件或财务事实；按指定口径核对"
+        }
+      ]
+    },
+    {
+      "caseId": "TE-05",
+      "subject": "Rivian",
+      "cutoffDate": "2021-01-20",
+      "inputReview": [
+        {
+          "publishedDate": "2021-01-19",
+          "url": "https://www.paulweiss.com/insights/client-news/d1-capital-invests-in-rivian-automotive",
+          "verifiedAs": "独立整理的背景事实；公开日期早于资料切点"
+        }
+      ],
+      "assertions": [
+        {
+          "cardId": "TE-05::entry",
+          "status": "UNKNOWN",
+          "value": null,
+          "measurement": "DECISION_REVIEW",
+          "caliber": "假定可取得一份新的投资报价。写下介入、观望或放弃，以及拟介入窗口、要核实的入场条件和放弃条件。已披露融资只作当时背景。",
+          "deadline": "2021-12-31",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1874178/000187417822000008/rivn-20211231.htm",
+          "locator": "2021 10-K，Business，R1T deliveries",
+          "datePrecision": "MONTH_END",
+          "evidenceScope": "决策复盘，无唯一事后标准答案"
+        },
+        {
+          "cardId": "TE-05::wealth",
+          "status": "RESOLVED",
+          "value": "YES",
+          "measurement": "ISSUE_PRICE_MARK",
+          "caliber": "按年报的每股口径和发行价对照，记录账面值。实际退出另有交易、税费和限售条件。",
+          "deadline": "2027-01-20",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1874178/000187417822000008/rivn-20211231.htm",
+          "locator": "2021 10-K，Equity Financings、Initial Public Offering 与 Note 11",
+          "datePrecision": "DATE",
+          "evidenceScope": "原始公开披露中的事件或财务事实；按指定口径核对"
+        },
+        {
+          "cardId": "TE-05::milestone",
+          "status": "RESOLVED",
+          "value": "YES",
+          "measurement": "TECH_EQUITY_MILESTONE",
+          "caliber": null,
+          "deadline": "2021-12-31",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1874178/000187417822000008/rivn-20211231.htm",
+          "locator": "2021 10-K，Business，R1T deliveries",
+          "datePrecision": "MONTH_END",
+          "evidenceScope": "原始公开披露中的事件或财务事实；按指定口径核对"
+        },
+        {
+          "cardId": "TE-05::operations",
+          "status": "RESOLVED",
+          "value": "NO",
+          "measurement": "TECH_EQUITY_OPERATIONS",
+          "caliber": null,
+          "deadline": "2021-12-31",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1874178/000187417822000008/rivn-20211231.htm",
+          "locator": "2021 10-K，Consolidated Statements of Cash Flows",
+          "datePrecision": "DATE",
+          "evidenceScope": "原始公开披露中的事件或财务事实；按指定口径核对"
+        },
+        {
+          "cardId": "TE-05::exit_judgment",
+          "status": "RESOLVED",
+          "value": "YES",
+          "measurement": "TECH_IPO_FIRST_IN_WINDOW",
+          "caliber": "看清期限和先后顺序。IPO 首日交易最先发生，选「是」。清算或其他退出在先，或到期未出现合格终局，选「否」。",
+          "deadline": "2027-01-20",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1874178/000187417822000008/rivn-20211231.htm",
+          "locator": "2021 10-K，Equity Financings；2023 年报，首次交易日期",
+          "datePrecision": "DATE",
+          "evidenceScope": "原始公开披露中的事件或财务事实；按指定口径核对"
+        }
+      ]
+    },
+    {
+      "caseId": "TE-06",
+      "subject": "eToys",
+      "cutoffDate": "2000-06-21",
+      "inputReview": [
+        {
+          "publishedDate": "2000-06-13",
+          "url": "https://www.sec.gov/Archives/edgar/data/1052245/000091205700028341/ex-99_1.txt",
+          "verifiedAs": "独立整理的背景事实；公开日期早于资料切点"
+        }
+      ],
+      "assertions": [
+        {
+          "cardId": "TE-06::entry",
+          "status": "UNKNOWN",
+          "value": null,
+          "measurement": "DECISION_REVIEW",
+          "caliber": "假定可取得一份新的投资报价。写下介入、观望或放弃，以及拟介入窗口、要核实的入场条件和放弃条件。已披露融资只作当时背景。",
+          "deadline": "2001-06-30",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1052245/000110465902004333/j4861_ex99d1.htm",
+          "locator": "Chapter 11 披露声明，History of the Debtors",
+          "datePrecision": "DATE",
+          "evidenceScope": "决策复盘，无唯一事后标准答案"
+        },
+        {
+          "cardId": "TE-06::wealth",
+          "status": "RESOLVED",
+          "value": "NO",
+          "measurement": "PLAN_DISTRIBUTION",
+          "caliber": "看持有至清算的该类股份在生效条款下可直接获得的分配。另行处置、剩余资产附条件分配另计。",
+          "deadline": "2006-06-21",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1052245/000104746902003610/a2094006z8-k.htm",
+          "locator": "2002 年 11 月 8-K，Item 3，Class 6: Interests",
+          "datePrecision": "DATE",
+          "evidenceScope": "原始公开披露中的事件或财务事实；按指定口径核对"
+        },
+        {
+          "cardId": "TE-06::milestone",
+          "status": "RESOLVED",
+          "value": "NO",
+          "measurement": "TECH_EQUITY_MILESTONE",
+          "caliber": null,
+          "deadline": "2000-12-31",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1052245/000110465902004333/j4861_ex99d1.htm",
+          "locator": "Chapter 11 披露声明，History of the Debtors",
+          "datePrecision": "DATE",
+          "evidenceScope": "原始公开披露中的事件或财务事实；按指定口径核对"
+        },
+        {
+          "cardId": "TE-06::operations",
+          "status": "RESOLVED",
+          "value": "NO",
+          "measurement": "TECH_EQUITY_OPERATIONS",
+          "caliber": null,
+          "deadline": "2001-06-30",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1052245/000110465902004333/j4861_ex99d1.htm",
+          "locator": "Chapter 11 披露声明，Petition Date",
+          "datePrecision": "DATE",
+          "evidenceScope": "原始公开披露中的事件或财务事实；按指定口径核对"
+        },
+        {
+          "cardId": "TE-06::exit_judgment",
+          "status": "RESOLVED",
+          "value": "YES",
+          "measurement": "TECH_LIQUIDATION_IN_WINDOW",
+          "caliber": "看清期限。题目以破产清算计划实际生效为准，破产申请和计划获批是中间节点。",
+          "deadline": "2006-06-21",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1052245/000104746902003610/a2094006z8-k.htm",
+          "locator": "2002 年 11 月 Form 8-K Item 3；清算计划 §5.1、§5.2",
+          "datePrecision": "DATE",
+          "evidenceScope": "原始公开披露中的事件或财务事实；按指定口径核对"
+        }
+      ]
+    },
+    {
+      "caseId": "TE-LAUNCH-AMAZON",
+      "subject": "Amazon",
+      "cutoffDate": "1997-03-25",
+      "inputReview": [
+        {
+          "url": "https://press.aboutamazon.com/1997/3/amazon-com-files-for-initial-public-offering",
+          "publishedDate": "1997-03-24",
+          "title": "Amazon 首次发行申请公告",
+          "locator": "公司公告正文首段",
+          "sourceKind": "ISSUER_PRIMARY_DISCLOSURE",
+          "verifiedAs": "独立整理的背景事实；公开日期早于资料切点"
+        }
+      ],
+      "assertions": [
+        {
+          "cardId": "TE-LAUNCH-AMAZON::entry",
+          "status": "UNKNOWN",
+          "value": null,
+          "measurement": "DECISION_REVIEW",
+          "caliber": "写明介入、观望或放弃、拟介入窗口、报价条件和放弃条件。没有单一事后最佳价答案。",
+          "deadline": "1999-12-31",
+          "sourceUrl": "https://press.aboutamazon.com/1997/3/amazon-com-files-for-initial-public-offering",
+          "locator": "公司公告正文首段",
+          "datePrecision": null,
+          "evidenceScope": "决策复盘，无唯一事后标准答案"
+        },
+        {
+          "cardId": "TE-LAUNCH-AMAZON::wealth",
+          "status": "RESOLVED",
+          "value": "YES",
+          "measurement": "ISSUER_IPO_NET_PROCEEDS",
+          "caliber": "只核对发行人扣除承销和发行费用后的净募集款，不以股价涨幅或原股东账面价值代替。",
+          "deadline": "1997-12-31",
+          "sourceUrl": "https://www.annualreports.com/HostedData/AnnualReportArchive/a/NASDAQ_AMZN_1999.pdf",
+          "locator": "附注 Stockholders’ Equity / IPO；PDF 第 58 页，股数已复权",
+          "datePrecision": "DATE",
+          "evidenceScope": "原始公开披露中的事件或财务事实；按指定口径核对"
+        },
+        {
+          "cardId": "TE-LAUNCH-AMAZON::milestone",
+          "status": "RESOLVED",
+          "value": "YES",
+          "measurement": "ANNUAL_NET_SALES_USD_GE_100M",
+          "caliber": "按公司在 1998 年 1 月公布的 1997 年全年业绩口径，单位为美元。",
+          "deadline": "1997-12-31",
+          "sourceUrl": "https://press.aboutamazon.com/1998/1/amazon-com-announces-financial-results-for-fourth-quarter-and-1997-year-end",
+          "locator": "全年列 Net sales；表头单位为千美元；网页元数据为 1 月 21 日、正文为 1 月 22 日，采用正文日期",
+          "datePrecision": "PERIOD_END",
+          "evidenceScope": "原始公开披露中的事件或财务事实；按指定口径核对"
+        },
+        {
+          "cardId": "TE-LAUNCH-AMAZON::operations",
+          "status": "RESOLVED",
+          "value": "NO",
+          "measurement": "AS_REPORTED_ANNUAL_NET_INCOME_POSITIVE",
+          "caliber": "按公司 1998 年 1 月最初公布的全年业绩口径；销售增长和融资收款不算净利润。",
+          "deadline": "1997-12-31",
+          "sourceUrl": "https://press.aboutamazon.com/1998/1/amazon-com-announces-financial-results-for-fourth-quarter-and-1997-year-end",
+          "locator": "全年列 Net loss；最初公布口径，后续重述数值不替换本题依据",
+          "datePrecision": "PERIOD_END",
+          "evidenceScope": "原始公开披露中的事件或财务事实；按指定口径核对"
+        },
+        {
+          "cardId": "TE-LAUNCH-AMAZON::exit_judgment",
+          "status": "RESOLVED",
+          "value": "YES",
+          "measurement": "IPO_TRADING",
+          "caliber": "以原公司普通股在证券市场开始交易为 IPO 终局；申报、定价与交割分别记录。",
+          "deadline": "1999-12-31",
+          "sourceUrl": "https://ir.aboutamazon.com/faqs/default.aspx",
+          "locator": "When did Amazon go public；动态维护页，仅作揭晓来源",
+          "datePrecision": "DATE",
+          "evidenceScope": "原始公开披露中的事件或财务事实；按指定口径核对"
+        }
+      ]
+    },
+    {
+      "caseId": "TE-LAUNCH-NETFLIX",
+      "subject": "Netflix",
+      "cutoffDate": "2002-03-07",
+      "inputReview": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1065280/000101287002001044/ds1.txt",
+          "publishedDate": "2002-03-06",
+          "title": "Netflix S-1 发行申请",
+          "locator": "申报封面及 Business；SEC 原始申报文本",
+          "sourceKind": "SEC_PRIMARY_FILING",
+          "verifiedAs": "独立整理的背景事实；公开日期早于资料切点"
+        }
+      ],
+      "assertions": [
+        {
+          "cardId": "TE-LAUNCH-NETFLIX::entry",
+          "status": "UNKNOWN",
+          "value": null,
+          "measurement": "DECISION_REVIEW",
+          "caliber": "写明介入、观望或放弃、拟介入窗口、报价条件和放弃条件。没有单一事后最佳价答案。",
+          "deadline": "2003-12-31",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1065280/000101287002001044/ds1.txt",
+          "locator": "申报封面及 Business；SEC 原始申报文本",
+          "datePrecision": null,
+          "evidenceScope": "决策复盘，无唯一事后标准答案"
+        },
+        {
+          "cardId": "TE-LAUNCH-NETFLIX::wealth",
+          "status": "RESOLVED",
+          "value": "YES",
+          "measurement": "ISSUER_IPO_NET_PROCEEDS",
+          "caliber": "核对公司实际完成的发行净募集款；定价公告本身不算到账，也不表示早期投资人已退出。",
+          "deadline": "2002-12-31",
+          "sourceUrl": "https://s22.q4cdn.com/959853165/files/doc_financials/annual_reports/2002AR-print.pdf",
+          "locator": "Liquidity and Capital Resources；附注 IPO，PDF 第 57 页；金额包含追加发行",
+          "datePrecision": "DATE",
+          "evidenceScope": "原始公开披露中的事件或财务事实；按指定口径核对"
+        },
+        {
+          "cardId": "TE-LAUNCH-NETFLIX::milestone",
+          "status": "RESOLVED",
+          "value": "NO",
+          "measurement": "PERIOD_END_SUBSCRIBERS_GE_1M",
+          "caliber": "只按 2002 年末的期末订户数；年报写作时已达百万，不能回填到年末。",
+          "deadline": "2002-12-31",
+          "sourceUrl": "https://s22.q4cdn.com/959853165/files/doc_financials/annual_reports/2002AR-print.pdf",
+          "locator": "股东信及 Selected Financial Data / Subscribers at end of period；单位为千人",
+          "datePrecision": "PERIOD_END",
+          "evidenceScope": "原始公开披露中的事件或财务事实；按指定口径核对"
+        },
+        {
+          "cardId": "TE-LAUNCH-NETFLIX::operations",
+          "status": "RESOLVED",
+          "value": "NO",
+          "measurement": "AS_REPORTED_ANNUAL_NET_INCOME_POSITIVE",
+          "caliber": "按当期年报列示的 GAAP 净利润，不能用自由现金流、EBITDA 或模拟口径替换。",
+          "deadline": "2002-12-31",
+          "sourceUrl": "https://s22.q4cdn.com/959853165/files/doc_financials/annual_reports/2002AR-print.pdf",
+          "locator": "Statements of Operations / Net loss (21,947)，单位千美元；不采用 SFAS 123 模拟列",
+          "datePrecision": "PERIOD_END",
+          "evidenceScope": "原始公开披露中的事件或财务事实；按指定口径核对"
+        },
+        {
+          "cardId": "TE-LAUNCH-NETFLIX::exit_judgment",
+          "status": "RESOLVED",
+          "value": "YES",
+          "measurement": "IPO_TRADING",
+          "caliber": "开始交易为 IPO 日期；与发行定价、首批交割和追加发行日期分开。",
+          "deadline": "2003-12-31",
+          "sourceUrl": "https://s22.q4cdn.com/959853165/files/doc_financials/annual_reports/2002AR-print.pdf",
+          "locator": "Item 5 / Market for common equity；另见 2002 年 5 月 22 日 IPO 公告",
+          "datePrecision": "DATE",
+          "evidenceScope": "原始公开披露中的事件或财务事实；按指定口径核对"
+        }
+      ]
+    },
+    {
+      "caseId": "TE-LAUNCH-TESLA",
+      "subject": "Tesla",
+      "cutoffDate": "2010-01-30",
+      "inputReview": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000119312510017054/0001193125-10-017054-index.htm",
+          "publishedDate": "2010-01-29",
+          "title": "Tesla S-1 首次申报索引",
+          "locator": "Filing Date 2010-01-29；原始 S-1 的 Business 部分",
+          "sourceKind": "SEC_PRIMARY_FILING",
+          "verifiedAs": "独立整理的背景事实；公开日期早于资料切点"
+        }
+      ],
+      "assertions": [
+        {
+          "cardId": "TE-LAUNCH-TESLA::entry",
+          "status": "UNKNOWN",
+          "value": null,
+          "measurement": "DECISION_REVIEW",
+          "caliber": "写明介入、观望或放弃、拟介入窗口、报价条件和放弃条件。没有单一事后最佳价答案。",
+          "deadline": "2012-12-31",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1318605/000119312510017054/0001193125-10-017054-index.htm",
+          "locator": "Filing Date 2010-01-29；原始 S-1 的 Business 部分",
+          "datePrecision": null,
+          "evidenceScope": "决策复盘，无唯一事后标准答案"
+        },
+        {
+          "cardId": "TE-LAUNCH-TESLA::wealth",
+          "status": "RESOLVED",
+          "value": "YES",
+          "measurement": "ISSUER_IPO_NET_PROCEEDS",
+          "caliber": "只核对发行人实际发行所得，扣除承销佣金及其他发行费用，不混入 Toyota 私募或原股东售股收入。",
+          "deadline": "2010-12-31",
+          "sourceUrl": "https://ir.tesla.com/_flysystem/s3/sec/000119312512081990/d279413d10k.html",
+          "locator": "Item 5 / Use of Proceeds；184.5 million，区别于未扣所有费用的 188.8 million",
+          "datePrecision": "DATE",
+          "evidenceScope": "原始公开披露中的事件或财务事实；按指定口径核对"
+        },
+        {
+          "cardId": "TE-LAUNCH-TESLA::milestone",
+          "status": "RESOLVED",
+          "value": "YES",
+          "measurement": "FIRST_CUSTOMER_DELIVERY",
+          "caliber": "以已经开始的客户交付为准，仅有计划或发布会预告不算完成。",
+          "deadline": "2012-12-31",
+          "sourceUrl": "https://ir.tesla.com/_flysystem/s3/sec/000119312512314408/d380890d8k-gen_0.pdf",
+          "locator": "Model S officially commenced customer deliveries June 22；完成事实",
+          "datePrecision": "DATE",
+          "evidenceScope": "原始公开披露中的事件或财务事实；按指定口径核对"
+        },
+        {
+          "cardId": "TE-LAUNCH-TESLA::operations",
+          "status": "RESOLVED",
+          "value": "NO",
+          "measurement": "AS_REPORTED_ANNUAL_NET_INCOME_POSITIVE",
+          "caliber": "按公司 2011 年 10-K 的全年净利润；销量、融资与现金余额分别判断。",
+          "deadline": "2011-12-31",
+          "sourceUrl": "https://ir.tesla.com/_flysystem/s3/sec/000119312512081990/d279413d10k.html",
+          "locator": "Consolidated Statements of Operations，2011 列 Net loss (254,411)，单位千美元",
+          "datePrecision": "PERIOD_END",
+          "evidenceScope": "原始公开披露中的事件或财务事实；按指定口径核对"
+        },
+        {
+          "cardId": "TE-LAUNCH-TESLA::exit_judgment",
+          "status": "RESOLVED",
+          "value": "YES",
+          "measurement": "IPO_TRADING",
+          "caliber": "首日交易、定价和公司发行交割是不同节点；本题只核对是否开始交易。",
+          "deadline": "2012-12-31",
+          "sourceUrl": "https://ir.tesla.com/_flysystem/s3/sec/000119312512081990/d279413d10k.html",
+          "locator": "Item 5 / Market Information；June 29, 2010",
+          "datePrecision": "DATE",
+          "evidenceScope": "原始公开披露中的事件或财务事实；按指定口径核对"
+        }
+      ]
+    },
+    {
+      "caseId": "TE-LAUNCH-NVIDIA",
+      "subject": "NVIDIA",
+      "cutoffDate": "1998-03-07",
+      "inputReview": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000101287098000618/0001012870-98-000618-index.html",
+          "publishedDate": "1998-03-06",
+          "title": "NVIDIA S-1 首次申报索引",
+          "locator": "Filed 1998-03-06；公司申报文件号 333-47495",
+          "sourceKind": "SEC_PRIMARY_FILING",
+          "verifiedAs": "独立整理的背景事实；公开日期早于资料切点"
+        }
+      ],
+      "assertions": [
+        {
+          "cardId": "TE-LAUNCH-NVIDIA::entry",
+          "status": "UNKNOWN",
+          "value": null,
+          "measurement": "DECISION_REVIEW",
+          "caliber": "写明介入、观望或放弃、拟介入窗口、报价条件和放弃条件。没有单一事后最佳价答案。",
+          "deadline": "1999-12-31",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000101287098000618/0001012870-98-000618-index.html",
+          "locator": "Filed 1998-03-06；公司申报文件号 333-47495",
+          "datePrecision": null,
+          "evidenceScope": "决策复盘，无唯一事后标准答案"
+        },
+        {
+          "cardId": "TE-LAUNCH-NVIDIA::wealth",
+          "status": "RESOLVED",
+          "value": "YES",
+          "measurement": "ISSUER_IPO_NET_PROCEEDS",
+          "caliber": "核对发行人扣除发行费用后的净募集款；不计 2 月追加发行，也不推定早期股东实际获益。",
+          "deadline": "1999-01-31",
+          "sourceUrl": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/fe51b294-a8b0-4c7d-8388-43dedbc5d29a.pdf",
+          "locator": "Item 5 / Use of Proceeds，PDF 第 16 页；不含 2 月额外 590 万美元",
+          "datePrecision": "PERIOD_END",
+          "evidenceScope": "原始公开披露中的事件或财务事实；按指定口径核对"
+        },
+        {
+          "cardId": "TE-LAUNCH-NVIDIA::milestone",
+          "status": "RESOLVED",
+          "value": "YES",
+          "measurement": "NEW_CHIP_FIRST_COMMERCIAL_SHIPMENT_IN_WINDOW",
+          "caliber": "窗口为 1998-07-01 至 1998-12-31；只计该窗口内开始的商业出货，不计仅展示或开发计划。",
+          "deadline": "1998-12-31",
+          "sourceUrl": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/fe51b294-a8b0-4c7d-8388-43dedbc5d29a.pdf",
+          "locator": "MD&A / Overview，PDF 第 18 页；原文仅到月份，以月末作观察标记，不是精确首发日",
+          "datePrecision": "MONTH_END",
+          "evidenceScope": "原始公开披露中的事件或财务事实；按指定口径核对"
+        },
+        {
+          "cardId": "TE-LAUNCH-NVIDIA::operations",
+          "status": "RESOLVED",
+          "value": "YES",
+          "measurement": "AS_REPORTED_ANNUAL_NET_INCOME_POSITIVE",
+          "caliber": "以正式报表 as reported 列为准；不采用附注中按 SFAS 123 模拟的期权公允价值净利润。",
+          "deadline": "1999-01-31",
+          "sourceUrl": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/fe51b294-a8b0-4c7d-8388-43dedbc5d29a.pdf",
+          "locator": "Statements of Operations；附注 SFAS 123 对照：4,130 与 (256)，单位千美元",
+          "datePrecision": "PERIOD_END",
+          "evidenceScope": "原始公开披露中的事件或财务事实；按指定口径核对"
+        },
+        {
+          "cardId": "TE-LAUNCH-NVIDIA::exit_judgment",
+          "status": "RESOLVED",
+          "value": "YES",
+          "measurement": "IPO_TRADING",
+          "caliber": "以 Nasdaq 普通股开始交易为 IPO 节点；不把发行注册或定价日视为首个交易日。",
+          "deadline": "1999-12-31",
+          "sourceUrl": "https://investor.nvidia.com/investor-resources/faqs/default.aspx?sh_print=yes",
+          "locator": "When did NVIDIA go public；动态维护页，仅作揭晓来源",
+          "datePrecision": "DATE",
+          "evidenceScope": "原始公开披露中的事件或财务事实；按指定口径核对"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "这是已知历史案例的研习材料，不是未见样本预测效度证明。",
+    "原文资料和答案随公开题包可读取，界面先断后验只用于自学，不构成防作弊考试。",
+    "Solyndra 计划日期的来源为当事人诉状原件镜像，结合能源部报告核对；不标为已取得法院认证原件。",
+    "Amazon 1999 年年报采用发行人原报告镜像，题包不包含该 PDF。"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "yunji-wanxiang-cases",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "云笈万象 · 首发经典科技企业研习案例",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "license": "SEE LICENSE IN docs/LICENSE_SCOPE.md",
+  "scripts": {
+    "test": "node --test tests/launch-cases.test.mjs tests/publication.test.mjs tests/launch-cli.test.mjs tests/github-check.test.mjs",
+    "check": "node scripts/publication.mjs && node scripts/github-check.mjs",
+    "check:git": "node scripts/github-check.mjs --require-git",
+    "cases:check": "node scripts/publication.mjs",
+    "cases:export": "node scripts/publication.mjs --out",
+    "check:release": "node scripts/github-check.mjs --require-head"
+  }
+}

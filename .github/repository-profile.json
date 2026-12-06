@@ -1,0 +1,9 @@
+{
+  "description": "Open-source case practice and reading journal for Chinese divination and astrology. Record independent readings, compare methods, and review documented outcomes.",
+  "homepage": "https://yunji.one",
+  "topicsFile": ".github/topics.json",
+  "websiteAction": "SET_OFFICIAL_WEBSITE",
+  "websiteLabel": "Official site (https://yunji.one)",
+  "socialPreview": "intro/assets/share.png",
+  "status": "READY_FOR_PUBLIC_RELEASE"
+}

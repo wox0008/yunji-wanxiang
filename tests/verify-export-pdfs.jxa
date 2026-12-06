@@ -1,0 +1,27 @@
+ObjC.import('Foundation');ObjC.import('PDFKit');ObjC.import('AppKit');
+function run(argv){
+ const env=k=>ObjC.unwrap($.NSProcessInfo.processInfo.environment.objectForKey(k));
+ const input=argv[0],output=env('WOX_TASK_OUTPUT_DIR'),render=env('WOX_TASK_RENDER_DIR');
+ if(!input||!output||!render)throw Error('Use the task external-volume launcher and provide a completed browser report');
+ const report=JSON.parse(ObjC.unwrap($.NSString.stringWithContentsOfFileEncodingError($(input),$.NSUTF8StringEncoding,null)));
+ if(report.status!=='PASS'||report.exportMatrix.length!==9)throw Error('Export journey incomplete');
+ const files=[];
+ for(const row of report.exportMatrix){
+  const doc=$.PDFDocument.alloc.initWithURL($.NSURL.fileURLWithPath($(row.file)));if(!doc)throw Error('Unreadable PDF');
+  const text=ObjC.unwrap(doc.string),flat=text.replace(/\s/g,'');const attributes=ObjC.deepUnwrap(doc.documentAttributes);const errors=[];
+  for(const word of row.include)if(!flat.includes(word.replace(/\s/g,'')))errors.push('Missing selected field: '+word);
+  for(const word of row.exclude)if(flat.includes(word.replace(/\s/g,'')))errors.push('Unexpected unselected field: '+word);
+  if(/\/(?:Users|Volumes)\/|127\.0\.0\.1|PRIVATE_/.test(JSON.stringify(attributes)))errors.push('Private metadata');
+  const pictures=[],links=[];
+  for(let n=0;n<Number(doc.pageCount);n++){
+   const page=doc.pageAtIndex(n),pageText=ObjC.unwrap(page.string)||'';if(!pageText.trim())errors.push('Blank page '+(n+1));
+   const img=page.thumbnailOfSizeForBox($.NSMakeSize(900,1200),0),rep=$.NSBitmapImageRep.imageRepWithData(img.TIFFRepresentation),data=rep.representationUsingTypeProperties($.NSBitmapImageFileTypePNG,$.NSDictionary.dictionary);const target=render+'/'+row.kind+'-'+row.mode+'-'+(n+1)+'.png';if(!data.writeToFileAtomically($(target),true))throw Error('Render write failed');pictures.push(target);
+   const annotations=page.annotations;for(let a=0;a<Number(annotations.count);a++){try{const u=ObjC.unwrap(annotations.objectAtIndex(a).action.URL.absoluteString);if(u)links.push(u);}catch(e){}}
+  }
+  if(row.mode==='source-links'&&!links.some(u=>u.includes('__biz=PUBLIC_SAMPLE&mid=123&idx=1&sn=PUBLIC_SAMPLE#wechat_redirect')))errors.push('Missing intact PDF link');
+  files.push({kind:row.kind,mode:row.mode,pdf:row.file,pages:Number(doc.pageCount),text,attributes,links,pictures,errors});
+ }
+ const result={status:files.every(f=>!f.errors.length)?'PASS':'FAIL',sourceReport:input,files};$(JSON.stringify(result,null,2)).writeToFileAtomicallyEncodingError($(output+'/pdf-audit.json'),true,$.NSUTF8StringEncoding,null);
+ if(result.status!=='PASS')throw Error(JSON.stringify(files.filter(f=>f.errors.length).map(f=>({kind:f.kind,mode:f.mode,errors:f.errors}))));
+ return JSON.stringify({status:result.status,files:files.length,pages:files.reduce((n,f)=>n+f.pages,0),report:output+'/pdf-audit.json'});
+}

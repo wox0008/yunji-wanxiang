@@ -1,0 +1,12 @@
+# Hashes refer to exact shipped bytes. No export-ignore for manifested files.
+* text=auto eol=lf
+bank/** -text
+LICENSES/** -text
+LICENSE -text
+*.png binary
+*.jpg binary
+*.gz binary
+*.zip binary
+# Retain the exact independently reviewed upstream notice bytes.
+vendor/IZTRO_BUNDLE_NOTICES.txt whitespace=-blank-at-eof
+vendor/QIMEN_LICENSE whitespace=-blank-at-eol

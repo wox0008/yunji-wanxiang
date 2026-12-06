@@ -1,0 +1,589 @@
+{
+  "packId": "PBL-PRACTICE-TECH-EQUITY",
+  "version": "v3.3.0-launch.1",
+  "generatedAtUtc": "2026-11-10T19:36:07.416Z",
+  "revision": "PRACTICE-TECH-EQUITY-LAUNCH-20261111",
+  "schemaVersion": "WOX_PracticeCatalog_v1",
+  "categories": {
+    "EVENT_JUDGMENT": {
+      "label": "断事",
+      "scoring": "HUMAN_JUDGMENT_ONLY"
+    },
+    "DECISION_ANALYSIS": {
+      "label": "介入时机",
+      "scoring": "NOT_APPLICABLE"
+    }
+  },
+  "methods": [
+    {
+      "method": "QIMEN",
+      "label": "奇门",
+      "availableFor": [
+        "DECISION_ANALYSIS",
+        "EVENT_JUDGMENT"
+      ],
+      "condition": "CURRENT_CAST"
+    },
+    {
+      "method": "MEIHUA",
+      "label": "梅花",
+      "availableFor": [
+        "DECISION_ANALYSIS",
+        "EVENT_JUDGMENT"
+      ],
+      "condition": "CURRENT_CAST"
+    }
+  ],
+  "cases": [
+    {
+      "caseId": "TE-01",
+      "subjectRef": "issuer:tech-equity:TE-01",
+      "subjectName": "Google",
+      "practiceTypes": [
+        "EVENT_JUDGMENT",
+        "DECISION_ANALYSIS"
+      ],
+      "eventJudgment": {
+        "cards": 4,
+        "methods": [
+          "QIMEN",
+          "MEIHUA"
+        ],
+        "condition": "CURRENT_CAST"
+      },
+      "decisionAnalysis": {
+        "cards": 1,
+        "methods": [
+          "QIMEN",
+          "MEIHUA"
+        ],
+        "condition": "CURRENT_CAST"
+      },
+      "reading": {
+        "cards": 0,
+        "methods": []
+      },
+      "fusion": {
+        "groups": []
+      }
+    },
+    {
+      "caseId": "TE-02",
+      "subjectRef": "issuer:tech-equity:TE-02",
+      "subjectName": "Virgin Orbit",
+      "practiceTypes": [
+        "EVENT_JUDGMENT",
+        "DECISION_ANALYSIS"
+      ],
+      "eventJudgment": {
+        "cards": 4,
+        "methods": [
+          "QIMEN",
+          "MEIHUA"
+        ],
+        "condition": "CURRENT_CAST"
+      },
+      "decisionAnalysis": {
+        "cards": 1,
+        "methods": [
+          "QIMEN",
+          "MEIHUA"
+        ],
+        "condition": "CURRENT_CAST"
+      },
+      "reading": {
+        "cards": 0,
+        "methods": []
+      },
+      "fusion": {
+        "groups": []
+      }
+    },
+    {
+      "caseId": "TE-03",
+      "subjectRef": "issuer:tech-equity:TE-03",
+      "subjectName": "Facebook",
+      "practiceTypes": [
+        "EVENT_JUDGMENT",
+        "DECISION_ANALYSIS"
+      ],
+      "eventJudgment": {
+        "cards": 4,
+        "methods": [
+          "QIMEN",
+          "MEIHUA"
+        ],
+        "condition": "CURRENT_CAST"
+      },
+      "decisionAnalysis": {
+        "cards": 1,
+        "methods": [
+          "QIMEN",
+          "MEIHUA"
+        ],
+        "condition": "CURRENT_CAST"
+      },
+      "reading": {
+        "cards": 0,
+        "methods": []
+      },
+      "fusion": {
+        "groups": []
+      }
+    },
+    {
+      "caseId": "TE-04",
+      "subjectRef": "issuer:tech-equity:TE-04",
+      "subjectName": "Solyndra",
+      "practiceTypes": [
+        "EVENT_JUDGMENT",
+        "DECISION_ANALYSIS"
+      ],
+      "eventJudgment": {
+        "cards": 4,
+        "methods": [
+          "QIMEN",
+          "MEIHUA"
+        ],
+        "condition": "CURRENT_CAST"
+      },
+      "decisionAnalysis": {
+        "cards": 1,
+        "methods": [
+          "QIMEN",
+          "MEIHUA"
+        ],
+        "condition": "CURRENT_CAST"
+      },
+      "reading": {
+        "cards": 0,
+        "methods": []
+      },
+      "fusion": {
+        "groups": []
+      }
+    },
+    {
+      "caseId": "TE-05",
+      "subjectRef": "issuer:tech-equity:TE-05",
+      "subjectName": "Rivian",
+      "practiceTypes": [
+        "EVENT_JUDGMENT",
+        "DECISION_ANALYSIS"
+      ],
+      "eventJudgment": {
+        "cards": 4,
+        "methods": [
+          "QIMEN",
+          "MEIHUA"
+        ],
+        "condition": "CURRENT_CAST"
+      },
+      "decisionAnalysis": {
+        "cards": 1,
+        "methods": [
+          "QIMEN",
+          "MEIHUA"
+        ],
+        "condition": "CURRENT_CAST"
+      },
+      "reading": {
+        "cards": 0,
+        "methods": []
+      },
+      "fusion": {
+        "groups": []
+      }
+    },
+    {
+      "caseId": "TE-06",
+      "subjectRef": "issuer:tech-equity:TE-06",
+      "subjectName": "eToys",
+      "practiceTypes": [
+        "EVENT_JUDGMENT",
+        "DECISION_ANALYSIS"
+      ],
+      "eventJudgment": {
+        "cards": 4,
+        "methods": [
+          "QIMEN",
+          "MEIHUA"
+        ],
+        "condition": "CURRENT_CAST"
+      },
+      "decisionAnalysis": {
+        "cards": 1,
+        "methods": [
+          "QIMEN",
+          "MEIHUA"
+        ],
+        "condition": "CURRENT_CAST"
+      },
+      "reading": {
+        "cards": 0,
+        "methods": []
+      },
+      "fusion": {
+        "groups": []
+      }
+    },
+    {
+      "caseId": "TE-LAUNCH-AMAZON",
+      "subjectRef": "issuer:tech-equity:TE-LAUNCH-AMAZON",
+      "subjectName": "Amazon",
+      "practiceTypes": [
+        "EVENT_JUDGMENT",
+        "DECISION_ANALYSIS"
+      ],
+      "eventJudgment": {
+        "cards": 4,
+        "methods": [
+          "QIMEN",
+          "MEIHUA"
+        ],
+        "condition": "CURRENT_CAST"
+      },
+      "decisionAnalysis": {
+        "cards": 1,
+        "methods": [
+          "QIMEN",
+          "MEIHUA"
+        ],
+        "condition": "CURRENT_CAST"
+      },
+      "reading": {
+        "cards": 0,
+        "methods": []
+      },
+      "fusion": {
+        "groups": []
+      }
+    },
+    {
+      "caseId": "TE-LAUNCH-NETFLIX",
+      "subjectRef": "issuer:tech-equity:TE-LAUNCH-NETFLIX",
+      "subjectName": "Netflix",
+      "practiceTypes": [
+        "EVENT_JUDGMENT",
+        "DECISION_ANALYSIS"
+      ],
+      "eventJudgment": {
+        "cards": 4,
+        "methods": [
+          "QIMEN",
+          "MEIHUA"
+        ],
+        "condition": "CURRENT_CAST"
+      },
+      "decisionAnalysis": {
+        "cards": 1,
+        "methods": [
+          "QIMEN",
+          "MEIHUA"
+        ],
+        "condition": "CURRENT_CAST"
+      },
+      "reading": {
+        "cards": 0,
+        "methods": []
+      },
+      "fusion": {
+        "groups": []
+      }
+    },
+    {
+      "caseId": "TE-LAUNCH-TESLA",
+      "subjectRef": "issuer:tech-equity:TE-LAUNCH-TESLA",
+      "subjectName": "Tesla",
+      "practiceTypes": [
+        "EVENT_JUDGMENT",
+        "DECISION_ANALYSIS"
+      ],
+      "eventJudgment": {
+        "cards": 4,
+        "methods": [
+          "QIMEN",
+          "MEIHUA"
+        ],
+        "condition": "CURRENT_CAST"
+      },
+      "decisionAnalysis": {
+        "cards": 1,
+        "methods": [
+          "QIMEN",
+          "MEIHUA"
+        ],
+        "condition": "CURRENT_CAST"
+      },
+      "reading": {
+        "cards": 0,
+        "methods": []
+      },
+      "fusion": {
+        "groups": []
+      }
+    },
+    {
+      "caseId": "TE-LAUNCH-NVIDIA",
+      "subjectRef": "issuer:tech-equity:TE-LAUNCH-NVIDIA",
+      "subjectName": "NVIDIA",
+      "practiceTypes": [
+        "EVENT_JUDGMENT",
+        "DECISION_ANALYSIS"
+      ],
+      "eventJudgment": {
+        "cards": 4,
+        "methods": [
+          "QIMEN",
+          "MEIHUA"
+        ],
+        "condition": "CURRENT_CAST"
+      },
+      "decisionAnalysis": {
+        "cards": 1,
+        "methods": [
+          "QIMEN",
+          "MEIHUA"
+        ],
+        "condition": "CURRENT_CAST"
+      },
+      "reading": {
+        "cards": 0,
+        "methods": []
+      },
+      "fusion": {
+        "groups": []
+      }
+    }
+  ],
+  "evaluationCohorts": {
+    "HISTORICAL_PRACTICE": {
+      "uniqueCases": 10,
+      "issuerClusters": 10,
+      "condition": "CURRENT_CAST",
+      "crossCardReviewAfterCaseExposure": true
+    }
+  },
+  "sealingContract": {
+    "schemaVersion": "WOX_TechEquityCaseSealingContract_v1",
+    "packId": "PBL-PRACTICE-TECH-EQUITY",
+    "packVersion": "v3.2.2",
+    "unit": {
+      "type": "CASE",
+      "groupBy": "caseId",
+      "cases": 10,
+      "questionsPerCase": 5,
+      "label": "按企业归组"
+    },
+    "selection": {
+      "minQuestions": 1,
+      "maxQuestions": 5,
+      "oneMethodPerQuestion": true,
+      "allowedMethods": [
+        "QIMEN",
+        "MEIHUA"
+      ],
+      "sameQuestionTwoMethods": "SAMPLE_ONLY_EXPLICIT_PRIMARY",
+      "note": "整案先选问题与方法；同一题不建议两法同时作答；同题两法只用于对照样本，必须显式主判。"
+    },
+    "preReveal": {
+      "scope": "CASE",
+      "recordAllSelectedBeforeAnyReveal": true,
+      "attemptType": "FIRST",
+      "requiredAnswerFields": [
+        "answerId",
+        "cardId",
+        "caseId",
+        "method",
+        "respondentType",
+        "attemptType",
+        "status",
+        "value",
+        "submittedAtUtc",
+        "sealedAtUtc",
+        "condition",
+        "labelSnapshot",
+        "target",
+        "deadlineUtc",
+        "knownAtCutoff",
+        "cast"
+      ],
+      "castRequired": {
+        "mode": "CURRENT_CAST",
+        "fields": [
+          "castAtUtc",
+          "timezone",
+          "castSource"
+        ]
+      },
+      "sealedAtUtc": "同一案统一封存时间；不得逐题揭晓",
+      "noRevealBeforeSeal": true
+    },
+    "reveal": {
+      "scope": "CASE",
+      "allSelectedAtOnce": true,
+      "revealId": "<caseId>:<sealedBatchId>",
+      "revealAtUtc": "required",
+      "postRevealAttemptType": "REVIEW",
+      "postRevealPriorRecordIds": "列出该案此前记录；不得覆盖 FIRST"
+    },
+    "cohorts": {
+      "EVIDENCE_BINARY": {
+        "questions": 34,
+        "labelStatus": "RESOLVED",
+        "scoring": "CORRECT / WRONG；进入已决分母"
+      },
+      "PENDING_ACTUAL_RETURN": {
+        "questions": 6,
+        "labelStatus": "UNKNOWN",
+        "scoring": "UNRESOLVED；保留在样本与覆盖率，不记 WRONG"
+      },
+      "TIMING_ONLY": {
+        "questions": 10,
+        "mode": "ANALYSIS",
+        "scoring": "NOT_APPLICABLE；只存判断与条件，不做对错"
+      }
+    },
+    "scoring": {
+      "revision": "PRACTICE-SCORER-EVENT-AWARE-3.1",
+      "eventUnit": "cardId（一题一事件）",
+      "primary": "METHOD + answerId；无合参",
+      "reviewRule": "整案揭晓后，同案后续作答记 REVIEW；揭晓前所选作答均记 FIRST",
+      "partialSelection": "未选问题记 NOT_RUN；已选问题按各自 cohort 计分",
+      "labelSnapshot": "封存时复制 card.label；旧记录不回写",
+      "scoredSession": {
+        "BINARY": 40,
+        "note": "40 张 BINARY 卡进入评分；34 已决 + 6 回款待核。"
+      },
+      "storedOnly": {
+        "ANALYSIS": 10,
+        "answerStatus": "NOT_APPLICABLE",
+        "note": "10 张择时卡只存判断与条件，不送入评分分母；若误送，评分器会因 label UNKNOWN 记 UNRESOLVED。"
+      }
+    },
+    "terminal": {
+      "taxonomy": "WOX_TechEquityTerminalTaxonomy_v1",
+      "types": [
+        "IPO",
+        "LIQUIDATION",
+        "OTHER_TERMINAL",
+        "DUE_UNDECIDED"
+      ],
+      "oldQuestionsPreserved": true,
+      "oldScoresPreserved": true,
+      "note": "题面类型与公开结局分开记录；不把 Solyndra 的 IPO 题改成清算题，也不回写旧成绩。"
+    }
+  },
+  "terminalTaxonomy": {
+    "schemaVersion": "WOX_TechEquityTerminalTaxonomy_v1",
+    "questionTypes": {
+      "IPO": 8,
+      "LIQUIDATION": 2
+    },
+    "outcomes": {
+      "IPO": 7,
+      "LIQUIDATION": 3,
+      "OTHER_TERMINAL": 0,
+      "DUE_UNDECIDED": 0
+    },
+    "optionSet": [
+      "IPO",
+      "LIQUIDATION",
+      "OTHER_TERMINAL",
+      "DUE_UNDECIDED"
+    ],
+    "rows": [
+      {
+        "caseId": "TE-01",
+        "cardId": "TE-01::exit_judgment",
+        "terminalType": "IPO",
+        "terminalOutcome": "IPO",
+        "label": "YES",
+        "outcomeType": "IPO",
+        "note": null
+      },
+      {
+        "caseId": "TE-02",
+        "cardId": "TE-02::exit_judgment",
+        "terminalType": "LIQUIDATION",
+        "terminalOutcome": "LIQUIDATION",
+        "label": "YES",
+        "outcomeType": "BANKRUPTCY_LIQUIDATION",
+        "note": null
+      },
+      {
+        "caseId": "TE-03",
+        "cardId": "TE-03::exit_judgment",
+        "terminalType": "IPO",
+        "terminalOutcome": "IPO",
+        "label": "YES",
+        "outcomeType": "IPO",
+        "note": null
+      },
+      {
+        "caseId": "TE-04",
+        "cardId": "TE-04::exit_judgment",
+        "terminalType": "IPO",
+        "terminalOutcome": "LIQUIDATION",
+        "label": "NO",
+        "outcomeType": "BANKRUPTCY_LIQUIDATION",
+        "note": "题面类型与最终结局不同：题面按所问终局分类，结局按 outcomeEvidence 记录。"
+      },
+      {
+        "caseId": "TE-05",
+        "cardId": "TE-05::exit_judgment",
+        "terminalType": "IPO",
+        "terminalOutcome": "IPO",
+        "label": "YES",
+        "outcomeType": "IPO",
+        "note": null
+      },
+      {
+        "caseId": "TE-06",
+        "cardId": "TE-06::exit_judgment",
+        "terminalType": "LIQUIDATION",
+        "terminalOutcome": "LIQUIDATION",
+        "label": "YES",
+        "outcomeType": "BANKRUPTCY_LIQUIDATION",
+        "note": null
+      },
+      {
+        "caseId": "TE-07",
+        "cardId": "TE-07::exit_judgment",
+        "terminalType": "IPO",
+        "terminalOutcome": "IPO",
+        "label": "YES",
+        "outcomeType": "IPO",
+        "note": null
+      },
+      {
+        "caseId": "TE-08",
+        "cardId": "TE-08::exit_judgment",
+        "terminalType": "IPO",
+        "terminalOutcome": "IPO",
+        "label": "YES",
+        "outcomeType": "IPO",
+        "note": null
+      },
+      {
+        "caseId": "TE-09",
+        "cardId": "TE-09::exit_judgment",
+        "terminalType": "IPO",
+        "terminalOutcome": "IPO",
+        "label": "YES",
+        "outcomeType": "IPO",
+        "note": null
+      },
+      {
+        "caseId": "TE-10",
+        "cardId": "TE-10::exit_judgment",
+        "terminalType": "IPO",
+        "terminalOutcome": "IPO",
+        "label": "YES",
+        "outcomeType": "IPO",
+        "note": null
+      }
+    ],
+    "note": "题面类型与公开结局分开；旧 v3.2.1 的题面、标签与成绩不改，v3.2.2 只加分类字段。"
+  }
+}

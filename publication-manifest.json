@@ -1,0 +1,1722 @@
+{
+  "schemaVersion": 1,
+  "release": "Yunji-Open-App-R10.6.0",
+  "scope": "RUNNABLE_APPLICATION_WITH_REVIEWED_LIBRARY",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "sha256": "5d7265cd37200c9fe9e499509c456960754f35103b0a05d3250de5d6d32b00bd",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 发行字节与换行约束；仅两份上游通知保留原空白"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/bug.yml",
+      "sha256": "913654f280e7051e19f96624e892c074b264cc959af785f962aa9455d833881f",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 本次编写的开源准备说明、工具或应用截图"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/case.yml",
+      "sha256": "c28bad91b503fe78ab6e5c6640ffd40f12cf486c6c206d3bc281affd1cf81fe4",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 本次编写的开源准备说明、工具或应用截图"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/source-correction.yml",
+      "sha256": "65c934435ff89135569a4480db08c40b3d45dbcdbb84d23730599f017bf680c9",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 本轮原创说明、题文教学示范、隔离合成数据的真实应用截图、空白试练模板及接入代码；第三方材料仅独立摘要与来源链接"
+    },
+    {
+      "path": ".github/pull_request_template.md",
+      "sha256": "624d1967f4519915fd7e6393f61836efcc0e2e142973abe531266f3e561c6526",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "WOX 本次编写的开源准备说明、工具或应用截图"
+    },
+    {
+      "path": ".github/repository-profile.json",
+      "sha256": "96bf321cfcc117b52e8ef25d6f196671cce257f5c29d75a9445c14b64eb674e1",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 本轮原创说明、题文教学示范、隔离合成数据的真实应用截图、空白试练模板及接入代码；第三方材料仅独立摘要与来源链接"
+    },
+    {
+      "path": ".github/topics.json",
+      "sha256": "936baabf19fa681be8b26883b2aea6dac6641942ff6f17b2bd0e6159e8f75e10",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 原创介绍、使用说明、应用截图及其接入和验证代码；按本地 R10.6.0 功能核对"
+    },
+    {
+      "path": ".github/workflows/check.yml",
+      "sha256": "16eba15cc7d97b9badfe67b8ad2ad1a1dbb23b12d1502c0ff4f05f15412e09fd",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 开放版适配；材料和改动见 docs/APP_RELEASE_SCOPE.md"
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "68193897ca3d496ef7b1a3cb11f3374a127a8e5875491f37a0a28f73b3cd5aea",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 本次编写的开源准备说明、工具或应用截图"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "160e79fc58661359cbeb8b1055467eb12a52332a6ce245f9fb8cb4c845aa6f25",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "WOX 对本候选版本的新撰公开记录"
+    },
+    {
+      "path": "CITATION.cff",
+      "sha256": "56dc0606c8a27dba08651ff6c0ed569f733818621b488f3aed2af38be27a05b2",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 本次编写的开源准备说明、工具或应用截图"
+    },
+    {
+      "path": "CODE_OF_CONDUCT.md",
+      "sha256": "36601799dd5a9ffd9cde2ec45284f4fc2f6715604b3c44352688272604ce18d8",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "WOX 本次编写的开源准备说明、工具或应用截图"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "sha256": "0c9aa7a2bd18f1750369f454139472b3db54fc0456e816fa4a2b8e84c8043017",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "WOX 本次编写的开源准备说明、工具或应用截图"
+    },
+    {
+      "path": "GOVERNANCE.md",
+      "sha256": "0cdecfe0ab3ca2fa2b2e6970cdc7b8330d48658372ec19df37c5391d43cf84e5",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "WOX 本次编写的开源准备说明、工具或应用截图"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "d8a6cc31abc16b6748c7a21f21611f5a1ec33f67d22ca23d7da1c19b95496bee",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 本次编写的开源准备说明、工具或应用截图"
+    },
+    {
+      "path": "LICENSES/AGPL-3.0-only.txt",
+      "sha256": "d8a6cc31abc16b6748c7a21f21611f5a1ec33f67d22ca23d7da1c19b95496bee",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "保留第三方完整许可证原文，归属见 THIRD_PARTY_NOTICES.md"
+    },
+    {
+      "path": "LICENSES/Astronomy-Engine-MIT.txt",
+      "sha256": "690dd98cb13ba4db77c6327deea852a816892bb9debbad5943405c66972f8023",
+      "license": "MIT",
+      "review": "CLEARED",
+      "evidence": "保留第三方完整许可证原文，归属见 THIRD_PARTY_NOTICES.md"
+    },
+    {
+      "path": "LICENSES/CC-BY-SA-4.0.txt",
+      "sha256": "cde7883b9050a1104f4ac19a1572aafd6e5d7323b68351aaf51fbf4beba54966",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "保留第三方完整许可证原文，归属见 THIRD_PARTY_NOTICES.md"
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "ad7e2bfc13f46bef0410c27fe55931b52f39d8009eeb4300ea1621c6e91d5444",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "WOX 开放版发布说明，署名与材料范围"
+    },
+    {
+      "path": "README.md",
+      "sha256": "daf87ceb36d364737244dbcb900f047e02d8a16ff361b2f6ef1dca8e2ba64ed3",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "WOX 开放版发布说明，署名与材料范围"
+    },
+    {
+      "path": "SECURITY.md",
+      "sha256": "671a89a4637b6d3b7bec0f63f317eb568d0557fa9de65f3c37df5e5e392d2a43",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "WOX 本次编写的开源准备说明、工具或应用截图"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "sha256": "f9614da7c9370aa9ab13ba1fd61f748daf06d554245e5d89d6a1d3e6af5bd13c",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "WOX 本次编写的开源准备说明、工具或应用截图"
+    },
+    {
+      "path": "app.mjs",
+      "sha256": "d7d2ed33027b2c0367427e32fe77166929ba04a58d43b8a7cf76246df8497d8c",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 开放版适配；材料和改动见 docs/APP_RELEASE_SCOPE.md"
+    },
+    {
+      "path": "bank.mjs",
+      "sha256": "0f2bf3ebe9aa30b8b85c963e695e67ada5ef56b3091f9a7b45e59fac1d828d54",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 开放版适配；材料和改动见 docs/APP_RELEASE_SCOPE.md"
+    },
+    {
+      "path": "bank/library-catalog.json",
+      "sha256": "2eae5be4b154f4cded9fa5302a905646cf1ab0cc09df703018df32f1f89f67df",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "由实际核定题包生成，来源只汇总到发布者入口"
+    },
+    {
+      "path": "bank/open-cases-r1.json",
+      "sha256": "4b002e9e325dfebe04c78ea7b61499db069cdcb8eab8a63a3fa5827c8d2b6606",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "WOX 原创设问；公告背景仅独立摘要，NVIDIA、Tesla、USTR、SEC 原站核对，出生仅最少盘面数据与来源链接"
+    },
+    {
+      "path": "bank/practice-delivery-r96/CANDIDATES.json",
+      "sha256": "3f79d6a844c178a45380215b999b8ff2fe73c5803a3a1a87aeb8226eb9fefb51",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "WOX 开源发行目录，仅枚举随包题卷，无旧包与内网引用"
+    },
+    {
+      "path": "bank/practice-delivery-r96/DISPLAY-MAP.json",
+      "sha256": "a39a1bbb9f03d6297c19eaa345e7a7a38c67a88e2bca7319ec0df8a275a2eeb1",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "WOX 开源发行目录，仅枚举随包题卷，无旧包与内网引用"
+    },
+    {
+      "path": "bank/practice-delivery-r96/v3.3.0-launch.1/FILES.sha256",
+      "sha256": "8c19403616a657be36de3b0110aa2d690dca69e4e16a1da48f6a24aaa83aca45",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "bank/practice-delivery-r96/v3.3.0-launch.1/MATERIALS-REVIEW.json"
+    },
+    {
+      "path": "bank/practice-delivery-r96/v3.3.0-launch.1/MATERIALS-REVIEW.json",
+      "sha256": "98b4e1d304a33546d95819ed52b50a77a200f9d6ef3a021b6869826bf3402684",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "bank/practice-delivery-r96/v3.3.0-launch.1/MATERIALS-REVIEW.json"
+    },
+    {
+      "path": "bank/practice-delivery-r96/v3.3.0-launch.1/README.md",
+      "sha256": "ee0524d12d23651cd73ef295f4accffd74594b51f19bd0af3dd4ca5a8f01218f",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "bank/practice-delivery-r96/v3.3.0-launch.1/MATERIALS-REVIEW.json"
+    },
+    {
+      "path": "bank/practice-delivery-r96/v3.3.0-launch.1/SEALING-CONTRACT.json",
+      "sha256": "e816fe97f6073a2fc9b171bd46f8a587cdfb5179dc3c7639b6b6f85e16ec4fbd",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "bank/practice-delivery-r96/v3.3.0-launch.1/MATERIALS-REVIEW.json"
+    },
+    {
+      "path": "bank/practice-delivery-r96/v3.3.0-launch.1/SOURCE-REVIEW.json",
+      "sha256": "0dd87279673681c4579532a0decb19be4b609edf6a0d964a176fdc60d6088093",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "bank/practice-delivery-r96/v3.3.0-launch.1/MATERIALS-REVIEW.json"
+    },
+    {
+      "path": "bank/practice-delivery-r96/v3.3.0-launch.1/TERMINAL-TAXONOMY.json",
+      "sha256": "4fdd656fd6eeb15c1898e3865273071c6a91f85bd162b052dfff5af07efa28e3",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "bank/practice-delivery-r96/v3.3.0-launch.1/MATERIALS-REVIEW.json"
+    },
+    {
+      "path": "bank/practice-delivery-r96/v3.3.0-launch.1/VERSION",
+      "sha256": "189d89e0a68e636463ca6118460545e85e563b6a7da45c98fda575f28f51c0b3",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "bank/practice-delivery-r96/v3.3.0-launch.1/MATERIALS-REVIEW.json"
+    },
+    {
+      "path": "bank/practice-delivery-r96/v3.3.0-launch.1/cards.json",
+      "sha256": "425c5506722ff2a43a0e4226c5215504a5cd36016244dd69b08ee7303e28326d",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "bank/practice-delivery-r96/v3.3.0-launch.1/MATERIALS-REVIEW.json"
+    },
+    {
+      "path": "bank/practice-delivery-r96/v3.3.0-launch.1/cases.json",
+      "sha256": "14e6989eed4c5b1ea05f95cec03024c8f12a8ca94482a2e09eeb71451520036d",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "bank/practice-delivery-r96/v3.3.0-launch.1/MATERIALS-REVIEW.json"
+    },
+    {
+      "path": "bank/practice-delivery-r96/v3.3.0-launch.1/catalog.json",
+      "sha256": "d1352e88eea7514b672a5408bca311019eac5ed4c78770e5f4b643cfec1886cd",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "bank/practice-delivery-r96/v3.3.0-launch.1/MATERIALS-REVIEW.json"
+    },
+    {
+      "path": "bank/practice-delivery-r96/v3.3.0-launch.1/manifest.json",
+      "sha256": "a5c641fa2449eb5999954308f9369a6c279078d44145ec735fe6d376424f6b17",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "bank/practice-delivery-r96/v3.3.0-launch.1/MATERIALS-REVIEW.json"
+    },
+    {
+      "path": "bank/practice-delivery-r96/v3.3.0-launch.1/preserved-contracts.json",
+      "sha256": "20bcb2781446a5e6d1b9628927c592174fb4b3805298483564a33f19d6237f4b",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "bank/practice-delivery-r96/v3.3.0-launch.1/MATERIALS-REVIEW.json"
+    },
+    {
+      "path": "bank/practice-delivery-r96/v3.3.0-launch.1/scoring/practice-scorer.mjs",
+      "sha256": "94bbf8d218626a9df386688e7a74b83928c705439c0fe415cf0dbde76e4b60ea",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "bank/practice-delivery-r96/v3.3.0-launch.1/MATERIALS-REVIEW.json"
+    },
+    {
+      "path": "bank/practice-delivery-r96/v3.3.0-launch.1/scoring/rule-scope.mjs",
+      "sha256": "e1697ed8397b9dc1dae50704016aacd4f2b55dc488cc007e9b99e285b93bbe7e",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "bank/practice-delivery-r96/v3.3.0-launch.1/MATERIALS-REVIEW.json"
+    },
+    {
+      "path": "bank/practice-delivery-r96/v3.3.0-launch.1/scoring/unified-scorer-metrics.mjs",
+      "sha256": "ce4ed4842b017e79bb2106921354ca8a4baa5ee08832425fc3ecbec05e1c631e",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "bank/practice-delivery-r96/v3.3.0-launch.1/MATERIALS-REVIEW.json"
+    },
+    {
+      "path": "bank/practice-delivery-r96/v3.3.0-launch.1/scoring/unified-scorer-model.mjs",
+      "sha256": "3083e47d109fa9c894446e1b8b45eb7c8896e5361e05ba3dd109802b2d120316",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "bank/practice-delivery-r96/v3.3.0-launch.1/MATERIALS-REVIEW.json"
+    },
+    {
+      "path": "bank/practice-delivery-r96/v3.3.0-launch.1/scoring/unified-scorer.mjs",
+      "sha256": "158baad00b2508baa89d46a0a8ed347f9e57abf55c992ed58b826fad4c4b24fd",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "bank/practice-delivery-r96/v3.3.0-launch.1/MATERIALS-REVIEW.json"
+    },
+    {
+      "path": "bank/practice-delivery-r96/v3.4.0-open.1/FILES.sha256",
+      "sha256": "671ceb427487af43e84bc33a3e74d24f042c40c67147f37cd29bb8a3bb8c08ad",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "独立核对 NPS 出生约时、NARA 结局；移除资料库摘录；保留 WOX 固定输入盘面与原设问"
+    },
+    {
+      "path": "bank/practice-delivery-r96/v3.4.0-open.1/VERSION",
+      "sha256": "c2d7cde152b6530faa5bc7f02630f7984eeb7c1f3984c22721472e9d3bc44ddf",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "独立核对 NPS 出生约时、NARA 结局；移除资料库摘录；保留 WOX 固定输入盘面与原设问"
+    },
+    {
+      "path": "bank/practice-delivery-r96/v3.4.0-open.1/cards.json",
+      "sha256": "b836978721b8c0f34086347b5e7c45a622f3fe6e1f437f5adfd6818c14807b3c",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "独立核对 NPS 出生约时、NARA 结局；移除资料库摘录；保留 WOX 固定输入盘面与原设问"
+    },
+    {
+      "path": "bank/practice-delivery-r96/v3.4.0-open.1/cases.json",
+      "sha256": "fe29beb121b3cf4ad53db3485c5e69c40e92552b91abad1d3a5b52b6f2382e08",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "独立核对 NPS 出生约时、NARA 结局；移除资料库摘录；保留 WOX 固定输入盘面与原设问"
+    },
+    {
+      "path": "bank/practice-delivery-r96/v3.4.0-open.1/manifest.json",
+      "sha256": "45ad3acc3923a61b9168ffc06309f07ce3a4c6378223967895e1292ae01d630b",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "独立核对 NPS 出生约时、NARA 结局；移除资料库摘录；保留 WOX 固定输入盘面与原设问"
+    },
+    {
+      "path": "bank/practice-delivery-r96/v3.4.0-open.1/scoring/practice-scorer.mjs",
+      "sha256": "94bbf8d218626a9df386688e7a74b83928c705439c0fe415cf0dbde76e4b60ea",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 已核首发题包同版评分器；与既有评分口径一致"
+    },
+    {
+      "path": "bank/practice-delivery-r96/v3.4.0-open.1/scoring/rule-scope.mjs",
+      "sha256": "e1697ed8397b9dc1dae50704016aacd4f2b55dc488cc007e9b99e285b93bbe7e",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 已核首发题包同版评分器；与既有评分口径一致"
+    },
+    {
+      "path": "bank/practice-delivery-r96/v3.4.0-open.1/scoring/unified-scorer-metrics.mjs",
+      "sha256": "ce4ed4842b017e79bb2106921354ca8a4baa5ee08832425fc3ecbec05e1c631e",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 已核首发题包同版评分器；与既有评分口径一致"
+    },
+    {
+      "path": "bank/practice-delivery-r96/v3.4.0-open.1/scoring/unified-scorer-model.mjs",
+      "sha256": "3083e47d109fa9c894446e1b8b45eb7c8896e5361e05ba3dd109802b2d120316",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 已核首发题包同版评分器；与既有评分口径一致"
+    },
+    {
+      "path": "bank/practice-delivery-r96/v3.4.0-open.1/scoring/unified-scorer.mjs",
+      "sha256": "158baad00b2508baa89d46a0a8ed347f9e57abf55c992ed58b826fad4c4b24fd",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 已核首发题包同版评分器；与既有评分口径一致"
+    },
+    {
+      "path": "bank/practice-delivery-r96/v3.4.1-open.1/FILES.sha256",
+      "sha256": "80f4cb27be8ae68192d8cf19521a46f931bfbdd7bed6a9414ac818c28ce0c236",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "WOX 重新设问；逐题只分发独立表述与巨潮、纳斯达克、NASA 结局链接"
+    },
+    {
+      "path": "bank/practice-delivery-r96/v3.4.1-open.1/VERSION",
+      "sha256": "7b1651d387b67856624a0a8c35fa6126a83526a2a457dbce8d96fef980f9b005",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "WOX 重新设问；逐题只分发独立表述与巨潮、纳斯达克、NASA 结局链接"
+    },
+    {
+      "path": "bank/practice-delivery-r96/v3.4.1-open.1/cards.json",
+      "sha256": "d16f9aa49cb895633a7ddf0ca99b611669507123bca2cebf42d90c8ebf0ed309",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "WOX 重新设问；逐题只分发独立表述与巨潮、纳斯达克、NASA 结局链接"
+    },
+    {
+      "path": "bank/practice-delivery-r96/v3.4.1-open.1/cases.json",
+      "sha256": "62752f73253048b14d187459f67dfa3cf3c16458e73b854199e2b204376f7ef1",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "WOX 重新设问；逐题只分发独立表述与巨潮、纳斯达克、NASA 结局链接"
+    },
+    {
+      "path": "bank/practice-delivery-r96/v3.4.1-open.1/manifest.json",
+      "sha256": "189e74f7aebdb2bcd326d08e6d33bc79d251dcc08cc5223d8355a5011b60fe4d",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "WOX 重新设问；逐题只分发独立表述与巨潮、纳斯达克、NASA 结局链接"
+    },
+    {
+      "path": "bank/practice-delivery-r96/v3.4.1-open.1/scoring/practice-scorer.mjs",
+      "sha256": "94bbf8d218626a9df386688e7a74b83928c705439c0fe415cf0dbde76e4b60ea",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 已核首发题包同版评分器；与既有评分口径一致"
+    },
+    {
+      "path": "bank/practice-delivery-r96/v3.4.1-open.1/scoring/rule-scope.mjs",
+      "sha256": "e1697ed8397b9dc1dae50704016aacd4f2b55dc488cc007e9b99e285b93bbe7e",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 已核首发题包同版评分器；与既有评分口径一致"
+    },
+    {
+      "path": "bank/practice-delivery-r96/v3.4.1-open.1/scoring/unified-scorer-metrics.mjs",
+      "sha256": "ce4ed4842b017e79bb2106921354ca8a4baa5ee08832425fc3ecbec05e1c631e",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 已核首发题包同版评分器；与既有评分口径一致"
+    },
+    {
+      "path": "bank/practice-delivery-r96/v3.4.1-open.1/scoring/unified-scorer-model.mjs",
+      "sha256": "3083e47d109fa9c894446e1b8b45eb7c8896e5361e05ba3dd109802b2d120316",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 已核首发题包同版评分器；与既有评分口径一致"
+    },
+    {
+      "path": "bank/practice-delivery-r96/v3.4.1-open.1/scoring/unified-scorer.mjs",
+      "sha256": "158baad00b2508baa89d46a0a8ed347f9e57abf55c992ed58b826fad4c4b24fd",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 已核首发题包同版评分器；与既有评分口径一致"
+    },
+    {
+      "path": "bank/practice-delivery/ACTIVE.json",
+      "sha256": "ce89389a8a9d289ca1ed4d0ef8d8c4fdea0ddfe48e1878cf64bdb59efd7fbef8",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "WOX 开源发行目录，仅枚举随包题卷，无旧包与内网引用"
+    },
+    {
+      "path": "chart-presets.mjs",
+      "sha256": "e6dd7e8fea0cd36ddc107f826183b9e1cb0e2bf4d0fd16cd0f08115a5d145afb",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 自有应用代码，按本次开源准备指令整理"
+    },
+    {
+      "path": "core/astro.mjs",
+      "sha256": "1bb6d8e75850abe0e3ae648c8a4b97a2013b591ff3c6738ffd025449c02396cc",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 自有应用代码，按本次开源准备指令整理"
+    },
+    {
+      "path": "core/bagua.mjs",
+      "sha256": "04d548e830ecc48da1d5bec00d7912cae4a0117b16457ac6b5008aa601f3bdad",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 自有应用代码，按本次开源准备指令整理"
+    },
+    {
+      "path": "core/bazi.mjs",
+      "sha256": "22eb7f5526c28a9e843a6a1c266d21101badcb2a6f682430e2e2822b5c114bd1",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 自有应用代码，按本次开源准备指令整理"
+    },
+    {
+      "path": "core/case-tools.mjs",
+      "sha256": "6108033f2619b20dc587d2ab4dad8107e0d237397a1fffa0f44aa09979ee9634",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 开放版适配；材料和改动见 docs/APP_RELEASE_SCOPE.md"
+    },
+    {
+      "path": "core/chart-date.mjs",
+      "sha256": "bc818bda38846b1673035b16cd7df73c5154eaefce2190e2eab7969a828c01a8",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 自有应用代码，按本次开源准备指令整理"
+    },
+    {
+      "path": "core/chart-references-ui.mjs",
+      "sha256": "18bcdb0be58e3e19b420307ba6228ae199a85eff4f8a81eee1d8a3e0b53178de",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 自有应用代码，按本次开源准备指令整理"
+    },
+    {
+      "path": "core/chart-references.mjs",
+      "sha256": "2eae51465fe2cb7bda6ccf00976af7ffe135946bcb0299f056551156723cc375",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 盘面投影与规则实现；iztro 宫干四化及古籍转录归属见 docs/APP_RELEASE_SCOPE.md"
+    },
+    {
+      "path": "core/demo-exposure.mjs",
+      "sha256": "9180a7850a7f169a2aa8c790c507ce16ddb1378d800fd36d61f3c72a3ebb8c4e",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 本轮原创示范参阅衔接代码、回归测试及空白试练表；不新增第三方题文或个人案例"
+    },
+    {
+      "path": "core/entry-route.mjs",
+      "sha256": "d1923af6deafc3d26c46aafb7be44cc16f2e424fa1dacaa5cd7f7108687471a9",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 原创介绍、使用说明、应用截图及其接入和验证代码；按本地 R10.6.0 功能核对"
+    },
+    {
+      "path": "core/free-results.mjs",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX application source and synthetic regression tests",
+      "sha256": "71ab36c80142a2fe7ee3480d7187aa4ab8215ea85c273cb8ef8a84ffdb989f3c"
+    },
+    {
+      "path": "core/ganzhi.mjs",
+      "sha256": "e7f25d5490996ee9b70c72956dbc039957c75b025a6959eb7afc1de762950139",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 自有应用代码，按本次开源准备指令整理"
+    },
+    {
+      "path": "core/hex-input.mjs",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX application source and synthetic regression tests",
+      "sha256": "30dcfd081944b6afbafe638f526ee8831680132eac648ce589044970d43653dd"
+    },
+    {
+      "path": "core/import-file.mjs",
+      "sha256": "a5e870a69a38e448c38d53ecb7a319c5572b1acf13a7b99e8e2700304cabb697",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX authored source; no third-party material"
+    },
+    {
+      "path": "core/import-worker.mjs",
+      "sha256": "a3cb5528c9f4d5a395b5566c105bce24460dbe082efe4bcd6b7ee1edf0b4fd4f",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX authored source; no third-party material"
+    },
+    {
+      "path": "core/library-catalog.mjs",
+      "sha256": "04b0ce92ff54aece5a8679b2a175a30be389dfa3f40bbe94c6564d05e6eed512",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 开放版适配；材料和改动见 docs/APP_RELEASE_SCOPE.md"
+    },
+    {
+      "path": "core/library-search.mjs",
+      "sha256": "3f7aae846d9ea0a19f51364af0b2578a59931480cb670d172f8eee00ece02879",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 自有应用代码，按本次开源准备指令整理"
+    },
+    {
+      "path": "core/liuyao.mjs",
+      "sha256": "cd9b3ddfecd74d24683f252087f5803dbb5caf2701f00c77b698d9ec496599a1",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 自有应用代码，按本次开源准备指令整理"
+    },
+    {
+      "path": "core/lunar.mjs",
+      "sha256": "7c0851f9b308fcbf2c9ef730a5ba59dd78be8c4a7277563168f4d2eb3327166a",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 自有应用代码，按本次开源准备指令整理"
+    },
+    {
+      "path": "core/meihua.mjs",
+      "sha256": "363e826e5c8a21bc488f3b362c313528e54fefef51ae8fd5802b768f18e718ca",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 自有应用代码，按本次开源准备指令整理"
+    },
+    {
+      "path": "core/method-provenance-ui.mjs",
+      "sha256": "512d53fddd5b16822e92fb5c41db9b89686952799b39d4ca1cb6d055ad086488",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX authored implementation or synthetic test fixture; no third-party material"
+    },
+    {
+      "path": "core/method-provenance.mjs",
+      "sha256": "55c563d0214d5cc1764f6d97d8ef1acd9c7825bf05b52b6dd06829d145b130c5",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX authored implementation or synthetic test fixture; no third-party material"
+    },
+    {
+      "path": "core/natal-comparison.mjs",
+      "sha256": "fce865c2b5958698a2591d791b904585119e35e532844757da18ba590b5ab3be",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX authored practitioner workflow and regression code; no third-party case data"
+    },
+    {
+      "path": "core/notebook-search.mjs",
+      "sha256": "5f89851d96799f142b0c02b76c1ff37ea5545133290f8a4fe926864b41ee4430",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 自有应用代码，按本次开源准备指令整理"
+    },
+    {
+      "path": "core/practice-learning.mjs",
+      "sha256": "b4c85f82841a6baea2c101f0dbfbf9750df5c84dd2c78f75533c707c79891a4f",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 自有应用代码，按本次开源准备指令整理"
+    },
+    {
+      "path": "core/practice-resume.mjs",
+      "sha256": "4ef64c5afc4534a92f3b91a92cf8f23cab27f004ca275c04a8e4d37a6803e429",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 自有应用代码，按本次开源准备指令整理"
+    },
+    {
+      "path": "core/practitioner-workflow.mjs",
+      "sha256": "7919e8fe1c4353d27af109687469c62733ca6ec0f8e7cd9d65fa7f23f483bb23",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX authored practitioner workflow and regression code; no third-party case data"
+    },
+    {
+      "path": "core/privacy.mjs",
+      "sha256": "95526d00d5e635ca624d4fe3bef102d53e6f553abc8ec83e623a7faf490be12d",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "docs/LICENSE_SCOPE.md"
+    },
+    {
+      "path": "core/prospective.mjs",
+      "sha256": "026559843248f1ebfdd96f2afdbf1d0e702cb6d12dfe08f94885a6cd1bffde4c",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 自有应用代码，按本次开源准备指令整理"
+    },
+    {
+      "path": "core/qimen-adapter.mjs",
+      "sha256": "e51f8c9ed1dbadec6c0c585a7c389d2eb07b53b804b8eb248e5c05195c05b032",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 自有应用代码，按本次开源准备指令整理"
+    },
+    {
+      "path": "core/qimen-classical-excerpts.mjs",
+      "sha256": "5f3eaf385a1df30f0dd9ace78a47b41707dedce229b1032fab69d6918467d4c9",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "维基文库固定修订 2353651、2082234；摘录、繁体显示与条件提要；原典未做影印校勘，见 docs/APP_RELEASE_SCOPE.md"
+    },
+    {
+      "path": "core/qimen-classical-keying.mjs",
+      "sha256": "e099ef2f50dd62e76a6f8e9a8f9d005746fc0dd6fd92a087b117ba3b6c350858",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 盘面投影与规则实现；iztro 宫干四化及古籍转录归属见 docs/APP_RELEASE_SCOPE.md"
+    },
+    {
+      "path": "core/qimen-core.mjs",
+      "sha256": "6bed2f1763b80ff88931b71db0b09cfc680b92a69931538abbc211df81257dac",
+      "license": "MIT",
+      "review": "CLEARED",
+      "evidence": "docs/COMPONENT_LICENSES.json"
+    },
+    {
+      "path": "core/qimen-structural-rules.mjs",
+      "sha256": "d7e26a1ee86c1d30562eba279f11dcbb7ddd9223bf017ac7b4f25c2c36b9ab40",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 盘面投影与规则实现；iztro 宫干四化及古籍转录归属见 docs/APP_RELEASE_SCOPE.md"
+    },
+    {
+      "path": "core/question-provenance.mjs",
+      "sha256": "eb1ff74c7b5a3a8033f1a0a3f267f559c8a75655cab3d29e3c9a8c31751c0330",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 自有应用代码，按本次开源准备指令整理"
+    },
+    {
+      "path": "core/record-integrity.mjs",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX application source and synthetic regression tests",
+      "sha256": "17b312caeb5ebfaec24324c70fea95027dbfdedf47643744f5e8ebd041c20683"
+    },
+    {
+      "path": "core/reference-sources.json",
+      "sha256": "62331ce701074739514468fd3743a53b3fe56d446719a71f3682401a190765fe",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "WOX 来源索引，仅含文献版本与组件事实"
+    },
+    {
+      "path": "core/reference-workbook-results.mjs",
+      "sha256": "f6f213835a622a395ae4990822b54958f392b883d19718f17791475231013747",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 答卷流程与古例整理；赛事只随包分发目录和独立答卷程序"
+    },
+    {
+      "path": "core/reference-workbooks.mjs",
+      "sha256": "b9f2591616be461e6964f2625eecc2fa9106f322aaa2ddd3faaa856121d794a2",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 答卷流程与古例整理；赛事只随包分发目录和独立答卷程序"
+    },
+    {
+      "path": "core/share-privacy.mjs",
+      "sha256": "2ac165f36e15a8277088d988c6a7365b3798f121e9d25ac766dba451318ffb89",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX authored source; no third-party material"
+    },
+    {
+      "path": "core/source-attribution.mjs",
+      "sha256": "bad2b9933f505a6539888e704d25e0fd43139919ac8ea29a329243c1136b2e94",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 本轮原创来源标注与出处修复代码、合成回归及浏览器验收；不含第三方材料原文或用户资料"
+    },
+    {
+      "path": "core/ui-actions.mjs",
+      "sha256": "bc437faa80cded2ea4935996c1fcf0ee817285992e8a2e89c32f0c18cbff84ba",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX authored source; no third-party material"
+    },
+    {
+      "path": "core/usage-counts.mjs",
+      "sha256": "b553bd18748b6fec33dceda55f8d7683829562bacd77a2e0e85eeb6c9035e26e",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 本次编写的隐私保护与汇总计数代码及测试"
+    },
+    {
+      "path": "core/weekly-study.mjs",
+      "sha256": "2eee2a34ae658c2a4866cd8773f7a33219502acec38259ea9d5db49e45eb110a",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 自有应用代码，按本次开源准备指令整理"
+    },
+    {
+      "path": "core/western-view.mjs",
+      "sha256": "40dc4e81562c158d07a8b360499a7d908018bdbb8aedd12f39b777a0eed974fc",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 自有应用代码，按本次开源准备指令整理"
+    },
+    {
+      "path": "core/yaogua.mjs",
+      "sha256": "0ab4e35c7f85776dd950156b84e34dac0ea46278520204d0252fd947b25954b2",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 自有应用代码，按本次开源准备指令整理"
+    },
+    {
+      "path": "core/zhouyi-texts.mjs",
+      "sha256": "217e70b6cdfb6626cc3f7df2751523844ca9fce8b91903fc889148ae263bd4e3",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "docs/LICENSE_SCOPE.md"
+    },
+    {
+      "path": "core/ziwei-adapter.mjs",
+      "sha256": "21ef6046bf994b2e604b4dbc2f5c69808f5f1e7c6315b4578144a7f6f2e5f7f2",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 自有应用代码，按本次开源准备指令整理"
+    },
+    {
+      "path": "docs/APP_RELEASE_SCOPE.md",
+      "sha256": "36458be451c80570758d43529cb43c116f25df3b60de890e3445da28c2c43342",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "WOX 开放版发布说明，署名与材料范围"
+    },
+    {
+      "path": "docs/CASE_TEMPLATE.md",
+      "sha256": "333530e1f2abffa3beeac0517b900e56ab10b4da1938aa4f1e44fddeaa638db0",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "WOX 本次编写的开源准备说明、工具或应用截图"
+    },
+    {
+      "path": "docs/COMMUNITY_LAUNCH.md",
+      "sha256": "1c735161087e248409ba7734758ba5abe512bd5078b3be6ed0105eaa0b59ec77",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "WOX 本轮原创说明、题文教学示范、隔离合成数据的真实应用截图、空白试练模板及接入代码；第三方材料仅独立摘要与来源链接"
+    },
+    {
+      "path": "docs/COMPONENT_LICENSES.json",
+      "sha256": "a1e0689ed6316820a5e57e250152684b0368edf8ea10808ae5fae121f6068bf6",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "docs/LICENSE_SCOPE.md"
+    },
+    {
+      "path": "docs/CONTRIBUTION_PERMISSION.md",
+      "sha256": "0a3865ceb67312eceb4342b5e85249b835a53e474d591e9792a8291a62520ffe",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "docs/LICENSE_SCOPE.md"
+    },
+    {
+      "path": "docs/DISCOVERY_RELEASE.md",
+      "sha256": "cd46f0645ad252a8426a497800b4351520afcd775caaa801549dc31f0be76765",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "WOX 原创介绍、使用说明、应用截图及其接入和验证代码；按本地 R10.6.0 功能核对"
+    },
+    {
+      "path": "docs/FIRST_CONTRIBUTIONS.md",
+      "sha256": "b499659efaa65d868e665bb893c4510d2fb1d840dfdacd41a6b7f167becbf1e2",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "WOX 本轮原创说明、题文教学示范、隔离合成数据的真实应用截图、空白试练模板及接入代码；第三方材料仅独立摘要与来源链接"
+    },
+    {
+      "path": "docs/GITHUB_FIRST_RELEASE.md",
+      "sha256": "5dd676465702c20631977e08364acf1d25da8d68cf8fab846234410d517801c9",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "WOX 开放版适配；材料和改动见 docs/APP_RELEASE_SCOPE.md"
+    },
+    {
+      "path": "docs/LAUNCH_CASES.md",
+      "sha256": "83f362617f28238e875276d73799eb96e1fbab0bbeb698c785fe7ee7273b2922",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "docs/LICENSE_SCOPE.md"
+    },
+    {
+      "path": "docs/LICENSE_SCOPE.md",
+      "sha256": "29a934ccd501f84a9c1f1f3d4edb088b56a1cc1e839782ae8a44f2e5fdecf7e7",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "WOX 本次编写的开源准备说明、工具或应用截图"
+    },
+    {
+      "path": "docs/MATERIALS_REVIEW.md",
+      "sha256": "264d90d3de2f15d26ae5b1d1f74da55233321f29360e19b6cf22c86dbc311ff3",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "docs/LICENSE_SCOPE.md"
+    },
+    {
+      "path": "docs/OPEN_SOURCE.md",
+      "sha256": "e74847205fea0c122b7c7ac6ce57267bee733a2e2d3bd61b01dece83ad967171",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "WOX 开放版适配；材料和改动见 docs/APP_RELEASE_SCOPE.md"
+    },
+    {
+      "path": "docs/PERMISSION_REQUESTS.md",
+      "sha256": "ae4c7021a6fdb9b270bf150eb106a2935989dd9281263bb91d5a40ae59876bc9",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "docs/LICENSE_SCOPE.md"
+    },
+    {
+      "path": "docs/PRACTITIONER_PARTICIPANTS.csv",
+      "sha256": "00cf1978ef43a85d87f37c4ed82a9a9b64b81268a93fd8b76d18bdeab2dcec37",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "WOX 本轮原创示范参阅衔接代码、回归测试及空白试练表；不新增第三方题文或个人案例"
+    },
+    {
+      "path": "docs/PRACTITIONER_TRIAL.csv",
+      "sha256": "5f778191b60a59b1a3d4bae9cb326ac338de26c2fc9185ea33aba2876887cf4c",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "WOX 本轮原创说明、题文教学示范、隔离合成数据的真实应用截图、空白试练模板及接入代码；第三方材料仅独立摘要与来源链接"
+    },
+    {
+      "path": "docs/PRACTITIONER_TRIAL.md",
+      "sha256": "82e9d6c0bfcd1a0667795eccdf5b9261acd2740705449bba3de743c4459fb17e",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "WOX 本轮原创说明、题文教学示范、隔离合成数据的真实应用截图、空白试练模板及接入代码；第三方材料仅独立摘要与来源链接"
+    },
+    {
+      "path": "docs/PRIVACY.md",
+      "sha256": "15a14d8b31b5a493d05ba11be02b1da7d23e276020c2f0b1aa76a281ec0e1e1b",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "WOX 开放版适配；材料和改动见 docs/APP_RELEASE_SCOPE.md"
+    },
+    {
+      "path": "docs/RELEASE_EDITIONS.md",
+      "sha256": "2c04c206b8719f058b9f0a5c40cbfc7197123bafddf704cce145b23dce26cd8b",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "WOX 本轮原创说明、题文教学示范、隔离合成数据的真实应用截图、空白试练模板及接入代码；第三方材料仅独立摘要与来源链接"
+    },
+    {
+      "path": "docs/RELEASE_SAFETY.md",
+      "sha256": "6a1d795e019a5f37665acabda0a7b58106367ec1c2162dfb15d86359bf7ef98f",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "WOX 开放版适配；材料和改动见 docs/APP_RELEASE_SCOPE.md"
+    },
+    {
+      "path": "docs/SHARE_CREATE_DRAFT.md",
+      "sha256": "5a4d6680d91a3862dc115a8a0d6c6322c906d084369c54de11422eb478384580",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "WOX 原创介绍、使用说明、应用截图及其接入和验证代码；按本地 R10.6.0 功能核对"
+    },
+    {
+      "path": "docs/SOURCE_POLICY.md",
+      "sha256": "3bc67833fd161d9c0f771bf6130f19cd5079dec62e0fa215812df56fcbf857d7",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "WOX 本次编写的开源准备说明、工具或应用截图"
+    },
+    {
+      "path": "docs/TESTING.md",
+      "sha256": "177b52988f2f7dc9b64fb2b5eabb70322f4907e4430159e445325777e3499c8a",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "WOX 原创数据接续修复、合成回归测试或开发说明，不包含真实用户记录或第三方题文"
+    },
+    {
+      "path": "docs/USAGE.en.md",
+      "sha256": "e1552b0fcf9a074fbb22863a873cb240d31d50fea4787c8b6c842234edad1f65",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "WOX 原创介绍、使用说明、应用截图及其接入和验证代码；按本地 R10.6.0 功能核对"
+    },
+    {
+      "path": "docs/USAGE.md",
+      "sha256": "484b4d1208c9c8ac5ea63630ab6758c5aa37a90f637a9705b5658d8ca87f5471",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "WOX 本次编写的开源准备说明、工具或应用截图"
+    },
+    {
+      "path": "docs/WORKED_EXAMPLE.en.md",
+      "sha256": "555cf5c9d11469f11a4d1e259869f0935161cadaffacfb6598afc591cfe1ddab",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "WOX 本轮原创说明、题文教学示范、隔离合成数据的真实应用截图、空白试练模板及接入代码；第三方材料仅独立摘要与来源链接"
+    },
+    {
+      "path": "docs/WORKED_EXAMPLE.md",
+      "sha256": "d7631d11e19981be2ebd9acdcb8102b79b38ed25ec9e57734cf1bd075c0d8932",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "WOX 本轮原创说明、题文教学示范、隔离合成数据的真实应用截图、空白试练模板及接入代码；第三方材料仅独立摘要与来源链接"
+    },
+    {
+      "path": "docs/images/home.png",
+      "sha256": "b74a087bbe3d4c82483fee429010c3ded6cbd0fbc8fa3b2ed097b8d5d26760dd",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "WOX 本次编写的开源准备说明、工具或应用截图"
+    },
+    {
+      "path": "docs/source-inventory.json",
+      "sha256": "cd486de6851f24915f74f7ac43f22af83260e0e6d6793acec967038a6d906c36",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "由开放版实际题包生成"
+    },
+    {
+      "path": "index.html",
+      "sha256": "a88679734dad7f224a8491382d741e3cf506688c1c1f8813391873f77faf421a",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 自有应用代码，按本次开源准备指令整理"
+    },
+    {
+      "path": "intro/assets/demo-exposure.mjs",
+      "sha256": "74131c7a3a5acd2140ffd67601ab8195b4e75e1f49b0cc31af4ab839c3dbcdb1",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 本轮原创示范参阅衔接代码、回归测试及空白试练表；不新增第三方题文或个人案例"
+    },
+    {
+      "path": "intro/assets/home.png",
+      "sha256": "9c8d1cce0928e736a8e7d4579c0daa7737837c83d4c4604cd1fd09fd65e3fa6e",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "WOX 原创介绍、使用说明、应用截图及其接入和验证代码；按本地 R10.6.0 功能核对"
+    },
+    {
+      "path": "intro/assets/mark.svg",
+      "sha256": "ac3f6ef581aef9ae3d54f6d0de264b9c3d4b80e9985c141b5efc2ad4f15d5bc4",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "WOX 原创介绍、使用说明、应用截图及其接入和验证代码；按本地 R10.6.0 功能核对"
+    },
+    {
+      "path": "intro/assets/practice-1.png",
+      "sha256": "d0b389731fb8fef384b63f743cd0c4c6d63c3993de94f6eedd9e15a0fb81284f",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "WOX 本轮原创说明、题文教学示范、隔离合成数据的真实应用截图、空白试练模板及接入代码；第三方材料仅独立摘要与来源链接"
+    },
+    {
+      "path": "intro/assets/practice-2.png",
+      "sha256": "ad968f71438e08e620b587f9a9ac9c1162b2ba3e3fc7124182571baa49484f9d",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "WOX 本轮原创说明、题文教学示范、隔离合成数据的真实应用截图、空白试练模板及接入代码；第三方材料仅独立摘要与来源链接"
+    },
+    {
+      "path": "intro/assets/practice-3.png",
+      "sha256": "0b8fd46b391ef417c0fb1ecb86827f1460195971862a1ec871a688ad15e8374c",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "WOX 本轮原创说明、题文教学示范、隔离合成数据的真实应用截图、空白试练模板及接入代码；第三方材料仅独立摘要与来源链接"
+    },
+    {
+      "path": "intro/assets/share.png",
+      "sha256": "9d51982b75b937e38934bf92b8ba424fb1882814f83477bc4dc4f0f32fc60164",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "WOX 原创介绍、使用说明、应用截图及其接入和验证代码；按本地 R10.6.0 功能核对"
+    },
+    {
+      "path": "intro/assets/style.css",
+      "sha256": "5099c35ead570eb04e1723cec468705e1dd846af8e898c31482241ffdd80adcb",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 原创介绍、使用说明、应用截图及其接入和验证代码；按本地 R10.6.0 功能核对"
+    },
+    {
+      "path": "intro/cases-en.html",
+      "sha256": "bfc82e86a58413dcabba8f0cc82a47a06e1993c055e103bc6d63c625606dec3a",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "WOX 原创介绍、使用说明、应用截图及其接入和验证代码；按本地 R10.6.0 功能核对"
+    },
+    {
+      "path": "intro/cases.html",
+      "sha256": "b73480270883c7ec83b4d230afeb9cc0f96723b5808bd1304eb4f4c4daff74b3",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "WOX 原创介绍、使用说明、应用截图及其接入和验证代码；按本地 R10.6.0 功能核对"
+    },
+    {
+      "path": "intro/en.html",
+      "sha256": "be0fd8406391e620f7001bd39002911a3212d68b02bbb4ab0ba5af4e99de1367",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "WOX 原创介绍、使用说明、应用截图及其接入和验证代码；按本地 R10.6.0 功能核对"
+    },
+    {
+      "path": "intro/example-en.html",
+      "sha256": "3c23877af7f1a1c83e0616dabb93c68f411aed4412e8817568e3d1a7fb79d7cb",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "WOX 本轮原创说明、题文教学示范、隔离合成数据的真实应用截图、空白试练模板及接入代码；第三方材料仅独立摘要与来源链接"
+    },
+    {
+      "path": "intro/example.html",
+      "sha256": "41d8ad494090b32e9431249e17d1db4a1a6738d6e93aea532c3bd46d1e03cc7e",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "WOX 本轮原创说明、题文教学示范、隔离合成数据的真实应用截图、空白试练模板及接入代码；第三方材料仅独立摘要与来源链接"
+    },
+    {
+      "path": "intro/guide-en.html",
+      "sha256": "0a63dd2bca9fe50d3c63489567de986226d01ae85c86c2ba185767ba8d1ec5cc",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "WOX 原创介绍、使用说明、应用截图及其接入和验证代码；按本地 R10.6.0 功能核对"
+    },
+    {
+      "path": "intro/guide.html",
+      "sha256": "a0fa6f4a4e0d790c169c11381ecfd18becb03b1ac329e01a463ffbe983dde528",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "WOX 原创介绍、使用说明、应用截图及其接入和验证代码；按本地 R10.6.0 功能核对"
+    },
+    {
+      "path": "intro/index.html",
+      "sha256": "37065e10abe87afe38472a9c81d849a1b1c8d2d29344b9073a6fc73f39879884",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "WOX 原创介绍、使用说明、应用截图及其接入和验证代码；按本地 R10.6.0 功能核对"
+    },
+    {
+      "path": "legal.mjs",
+      "sha256": "eeb55d8a47da5ba040a178cce20d8a36217d4ac59a51321b1b706eb2b1e39444",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 自有应用代码，按本次开源准备指令整理"
+    },
+    {
+      "path": "library.mjs",
+      "sha256": "a83b331420082ad966b8136163077a4ce1211aa3c15677ad9d3e55a4f76a381b",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 开放版适配；材料和改动见 docs/APP_RELEASE_SCOPE.md"
+    },
+    {
+      "path": "package-lock.json",
+      "sha256": "56532c5b8df2859edd51a5889d0a22224931595e65ae9310c87d8bc36a5b0c06",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "无安装依赖及生命周期钩子"
+    },
+    {
+      "path": "package.json",
+      "sha256": "637b6d184bcbc8abbdef96e06154326c60837eba8c125647ddbb8f26f81aaf21",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 开放版适配；材料和改动见 docs/APP_RELEASE_SCOPE.md"
+    },
+    {
+      "path": "prospective.mjs",
+      "sha256": "6b96c798d410af2919853b51831f4ee6707f667211a700016233e2cbf56dd04f",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 自有应用代码，按本次开源准备指令整理"
+    },
+    {
+      "path": "publication-launch.json",
+      "sha256": "bc6dd2c673be968c575c8cc84f924d6268c5fd0b90980b0a3ed34d88a3bdf30f",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "docs/LICENSE_SCOPE.md"
+    },
+    {
+      "path": "release/github-cases/.gitattributes",
+      "sha256": "86ad518010bafef275a5fac272c252fe6f6245a788b62c1c259a0fad1c3bc5fd",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "docs/LICENSE_SCOPE.md"
+    },
+    {
+      "path": "release/github-cases/.github/ISSUE_TEMPLATE/bug.yml",
+      "sha256": "3b9522fc39673c0dbad9fe129903ac11e6e54d4b37374398be7c38b98cb5846a",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "docs/LICENSE_SCOPE.md"
+    },
+    {
+      "path": "release/github-cases/.github/ISSUE_TEMPLATE/case.yml",
+      "sha256": "d0ab39ff56e8b6ae33fae0f703d0e55a01a6956b6c3faa79ee072117edacb7dc",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "docs/LICENSE_SCOPE.md"
+    },
+    {
+      "path": "release/github-cases/.github/ISSUE_TEMPLATE/config.yml",
+      "sha256": "273aafdd0f1ea1ebf826ac7fcd21a3ceea268157a946ca8f0c86e1bf18a475ce",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "docs/LICENSE_SCOPE.md"
+    },
+    {
+      "path": "release/github-cases/.github/pull_request_template.md",
+      "sha256": "899082794ace3c978393f33fd1d6f732dc5b010543f29743a10145de47e53094",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "docs/LICENSE_SCOPE.md"
+    },
+    {
+      "path": "release/github-cases/.github/workflows/check.yml",
+      "sha256": "74a738ca5a2fa0c6b35de70c8af8d1780ffa1d0bb0bac4a1e8b2428eee539271",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "docs/LICENSE_SCOPE.md"
+    },
+    {
+      "path": "release/github-cases/.gitignore",
+      "sha256": "659e75246fc61b905c906a6a45c22e897722251decca0cbce67cc686fd1982b7",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "docs/LICENSE_SCOPE.md"
+    },
+    {
+      "path": "release/github-cases/CITATION.cff",
+      "sha256": "4759a3d264125eb811650a3c93438102b197efa442c8da6cc8eb3c6c51e3528a",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "docs/LICENSE_SCOPE.md"
+    },
+    {
+      "path": "release/github-cases/CONTRIBUTING.md",
+      "sha256": "c31d3edb1110c7f58677365748aca9c84125d7365d34a86566d1d7b3ce9840c0",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "docs/LICENSE_SCOPE.md"
+    },
+    {
+      "path": "release/github-cases/README.en.md",
+      "sha256": "4e8f214bf2673410c514e2b10f2ab0b7b1ca501dd9e632d996e75797f8270940",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "docs/LICENSE_SCOPE.md"
+    },
+    {
+      "path": "release/github-cases/README.md",
+      "sha256": "2e0ac48a1142e986327420939de313c07a93bebd50694e9384954dc822b6532f",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "docs/LICENSE_SCOPE.md"
+    },
+    {
+      "path": "release/github-cases/SECURITY.md",
+      "sha256": "44f6384f0c701e791da7349a6595f678257befa66bae562863ae88cbee5c724d",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "docs/LICENSE_SCOPE.md"
+    },
+    {
+      "path": "release/github-cases/TEMPLATE-MANIFEST.json",
+      "sha256": "27f37ef67dffdb722f3cb3fda1b27cc27bb63b53becc78e9c13f938bb3394dd8",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "docs/LICENSE_SCOPE.md"
+    },
+    {
+      "path": "release/github-cases/docs/LICENSE_SCOPE.md",
+      "sha256": "a2a3e50f05ecf16ac6975a0792c45b7bb061796cef7acf27cb391b4d64c364a3",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "docs/LICENSE_SCOPE.md"
+    },
+    {
+      "path": "release/github-cases/docs/RELEASE_NOTES.md",
+      "sha256": "a22153ee20269a71b30801ce9b782d8aad0c4d188c4c2f14c9fd96192d35c1cd",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "docs/LICENSE_SCOPE.md"
+    },
+    {
+      "path": "release/github-cases/docs/ROADMAP.md",
+      "sha256": "d3c74af852d0d8713ead6f458d8ec95b579f63dbea202330a05c3f3b55a9a1e5",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "docs/LICENSE_SCOPE.md"
+    },
+    {
+      "path": "release/github-cases/package-lock.json",
+      "sha256": "eae6a92bb56b5c6778b0106fda8b952c95162ef6facdec8d6b46f76048c21663",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "docs/LICENSE_SCOPE.md"
+    },
+    {
+      "path": "release/github-cases/package.json",
+      "sha256": "a7197e07b972316ccda1e5a1fb226a8116c810791e111e2e558134e3717e89dd",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "docs/LICENSE_SCOPE.md"
+    },
+    {
+      "path": "scripts/dev.mjs",
+      "sha256": "825a9f1015b2bb249d2e078e26a4aebc4b6411eb0f6fb9eb77e0df95131c6d51",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 自有应用代码，按本次开源准备指令整理"
+    },
+    {
+      "path": "scripts/generate-example.mjs",
+      "sha256": "1b54ef16e82567da7c2fb0169e700e4f8bacd6d3e6fa167f9a81d13f341baf8c",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 本轮原创说明、题文教学示范、隔离合成数据的真实应用截图、空白试练模板及接入代码；第三方材料仅独立摘要与来源链接"
+    },
+    {
+      "path": "scripts/generate-guides.mjs",
+      "sha256": "da7e4c753e5e8c2aeab56353f26445bccbce32df940df37c08a68d01fcd93662",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 原创介绍、使用说明、应用截图及其接入和验证代码；按本地 R10.6.0 功能核对"
+    },
+    {
+      "path": "scripts/github-check.mjs",
+      "sha256": "bde4f068c15bd95d591eae918273ad31dba7d4d863ecdab900e6c213dc803230",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "docs/LICENSE_SCOPE.md"
+    },
+    {
+      "path": "scripts/github-prep.mjs",
+      "sha256": "a618574ab5483741dca2d7ec2ce202985bb45a3011ecefed5c8861d092f4f855",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "docs/LICENSE_SCOPE.md"
+    },
+    {
+      "path": "scripts/intro-files.json",
+      "sha256": "c64c84f46a560c0f9edd58fb75626d3208cd427a064d4828dffe13179c19b4dd",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 原创介绍、使用说明、应用截图及其接入和验证代码；按本地 R10.6.0 功能核对"
+    },
+    {
+      "path": "scripts/prepare-discovery.mjs",
+      "sha256": "ce259b6ecb815dd4f9f78b49613b75884c11f6760833d903ebefefde036a8b1a",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 原创介绍、使用说明、应用截图及其接入和验证代码；按本地 R10.6.0 功能核对"
+    },
+    {
+      "path": "scripts/publication.mjs",
+      "sha256": "8c839e840957505886611c6297a604be5c4713da34fd1824f7c2ca919477740b",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 自有应用代码，按本次开源准备指令整理"
+    },
+    {
+      "path": "style.css",
+      "sha256": "493adfd1e5e7278e8b3a63d552953477357b291f60ce66ddc6fb9121c142f9f2",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 自有应用代码，按本次开源准备指令整理"
+    },
+    {
+      "path": "tests/birth-time.test.mjs",
+      "sha256": "51a50462375b19dd83edf41b665a857b09c01b3b597d489a555d9db9fb465013",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX authored practitioner workflow and regression code; no third-party case data"
+    },
+    {
+      "path": "tests/browser-policy.test.mjs",
+      "sha256": "0ed43c89ef13173319bf91b15210959584737dbe9a1d770a09aa245c6b907b19",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX authored source; no third-party material"
+    },
+    {
+      "path": "tests/closeout-state-browser.mjs",
+      "sha256": "b48cbacd74e100f1a292a669c0c1473ffba40d84b1fe45d7ca7a2c5fef3b2c2f",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 本轮原创来源标注与出处修复代码、合成回归及浏览器验收；不含第三方材料原文或用户资料"
+    },
+    {
+      "path": "tests/demo-bank-browser.mjs",
+      "sha256": "312286deacb93d138c1da83ce3cf2301b49544570b84c4b66f2a760a06143dd0",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 本轮原创示范参阅衔接代码、回归测试及空白试练表；不新增第三方题文或个人案例"
+    },
+    {
+      "path": "tests/demo-exposure.test.mjs",
+      "sha256": "85401c01ccb615e22d1dc490948bbd17b27cf54e0820ef11a0b000cd45321d1c",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 本轮原创示范参阅衔接代码、回归测试及空白试练表；不新增第三方题文或个人案例"
+    },
+    {
+      "path": "tests/dev-server.test.mjs",
+      "sha256": "90ee66b90280a3e86ebf879718c126faaab92cec87540297f1666fb55be57468",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 自有应用代码，按本次开源准备指令整理"
+    },
+    {
+      "path": "tests/discovery.test.mjs",
+      "sha256": "4651718c219b7841bb21108770064978fcb1122e06f0c066e91e1960de1e6735",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 原创介绍、使用说明、应用截图及其接入和验证代码；按本地 R10.6.0 功能核对"
+    },
+    {
+      "path": "tests/entry-route.test.mjs",
+      "sha256": "4534f2cf6c963e9add2e8ce268a503f12171e30a1dee8cabe1908eda46542cb4",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 原创介绍、使用说明、应用截图及其接入和验证代码；按本地 R10.6.0 功能核对"
+    },
+    {
+      "path": "tests/final-closeout.test.mjs",
+      "sha256": "e525d73be8020d0177da27ccc56237e652465cdbea1f56bbe95008f9996d17ce",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 本轮原创来源标注与出处修复代码、合成回归及浏览器验收；不含第三方材料原文或用户资料"
+    },
+    {
+      "path": "tests/fixtures/method-sharing-v2-seals.json",
+      "sha256": "0eab2abc825f8ec6169a07958239e4cbaabb918968f0b7f01db4583bc7ba30fd",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX authored implementation or synthetic test fixture; no third-party material"
+    },
+    {
+      "path": "tests/github-check.test.mjs",
+      "sha256": "94481d238b22b85b95ff6a2f89d4d0ec86345cd40793e2babbf62fe850bd61e2",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "docs/LICENSE_SCOPE.md"
+    },
+    {
+      "path": "tests/github-prep.test.mjs",
+      "sha256": "bd3520fbe8f7d9000ef2a6a63970560f76eb9679493aa3d1bcc1068367e2859c",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "docs/LICENSE_SCOPE.md"
+    },
+    {
+      "path": "tests/growth-browser.mjs",
+      "sha256": "0f5a38deb7e8a03a7cd729f37835e5a75fbefb7f1f76c902b9377077ba7f2583",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 本轮原创说明、题文教学示范、隔离合成数据的真实应用截图、空白试练模板及接入代码；第三方材料仅独立摘要与来源链接"
+    },
+    {
+      "path": "tests/growth-entry.test.mjs",
+      "sha256": "1a75611295293c0b46e34e77a128a012e1a9162ea4001824082949d5b242abbc",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 本轮原创说明、题文教学示范、隔离合成数据的真实应用截图、空白试练模板及接入代码；第三方材料仅独立摘要与来源链接"
+    },
+    {
+      "path": "tests/growth-residual-browser.mjs",
+      "sha256": "f14f421a805985a92b363323ab38d8eba1c831fe9574332662fd7431cd82e5a0",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 本轮原创示范参阅衔接代码、回归测试及空白试练表；不新增第三方题文或个人案例"
+    },
+    {
+      "path": "tests/growth-residual.test.mjs",
+      "sha256": "8d8cea6e8c5ccdcec8f2c4496beeed11807d63549f72dcafebd838225040e020",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 本轮原创示范参阅衔接代码、回归测试及空白试练表；不新增第三方题文或个人案例"
+    },
+    {
+      "path": "tests/import-file.test.mjs",
+      "sha256": "9642bc4039575e1953c52eb2497ab94adaff02513b075478c23d270642de49fd",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 本次编写的隐私保护与汇总计数代码及测试"
+    },
+    {
+      "path": "tests/integrity.test.mjs",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX application source and synthetic regression tests",
+      "sha256": "04ed07be079a399747f4d131d3c5f4711f15984838f64ba759381063b24b528e"
+    },
+    {
+      "path": "tests/intro-content.test.mjs",
+      "sha256": "2a582d8dbe52f172780b63f608c0dc1111aad374a3aeda21c661ada831ff724e",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 原创介绍、使用说明、应用截图及其接入和验证代码；按本地 R10.6.0 功能核对"
+    },
+    {
+      "path": "tests/intro-navigation.test.mjs",
+      "sha256": "dbecd89e8a407aefef299e2936ecbf718b40cd5f6293fcf2ad6df5eb4cbe7ebb",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 原创介绍、使用说明、应用截图及其接入和验证代码；按本地 R10.6.0 功能核对"
+    },
+    {
+      "path": "tests/intro-quota-browser.mjs",
+      "sha256": "de5376e059cfdb83ac9b195c8be3e6c43070711782cc3fc72904fb6ce0d5620d",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX authored implementation or synthetic test fixture; no third-party material"
+    },
+    {
+      "path": "tests/intro-server.test.mjs",
+      "sha256": "98c34ca76ddeb2c8bb3f04e957c89bafe752c25d82abf9d062a089ba3eb52cb1",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 原创介绍、使用说明、应用截图及其接入和验证代码；按本地 R10.6.0 功能核对"
+    },
+    {
+      "path": "tests/launch-cases.test.mjs",
+      "sha256": "9b5f41c1d6b63814da0f5e25c5eb71684c9d6593d4f4ad77446806e19dc68b5a",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "docs/LICENSE_SCOPE.md"
+    },
+    {
+      "path": "tests/launch-cli.test.mjs",
+      "sha256": "c0ab132d384e406f1ef325719d22c2ee30b111f8efde89faa2352231034b7a94",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "docs/LICENSE_SCOPE.md"
+    },
+    {
+      "path": "tests/learning.test.mjs",
+      "sha256": "03d5a3e45eddcb83a6f9ca93227d61293597cfd2d58bd95a01d24c046707fb8f",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 自有应用代码，按本次开源准备指令整理"
+    },
+    {
+      "path": "tests/lifecycle-browser.mjs",
+      "sha256": "f81605ed31cf23484271422f61436e000d84581b10477ce69cf396d6b6e6d080",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 原创数据接续修复、合成回归测试或开发说明，不包含真实用户记录或第三方题文"
+    },
+    {
+      "path": "tests/lifecycle-regression.test.mjs",
+      "sha256": "8c976b34bf56f356c57e1a7c415e0103776de45e295004c40fa6ff8d96a5a466",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 原创数据接续修复、合成回归测试或开发说明，不包含真实用户记录或第三方题文"
+    },
+    {
+      "path": "tests/method-bank-browser.mjs",
+      "sha256": "e9648bcfb80fb4200b89cb169551c820b185535ac2fc3f1e310e171669562594",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX authored implementation or synthetic test fixture; no third-party material"
+    },
+    {
+      "path": "tests/method-sharing-browser.mjs",
+      "sha256": "a0e879fbb08bc432c630454336c8266f3722ba1e876741a6143ad4b9c3661ee7",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX authored implementation or synthetic test fixture; no third-party material"
+    },
+    {
+      "path": "tests/method-sharing.test.mjs",
+      "sha256": "19b1814c0832fdf68452d382d5dc417d2c0029955ae1477a0dcbf3affce7206e",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX authored implementation or synthetic test fixture; no third-party material"
+    },
+    {
+      "path": "tests/natal-comparison.test.mjs",
+      "sha256": "c366c77bf2b4a438f8a8e6af4283b283d9d2e36fa41544cb0c81e49b341334c7",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX authored practitioner workflow and regression code; no third-party case data"
+    },
+    {
+      "path": "tests/plates.test.mjs",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX application source and synthetic regression tests",
+      "sha256": "57ad5c9fe83a90a54f94c8e6543ac444a181bd535d8dc15e048710822f644590"
+    },
+    {
+      "path": "tests/practitioner-learning.test.mjs",
+      "sha256": "6d2090e5f0b34e6c2571d6aff648a92d5978bab4054719f342496075ab2944ae",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX authored practitioner workflow and regression code; no third-party case data"
+    },
+    {
+      "path": "tests/practitioner-residual.test.mjs",
+      "sha256": "4ac6857650146627ca4436a1dde19eff5098c07f7200b7ce757379c9afa55105",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX authored practitioner residual regression tests with synthetic data"
+    },
+    {
+      "path": "tests/practitioner-ui.test.mjs",
+      "sha256": "0e8dfd550507895459ca56562d1dbeba30db46dd48531bdacc5d974680eb2188",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX authored practitioner workflow and regression code; no third-party case data"
+    },
+    {
+      "path": "tests/practitioner-workflow.test.mjs",
+      "sha256": "e54a78154288c8466184093ea4b44c56b27f4e8d9674f769876f54c2462afcc4",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX authored practitioner workflow and regression code; no third-party case data"
+    },
+    {
+      "path": "tests/privacy.test.mjs",
+      "sha256": "120402d36153c5a5f858b3d4457658a278d14606f1960d8f5e7a50eee74035f1",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "docs/LICENSE_SCOPE.md"
+    },
+    {
+      "path": "tests/publication.test.mjs",
+      "sha256": "1e3504df795cc93fd41a23e9dad367a48e17614a512091156284f87ca8bebe1c",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 自有应用代码，按本次开源准备指令整理"
+    },
+    {
+      "path": "tests/records.test.mjs",
+      "sha256": "494b1b0929c66275339af60890c2d64123d8b237514c61effd388085b1ec1c5a",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 开放版适配；材料和改动见 docs/APP_RELEASE_SCOPE.md"
+    },
+    {
+      "path": "tests/share-privacy.test.mjs",
+      "sha256": "bda4e34fdae3f0df6d0168b10a807f20f29a72355e738f250c967b3a58cc99a2",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX authored source; no third-party material"
+    },
+    {
+      "path": "tests/study-residual.test.mjs",
+      "sha256": "7363455df305f3b4431ef38110347f9da7856cf28c1c3ce0db2966663e596143",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 原创共修兼容、提示曝光与原文显示门槛回归；不包含第三方题文或真实用户记录"
+    },
+    {
+      "path": "tests/study-source-gate.test.mjs",
+      "sha256": "a18a5290ee1d618fc1d7850bcb899eadf6841699d9b4b5468df90bca91e6a27b",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 原创共修兼容、提示曝光与原文显示门槛回归；不包含第三方题文或真实用户记录"
+    },
+    {
+      "path": "tests/usage-counts.test.mjs",
+      "sha256": "b52e5715d79586966f9629cb89f474241fd4aacf200b445793d070962d9d085c",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 本次编写的隐私保护与汇总计数代码及测试"
+    },
+    {
+      "path": "tests/verify-export-pdfs.jxa",
+      "sha256": "38f986e91e5c82a7ae02ac3bbbe9fa3f4987759e537bb674dff2e65e1d9eda08",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 原创实际 PDF 验收脚本，核查合成案笺正文、来源链接、空白页和隐私元数据"
+    },
+    {
+      "path": "tests/workbook-return.test.mjs",
+      "sha256": "4f70f3f70983b049e51816508deea957058b2b56f949b3c240feb0a09d63e3ab",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 卦例本答卷回退与严格脚本策略回归"
+    },
+    {
+      "path": "vendor/IZTRO_BUNDLE_NOTICES.txt",
+      "sha256": "bf84de5520f235be0b5983ccb0abc9cea7c9798d40fa8a5fb4f7c7bb06d2949e",
+      "license": "MIT",
+      "review": "CLEARED",
+      "evidence": "docs/COMPONENT_LICENSES.json"
+    },
+    {
+      "path": "vendor/IZTRO_LICENSE",
+      "sha256": "e6c7b6e313cbda3135b41bccc66c98be132cb8319d0d465903d17e669e748b36",
+      "license": "MIT",
+      "review": "CLEARED",
+      "evidence": "保留第三方完整许可证原文，归属见 THIRD_PARTY_NOTICES.md"
+    },
+    {
+      "path": "vendor/QIMEN_LICENSE",
+      "sha256": "afb11426e09da40a1ae4f8fa17ddcc6b6a52d14df04c29bc5bcd06eb8730624d",
+      "license": "MIT",
+      "review": "CLEARED",
+      "evidence": "docs/COMPONENT_LICENSES.json"
+    },
+    {
+      "path": "vendor/QIMEN_UPSTREAM_LICENSE",
+      "sha256": "ae0c1f2e60367238dc39d943dad15e55b645bb98d105f87239dd2229e1f94898",
+      "license": "MIT",
+      "review": "CLEARED",
+      "evidence": "docs/COMPONENT_LICENSES.json"
+    },
+    {
+      "path": "vendor/astronomy-engine.browser.min.js",
+      "sha256": "f41139a87941ea017ab902b954c9389fa27ea72083d7fab4971756d7769d14e6",
+      "license": "MIT",
+      "review": "CLEARED",
+      "evidence": "docs/COMPONENT_LICENSES.json"
+    },
+    {
+      "path": "vendor/iztro-2.6.1.min.js",
+      "sha256": "01258d870a672430cc02a7c2d958fd8083853ab1fecc6f412a0a855c331cee3b",
+      "license": "MIT",
+      "review": "CLEARED",
+      "evidence": "docs/COMPONENT_LICENSES.json"
+    },
+    {
+      "path": "weekly-study.mjs",
+      "sha256": "ae311ef4458b5cf04416b19de224c5ee135f1b5ce1582ce03bc216dbb4701983",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 自有应用代码，按本次开源准备指令整理"
+    },
+    {
+      "path": "workbooks.mjs",
+      "sha256": "7c9968c97890b89d97558e94169fe78ce2f368675be2cb0898b99a8917b10894",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "WOX 开放版适配；材料和改动见 docs/APP_RELEASE_SCOPE.md"
+    }
+  ]
+}

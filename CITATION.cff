@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "引用案例时请优先保留该案例的原作者、出题者、整理者与出处。引用本应用可使用以下信息。"
+title: "云笈万象"
+type: software
+authors:
+  - name: "WOX"
+version: "10.5.6"
+license: AGPL-3.0-only

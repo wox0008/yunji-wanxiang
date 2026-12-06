@@ -1,0 +1,24 @@
+name: 核验工具问题
+description: 报告一个可以复现的问题
+body:
+  - type: markdown
+    attributes:
+      value: "安全或私密问题先发 WOX00018@gmail.com。公开报告请删去私人路径、凭据和案情，不附完整备份或整份日志。"
+  - type: input
+    id: environment
+    attributes:
+      label: 系统、Node 版本与题包版本
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 最小复现步骤和必要错误信息
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 预期与实际表现
+    validations:
+      required: true

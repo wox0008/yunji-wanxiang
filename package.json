@@ -1,0 +1,27 @@
+{
+  "name": "yunji-wanxiang",
+  "version": "10.6.0",
+  "private": true,
+  "description": "云笈万象 · 公益术数研习与案例复盘",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "license": "AGPL-3.0-only",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "test": "node --test tests/dev-server.test.mjs tests/publication.test.mjs tests/records.test.mjs tests/learning.test.mjs tests/launch-cli.test.mjs tests/launch-cases.test.mjs tests/privacy.test.mjs tests/github-prep.test.mjs tests/github-check.test.mjs tests/share-privacy.test.mjs tests/browser-policy.test.mjs tests/usage-counts.test.mjs tests/import-file.test.mjs tests/workbook-return.test.mjs tests/plates.test.mjs tests/integrity.test.mjs tests/birth-time.test.mjs tests/natal-comparison.test.mjs tests/practitioner-workflow.test.mjs tests/practitioner-learning.test.mjs tests/practitioner-ui.test.mjs tests/practitioner-residual.test.mjs tests/entry-route.test.mjs tests/intro-server.test.mjs tests/discovery.test.mjs tests/intro-content.test.mjs tests/intro-navigation.test.mjs tests/study-residual.test.mjs tests/study-source-gate.test.mjs tests/lifecycle-regression.test.mjs tests/growth-entry.test.mjs tests/growth-residual.test.mjs tests/demo-exposure.test.mjs tests/method-sharing.test.mjs tests/final-closeout.test.mjs",
+    "source:export": "node scripts/publication.mjs --out",
+    "check:publication": "node scripts/publication.mjs",
+    "cases:check": "node scripts/publication.mjs --manifest publication-launch.json",
+    "cases:export": "node scripts/publication.mjs --manifest publication-launch.json --out",
+    "github:prepare": "node scripts/github-prep.mjs --out",
+    "test:intro": "node --test tests/entry-route.test.mjs tests/intro-server.test.mjs tests/discovery.test.mjs tests/intro-content.test.mjs tests/intro-navigation.test.mjs tests/growth-entry.test.mjs tests/growth-residual.test.mjs tests/demo-exposure.test.mjs",
+    "prepare:discovery": "node scripts/prepare-discovery.mjs",
+    "docs:generate": "node scripts/generate-guides.mjs && node scripts/generate-example.mjs",
+    "test:ui:lifecycle": "node tests/lifecycle-browser.mjs",
+    "github:prepare:cases": "node scripts/github-prep.mjs --out",
+    "check:git": "node scripts/github-check.mjs --require-git",
+    "check:release": "node scripts/github-check.mjs --require-head"
+  }
+}

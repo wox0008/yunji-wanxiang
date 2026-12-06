@@ -1,0 +1,45 @@
+{
+  "free": {
+    "id": "P-old",
+    "kind": "real",
+    "caseId": "SELF-old",
+    "questionText": "旧版合成原断",
+    "school": "六爻",
+    "method": "manual",
+    "reading": {
+      "answer": "ABSTAIN",
+      "text": ""
+    },
+    "sealedAtUtc": "2026-11-12T01:00:00Z",
+    "chart": {
+      "moving": []
+    },
+    "sealVersion": 2,
+    "chartHash": "0e2989916434d87d83e31b074ffa0ba494826b89318014a0a2517ae26ecd3479",
+    "sealHash": "e6a27bfb835d531296976b076304fd2257ab9334c73925f011be5bf04e0281de"
+  },
+  "bank": {
+    "recordId": "BR-old",
+    "caseId": "SYNTHETIC",
+    "cardId": "SYNTHETIC::q",
+    "value": "ABSTAIN",
+    "methodJudgments": [],
+    "answerReveal": {
+      "state": "PENDING"
+    },
+    "score": {
+      "state": "PENDING_REVEAL"
+    },
+    "sealedBatch": {
+      "sealedAtUtc": "2026-11-12T01:00:00Z",
+      "answers": [
+        {
+          "value": "ABSTAIN"
+        }
+      ],
+      "fusionAttempts": []
+    },
+    "sealVersion": 2,
+    "sealHash": "6654506a27808da3203ba569ff356bf92f130407f8c4950fa75e948cac9c7db0"
+  }
+}

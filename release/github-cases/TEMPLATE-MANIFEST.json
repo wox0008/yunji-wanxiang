@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "files": [
+    {
+      "path": "release/github-cases/README.md",
+      "targetPath": "README.md",
+      "sha256": "2e0ac48a1142e986327420939de313c07a93bebd50694e9384954dc822b6532f",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "docs/LICENSE_SCOPE.md"
+    },
+    {
+      "path": "release/github-cases/.gitattributes",
+      "targetPath": ".gitattributes",
+      "sha256": "86ad518010bafef275a5fac272c252fe6f6245a788b62c1c259a0fad1c3bc5fd",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "docs/LICENSE_SCOPE.md"
+    },
+    {
+      "path": "release/github-cases/.gitignore",
+      "targetPath": ".gitignore",
+      "sha256": "659e75246fc61b905c906a6a45c22e897722251decca0cbce67cc686fd1982b7",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "docs/LICENSE_SCOPE.md"
+    },
+    {
+      "path": "release/github-cases/CONTRIBUTING.md",
+      "targetPath": "CONTRIBUTING.md",
+      "sha256": "c31d3edb1110c7f58677365748aca9c84125d7365d34a86566d1d7b3ce9840c0",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "docs/LICENSE_SCOPE.md"
+    },
+    {
+      "path": "release/github-cases/SECURITY.md",
+      "targetPath": "SECURITY.md",
+      "sha256": "44f6384f0c701e791da7349a6595f678257befa66bae562863ae88cbee5c724d",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "docs/LICENSE_SCOPE.md"
+    },
+    {
+      "path": "release/github-cases/CITATION.cff",
+      "targetPath": "CITATION.cff",
+      "sha256": "4759a3d264125eb811650a3c93438102b197efa442c8da6cc8eb3c6c51e3528a",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "docs/LICENSE_SCOPE.md"
+    },
+    {
+      "path": "release/github-cases/docs/LICENSE_SCOPE.md",
+      "targetPath": "docs/LICENSE_SCOPE.md",
+      "sha256": "a2a3e50f05ecf16ac6975a0792c45b7bb061796cef7acf27cb391b4d64c364a3",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "docs/LICENSE_SCOPE.md"
+    },
+    {
+      "path": "release/github-cases/.github/ISSUE_TEMPLATE/case.yml",
+      "targetPath": ".github/ISSUE_TEMPLATE/case.yml",
+      "sha256": "d0ab39ff56e8b6ae33fae0f703d0e55a01a6956b6c3faa79ee072117edacb7dc",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "docs/LICENSE_SCOPE.md"
+    },
+    {
+      "path": "release/github-cases/.github/ISSUE_TEMPLATE/bug.yml",
+      "targetPath": ".github/ISSUE_TEMPLATE/bug.yml",
+      "sha256": "3b9522fc39673c0dbad9fe129903ac11e6e54d4b37374398be7c38b98cb5846a",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "docs/LICENSE_SCOPE.md"
+    },
+    {
+      "path": "release/github-cases/.github/ISSUE_TEMPLATE/config.yml",
+      "targetPath": ".github/ISSUE_TEMPLATE/config.yml",
+      "sha256": "273aafdd0f1ea1ebf826ac7fcd21a3ceea268157a946ca8f0c86e1bf18a475ce",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "docs/LICENSE_SCOPE.md"
+    },
+    {
+      "path": "release/github-cases/.github/pull_request_template.md",
+      "targetPath": ".github/pull_request_template.md",
+      "sha256": "899082794ace3c978393f33fd1d6f732dc5b010543f29743a10145de47e53094",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "docs/LICENSE_SCOPE.md"
+    },
+    {
+      "path": "release/github-cases/package.json",
+      "targetPath": "package.json",
+      "sha256": "a7197e07b972316ccda1e5a1fb226a8116c810791e111e2e558134e3717e89dd",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "docs/LICENSE_SCOPE.md"
+    },
+    {
+      "path": "release/github-cases/package-lock.json",
+      "targetPath": "package-lock.json",
+      "sha256": "eae6a92bb56b5c6778b0106fda8b952c95162ef6facdec8d6b46f76048c21663",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "docs/LICENSE_SCOPE.md"
+    },
+    {
+      "path": "release/github-cases/.github/workflows/check.yml",
+      "targetPath": ".github/workflows/check.yml",
+      "sha256": "74a738ca5a2fa0c6b35de70c8af8d1780ffa1d0bb0bac4a1e8b2428eee539271",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "docs/LICENSE_SCOPE.md"
+    },
+    {
+      "path": "scripts/github-check.mjs",
+      "targetPath": "scripts/github-check.mjs",
+      "sha256": "bde4f068c15bd95d591eae918273ad31dba7d4d863ecdab900e6c213dc803230",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "docs/LICENSE_SCOPE.md"
+    },
+    {
+      "path": "tests/github-check.test.mjs",
+      "targetPath": "tests/github-check.test.mjs",
+      "sha256": "94481d238b22b85b95ff6a2f89d4d0ec86345cd40793e2babbf62fe850bd61e2",
+      "license": "AGPL-3.0-only",
+      "review": "CLEARED",
+      "evidence": "docs/LICENSE_SCOPE.md"
+    },
+    {
+      "path": "release/github-cases/README.en.md",
+      "targetPath": "README.en.md",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "docs/LICENSE_SCOPE.md",
+      "sha256": "4e8f214bf2673410c514e2b10f2ab0b7b1ca501dd9e632d996e75797f8270940"
+    },
+    {
+      "path": "release/github-cases/docs/RELEASE_NOTES.md",
+      "targetPath": "docs/RELEASE_NOTES.md",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "docs/LICENSE_SCOPE.md",
+      "sha256": "a22153ee20269a71b30801ce9b782d8aad0c4d188c4c2f14c9fd96192d35c1cd"
+    },
+    {
+      "path": "release/github-cases/docs/ROADMAP.md",
+      "targetPath": "docs/ROADMAP.md",
+      "license": "CC-BY-SA-4.0",
+      "review": "CLEARED",
+      "evidence": "docs/LICENSE_SCOPE.md",
+      "sha256": "d3c74af852d0d8713ead6f458d8ec95b579f63dbea202330a05c3f3b55a9a1e5"
+    }
+  ]
+}

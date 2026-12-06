@@ -1,0 +1,9 @@
+# Hashes refer to exact shipped bytes. No export-ignore for manifested files.
+* text=auto eol=lf
+bank/** -text
+LICENSES/** -text
+LICENSE -text
+*.png binary
+*.jpg binary
+*.gz binary
+*.zip binary

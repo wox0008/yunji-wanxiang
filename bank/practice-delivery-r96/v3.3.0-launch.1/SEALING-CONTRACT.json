@@ -1,0 +1,110 @@
+{
+  "schemaVersion": "WOX_TechEquityCaseSealingContract_v1",
+  "packId": "PBL-PRACTICE-TECH-EQUITY",
+  "packVersion": "v3.3.0-launch.1",
+  "unit": {
+    "type": "CASE",
+    "groupBy": "caseId",
+    "cases": 10,
+    "questionsPerCase": 5,
+    "label": "按企业归组"
+  },
+  "selection": {
+    "minQuestions": 1,
+    "maxQuestions": 5,
+    "oneMethodPerQuestion": true,
+    "allowedMethods": [
+      "QIMEN",
+      "MEIHUA"
+    ],
+    "sameQuestionTwoMethods": "SAMPLE_ONLY_EXPLICIT_PRIMARY",
+    "note": "整案先选问题与方法；同一题不建议两法同时作答；同题两法只用于对照样本，必须显式主判。"
+  },
+  "preReveal": {
+    "scope": "CASE",
+    "recordAllSelectedBeforeAnyReveal": true,
+    "attemptType": "FIRST",
+    "requiredAnswerFields": [
+      "answerId",
+      "cardId",
+      "caseId",
+      "method",
+      "respondentType",
+      "attemptType",
+      "status",
+      "value",
+      "submittedAtUtc",
+      "sealedAtUtc",
+      "condition",
+      "labelSnapshot",
+      "target",
+      "deadlineUtc",
+      "knownAtCutoff",
+      "cast"
+    ],
+    "castRequired": {
+      "mode": "CURRENT_CAST",
+      "fields": [
+        "castAtUtc",
+        "timezone",
+        "castSource"
+      ]
+    },
+    "sealedAtUtc": "同一案统一封存时间；不得逐题揭晓",
+    "noRevealBeforeSeal": true
+  },
+  "reveal": {
+    "scope": "CASE",
+    "allSelectedAtOnce": true,
+    "revealId": "<caseId>:<sealedBatchId>",
+    "revealAtUtc": "required",
+    "postRevealAttemptType": "REVIEW",
+    "postRevealPriorRecordIds": "列出该案此前记录；不得覆盖 FIRST"
+  },
+  "cohorts": {
+    "EVIDENCE_BINARY": {
+      "questions": 37,
+      "labelStatus": "RESOLVED",
+      "scoring": "CORRECT / WRONG；进入已决分母"
+    },
+    "PENDING_ACTUAL_RETURN": {
+      "questions": 3,
+      "labelStatus": "UNKNOWN",
+      "scoring": "UNRESOLVED；保留在样本与覆盖率，不记 WRONG"
+    },
+    "TIMING_ONLY": {
+      "questions": 10,
+      "mode": "ANALYSIS",
+      "scoring": "NOT_APPLICABLE；只存判断与条件，不做对错"
+    }
+  },
+  "scoring": {
+    "revision": "PRACTICE-SCORER-EVENT-AWARE-3.1",
+    "eventUnit": "cardId（一题一事件）",
+    "primary": "METHOD + answerId；无合参",
+    "reviewRule": "整案揭晓后，同案后续作答记 REVIEW；揭晓前所选作答均记 FIRST",
+    "partialSelection": "未选问题记 NOT_RUN；已选问题按各自 cohort 计分",
+    "labelSnapshot": "封存时复制 card.label；旧记录不回写",
+    "scoredSession": {
+      "BINARY": 40,
+      "note": "40 道二元题中 37 已决、3 回款证据未决；10 道介入时机题单独复盘。"
+    },
+    "storedOnly": {
+      "ANALYSIS": 10,
+      "answerStatus": "NOT_APPLICABLE",
+      "note": "10 张择时卡只存判断与条件，不送入评分分母；若误送，评分器会因 label UNKNOWN 记 UNRESOLVED。"
+    }
+  },
+  "terminal": {
+    "taxonomy": "WOX_TechEquityTerminalTaxonomy_v1",
+    "types": [
+      "IPO",
+      "LIQUIDATION",
+      "OTHER_TERMINAL",
+      "DUE_UNDECIDED"
+    ],
+    "oldQuestionsPreserved": true,
+    "oldScoresPreserved": true,
+    "note": "题面类型与公开结局分开记录；不把 Solyndra 的 IPO 题改成清算题，也不回写旧成绩。"
+  }
+}

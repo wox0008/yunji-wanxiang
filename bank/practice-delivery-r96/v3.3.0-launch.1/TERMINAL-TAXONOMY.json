@@ -1,0 +1,110 @@
+{
+  "schemaVersion": "WOX_TechEquityTerminalTaxonomy_v1",
+  "questionTypes": {
+    "IPO": 8,
+    "LIQUIDATION": 2
+  },
+  "outcomes": {
+    "IPO": 7,
+    "LIQUIDATION": 3
+  },
+  "optionSet": [
+    "IPO",
+    "LIQUIDATION",
+    "OTHER_TERMINAL",
+    "DUE_UNDECIDED"
+  ],
+  "rows": [
+    {
+      "caseId": "TE-01",
+      "cardId": "TE-01::exit_judgment",
+      "terminalType": "IPO",
+      "terminalOutcome": "IPO",
+      "label": "YES",
+      "outcomeType": "IPO",
+      "note": null
+    },
+    {
+      "caseId": "TE-02",
+      "cardId": "TE-02::exit_judgment",
+      "terminalType": "LIQUIDATION",
+      "terminalOutcome": "LIQUIDATION",
+      "label": "YES",
+      "outcomeType": "BANKRUPTCY_LIQUIDATION",
+      "note": null
+    },
+    {
+      "caseId": "TE-03",
+      "cardId": "TE-03::exit_judgment",
+      "terminalType": "IPO",
+      "terminalOutcome": "IPO",
+      "label": "YES",
+      "outcomeType": "IPO",
+      "note": null
+    },
+    {
+      "caseId": "TE-04",
+      "cardId": "TE-04::exit_judgment",
+      "terminalType": "IPO",
+      "terminalOutcome": "LIQUIDATION",
+      "label": "NO",
+      "outcomeType": "BANKRUPTCY_LIQUIDATION",
+      "note": "题面类型与最终结局不同：题面按所问终局分类，结局按 outcomeEvidence 记录。"
+    },
+    {
+      "caseId": "TE-05",
+      "cardId": "TE-05::exit_judgment",
+      "terminalType": "IPO",
+      "terminalOutcome": "IPO",
+      "label": "YES",
+      "outcomeType": "IPO",
+      "note": null
+    },
+    {
+      "caseId": "TE-06",
+      "cardId": "TE-06::exit_judgment",
+      "terminalType": "LIQUIDATION",
+      "terminalOutcome": "LIQUIDATION",
+      "label": "YES",
+      "outcomeType": "BANKRUPTCY_LIQUIDATION",
+      "note": null
+    },
+    {
+      "caseId": "TE-LAUNCH-AMAZON",
+      "cardId": "TE-LAUNCH-AMAZON::exit_judgment",
+      "terminalType": "IPO",
+      "terminalOutcome": "IPO",
+      "label": "YES",
+      "outcomeType": "IPO",
+      "note": null
+    },
+    {
+      "caseId": "TE-LAUNCH-NETFLIX",
+      "cardId": "TE-LAUNCH-NETFLIX::exit_judgment",
+      "terminalType": "IPO",
+      "terminalOutcome": "IPO",
+      "label": "YES",
+      "outcomeType": "IPO",
+      "note": null
+    },
+    {
+      "caseId": "TE-LAUNCH-TESLA",
+      "cardId": "TE-LAUNCH-TESLA::exit_judgment",
+      "terminalType": "IPO",
+      "terminalOutcome": "IPO",
+      "label": "YES",
+      "outcomeType": "IPO",
+      "note": null
+    },
+    {
+      "caseId": "TE-LAUNCH-NVIDIA",
+      "cardId": "TE-LAUNCH-NVIDIA::exit_judgment",
+      "terminalType": "IPO",
+      "terminalOutcome": "IPO",
+      "label": "YES",
+      "outcomeType": "IPO",
+      "note": null
+    }
+  ],
+  "note": "保留六案原题及终局口径，四个新案使用新题号；旧题包与旧成绩不变。"
+}

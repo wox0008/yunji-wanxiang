@@ -1,0 +1,13 @@
+{
+  "domains": {
+    "PERSON": "人物",
+    "DEBT": "债务",
+    "EQUITY": "股票",
+    "TECH_EQUITY": "科技投资",
+    "PREDICTION_MARKET": "预测市场"
+  },
+  "targets": {
+    "EQUITY_OPEN_ABOVE_REFERENCE": "开盘价 · 与题设基准比较",
+    "PUBLIC_EVENT_NASA_ANNUAL_RECORD": "公开事件 · NASA 年度纪录"
+  }
+}

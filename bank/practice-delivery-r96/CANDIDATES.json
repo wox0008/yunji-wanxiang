@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "packs": [
+    {
+      "packId": "PBL-PRACTICE-PERSON",
+      "version": "v3.4.0-open.1",
+      "path": "v3.4.0-open.1/",
+      "label": "人物事件 · 开源核定选例",
+      "manifestSha256": "45ad3acc3923a61b9168ffc06309f07ce3a4c6378223967895e1292ae01d630b",
+      "default": true
+    },
+    {
+      "packId": "PBL-PRACTICE-TECH-EQUITY",
+      "version": "v3.3.0-launch.1",
+      "path": "v3.3.0-launch.1/",
+      "label": "科技投资 · 经典十案",
+      "manifestSha256": "a5c641fa2449eb5999954308f9369a6c279078d44145ec735fe6d376424f6b17"
+    },
+    {
+      "packId": "PBL-PRACTICE-MULTIDOMAIN",
+      "version": "v3.4.1-open.1",
+      "path": "v3.4.1-open.1/",
+      "label": "求财谋事 · 开源核定选例",
+      "manifestSha256": "189e74f7aebdb2bcd326d08e6d33bc79d251dcc08cc5223d8355a5011b60fe4d"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "zhouyi": {
+    "entries": 64,
+    "lines": 384,
+    "attribution": "逐页版本归属见 zhouyi-texts.mjs"
+  },
+  "qimen": {
+    "keyingRevision": 2353651,
+    "structuralRevisions": [
+      2353651,
+      2082234
+    ],
+    "scanCollation": "NOT_COMPLETED",
+    "license": "CC-BY-SA-4.0 for excerpts; AGPL-3.0-only for original implementations"
+  },
+  "ziwei": {
+    "engine": "iztro 2.6.1",
+    "table": "default"
+  }
+}

@@ -1,0 +1,676 @@
+{
+  "schema": "YUNJI_OPEN_CASES_V1",
+  "version": "1.0.0",
+  "title": "时事待验",
+  "author": "WOX",
+  "createdAtUtc": "2026-11-09T11:41:12.487170Z",
+  "submissionLabel": "首轮立断截至 11月10日 22:25（新加坡）",
+  "localSealNote": "本机保存原断与时间；它不是对外公证的提交凭证。",
+  "cases": [
+    {
+      "id": "OPEN-HUANG",
+      "person": "黄仁勋",
+      "title": "风波之后，能否守位",
+      "subtitle": "守位 · 求财 · 择时",
+      "company": "NVIDIA",
+      "symbol": "NVDA",
+      "facts": [
+        "NVIDIA 董事会于 2026 年 11 月 8 日宣布启动独立调查，并表示对黄仁勋及其领导团队保持信心。",
+        "本案分别考察个人职务与 NVDA 模拟投资结果，个人风波不直接等同于公司经营或股价结局。"
+      ],
+      "sources": [
+        {
+          "title": "NVIDIA 董事会声明",
+          "url": "https://nvidianews.nvidia.com/news/statement-from-nvidia-board-of-directors",
+          "publishedAt": "2026-11-08",
+          "checkedAtUtc": "2026-11-09T11:41:12.487170Z"
+        }
+      ],
+      "birth": {
+        "date": "1963-02-17",
+        "time": null,
+        "gender": "男",
+        "place": "台湾",
+        "timeZone": "Asia/Taipei",
+        "longitude": 121.5,
+        "precision": "DATE",
+        "note": "出生日期见公开生平；时辰未核。用户所供文章盘面也标为未知，不采用网络截图中的 08:00。",
+        "sources": [
+          {
+            "title": "Engineering and Technology History Wiki：黄仁勋生平",
+            "url": "https://ethw.org/Jen-Hsun_Huang",
+            "publishedAt": "",
+            "checkedAtUtc": "2026-11-09T11:41:12.487170Z"
+          }
+        ]
+      },
+      "questions": [
+        {
+          "revision": "1",
+          "closeAtUtc": "2026-11-10T14:25:00Z",
+          "endAtUtc": "2027-01-01T04:59:59Z",
+          "deadlineLabel": "2026年12月31日（纽约时间）",
+          "kind": "BINARY",
+          "provenance": {
+            "origin": "ORIGINAL",
+            "author": "WOX",
+            "label": "云笈原创"
+          },
+          "backgroundAsOfUtc": "2026-11-09T11:41:12.487170Z",
+          "truth": null,
+          "id": "OPEN-HUANG-ROLE",
+          "caseId": "OPEN-HUANG",
+          "label": "谋事",
+          "prompt": "截至 2026 年 12 月 31 日，黄仁勋是否仍担任 NVIDIA 首席执行官？",
+          "subject": "黄仁勋",
+          "sources": [
+            {
+              "title": "NVIDIA 董事会声明",
+              "url": "https://nvidianews.nvidia.com/news/statement-from-nvidia-board-of-directors",
+              "publishedAt": "2026-11-08",
+              "checkedAtUtc": "2026-11-09T11:41:12.487170Z"
+            }
+          ],
+          "rule": {
+            "type": "EVENT",
+            "minimumSources": 1,
+            "requiredHostGroups": [
+              [
+                "nvidia.com",
+                "sec.gov"
+              ]
+            ]
+          },
+          "conditions": [
+            "以截止时刻有效的公司正式任免公告或 SEC 文件核定。",
+            "宣布未来离任但尚未生效，与已经离任分别处理。",
+            "无法核定截止时刻的任职状态，保持未决。"
+          ]
+        },
+        {
+          "revision": "1",
+          "closeAtUtc": "2026-11-10T14:25:00Z",
+          "endAtUtc": "2026-12-31T21:00:00Z",
+          "deadlineLabel": "2026年12月31日（纽约时间）",
+          "kind": "BINARY",
+          "provenance": {
+            "origin": "ORIGINAL",
+            "author": "WOX",
+            "label": "云笈原创"
+          },
+          "backgroundAsOfUtc": "2026-11-09T11:41:12.487170Z",
+          "truth": null,
+          "id": "OPEN-HUANG-WEALTH",
+          "caseId": "OPEN-HUANG",
+          "label": "求财",
+          "prompt": "11 月 10 日开盘介入 NVDA，持有至 12 月 31 日收盘，模拟总回报能否为正？",
+          "subject": "黄仁勋",
+          "sources": [
+            {
+              "title": "NVIDIA 董事会声明",
+              "url": "https://nvidianews.nvidia.com/news/statement-from-nvidia-board-of-directors",
+              "publishedAt": "2026-11-08",
+              "checkedAtUtc": "2026-11-09T11:41:12.487170Z"
+            },
+            {
+              "title": "NVDA 历史行情（结案时查验）",
+              "url": "https://www.nasdaq.com/market-activity/stocks/nvda/historical",
+              "publishedAt": "",
+              "checkedAtUtc": "2026-11-09T11:41:12.487170Z"
+            }
+          ],
+          "rule": {
+            "type": "PRICE_RETURN",
+            "minimumSources": 1,
+            "symbol": "NVDA",
+            "entryEarly": "2026-11-10",
+            "entryLater": "2026-11-17",
+            "exit": "2026-12-31",
+            "fees": 0
+          },
+          "conditions": [
+            "演练以美元计价、相同本金，不使用杠杆；费用固定为零，现金不计息。",
+            "买价取指定交易日常规交易时段的开盘价，卖价取 2026 年 12 月 31 日常规交易收盘价。",
+            "使用未复权价格，另记拆股换股倍数及每初始股现金分红；不混用复权行情。",
+            "若停牌、退市或换股使规定行情无法按同一口径核定，保留未决，不擅自换日期。",
+            "总回报严格大于零判是，等于零或负值判否。"
+          ]
+        },
+        {
+          "revision": "1",
+          "closeAtUtc": "2026-11-10T14:25:00Z",
+          "endAtUtc": "2026-12-31T21:00:00Z",
+          "deadlineLabel": "2026年12月31日（纽约时间）",
+          "kind": "TIMING",
+          "provenance": {
+            "origin": "ORIGINAL",
+            "author": "WOX",
+            "label": "云笈原创"
+          },
+          "backgroundAsOfUtc": "2026-11-09T11:41:12.487170Z",
+          "truth": null,
+          "id": "OPEN-HUANG-TIMING",
+          "caseId": "OPEN-HUANG",
+          "label": "择时",
+          "prompt": "NVDA：11 月 10 日介入、11 月 17 日介入、暂不介入，哪一种期末资金较高？",
+          "subject": "黄仁勋",
+          "sources": [
+            {
+              "title": "NVIDIA 董事会声明",
+              "url": "https://nvidianews.nvidia.com/news/statement-from-nvidia-board-of-directors",
+              "publishedAt": "2026-11-08",
+              "checkedAtUtc": "2026-11-09T11:41:12.487170Z"
+            },
+            {
+              "title": "NVDA 历史行情（结案时查验）",
+              "url": "https://www.nasdaq.com/market-activity/stocks/nvda/historical",
+              "publishedAt": "",
+              "checkedAtUtc": "2026-11-09T11:41:12.487170Z"
+            }
+          ],
+          "rule": {
+            "type": "ENTRY_COMPARISON",
+            "minimumSources": 1,
+            "symbol": "NVDA",
+            "entryEarly": "2026-11-10",
+            "entryLater": "2026-11-17",
+            "exit": "2026-12-31",
+            "fees": 0
+          },
+          "conditions": [
+            "演练以美元计价、相同本金，不使用杠杆；费用固定为零，现金不计息。",
+            "买价取指定交易日常规交易时段的开盘价，卖价取 2026 年 12 月 31 日常规交易收盘价。",
+            "使用未复权价格，另记拆股换股倍数及每初始股现金分红；不混用复权行情。",
+            "若停牌、退市或换股使规定行情无法按同一口径核定，保留未决，不擅自换日期。",
+            "三种方案统一在 12 月 31 日结算，以期末资金较高为判据；并列时保留全部并列方案。",
+            "择时结果单列，不混入事件是非的准确率、敏感性和特异性。"
+          ],
+          "options": [
+            {
+              "value": "EARLY",
+              "label": "11月10日介入"
+            },
+            {
+              "value": "LATER",
+              "label": "11月17日介入"
+            },
+            {
+              "value": "CASH",
+              "label": "暂不介入"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OPEN-MUSK",
+      "person": "马斯克",
+      "title": "交付能否更进一步",
+      "subtitle": "经营 · 求财 · 择时",
+      "company": "Tesla",
+      "symbol": "TSLA",
+      "facts": [
+        "Tesla 公告的 2026 年第三季度全球汽车交付量为 486,532 辆，作为本题固定比较基准。",
+        "下一季度交付、股票持有收益与介入时间各自判定，交付增长不自动等同于利润增长。"
+      ],
+      "sources": [
+        {
+          "title": "Tesla 2026 年第三季度交付公告",
+          "url": "https://ir.tesla.com/press-release/tesla-third-quarter-2026-production-deliveries-and-deployments",
+          "publishedAt": "2026-10-02",
+          "checkedAtUtc": "2026-11-09T11:41:12.487170Z"
+        }
+      ],
+      "birth": {
+        "date": "1971-06-28",
+        "time": null,
+        "gender": "男",
+        "place": "南非比勒陀利亚",
+        "timeZone": "Africa/Johannesburg",
+        "longitude": 28.2,
+        "precision": "DATE_WITH_REPORTED_TIME",
+        "candidateTime": "07:30",
+        "candidateLabel": "采用传记记载的 07:30",
+        "note": "Walter Isaacson 2023 年传记记载 07:30，Astro-Databank 来源注转录该记载。它是传记时间，非出生证核验；采用后会随原断保留。",
+        "sources": [
+          {
+            "title": "Astro-Databank：传记所载出生时间",
+            "url": "https://www.astro.com/astro-databank/Musk%2C_Elon?lang=r&nho2=447",
+            "publishedAt": "2023",
+            "checkedAtUtc": "2026-11-09T11:41:12.487170Z"
+          },
+          {
+            "title": "Walter Isaacson《Elon Musk》出版社页面",
+            "url": "https://www.simonandschuster.com/books/Elon-Musk/Walter-Isaacson/9781982181284",
+            "publishedAt": "2023-09-12",
+            "checkedAtUtc": "2026-11-09T11:41:12.487170Z"
+          }
+        ]
+      },
+      "questions": [
+        {
+          "revision": "1",
+          "closeAtUtc": "2026-11-10T14:25:00Z",
+          "endAtUtc": "2027-01-16T04:59:59Z",
+          "deadlineLabel": "2027年1月15日（纽约时间）",
+          "kind": "BINARY",
+          "provenance": {
+            "origin": "ORIGINAL",
+            "author": "WOX",
+            "label": "云笈原创"
+          },
+          "backgroundAsOfUtc": "2026-11-09T11:41:12.487170Z",
+          "truth": null,
+          "id": "OPEN-MUSK-DELIVERY",
+          "caseId": "OPEN-MUSK",
+          "label": "经营",
+          "prompt": "Tesla 2026 年第四季度全球汽车交付量，能否超过 486,532 辆？",
+          "subject": "马斯克",
+          "sources": [
+            {
+              "title": "Tesla 2026 年第三季度交付公告",
+              "url": "https://ir.tesla.com/press-release/tesla-third-quarter-2026-production-deliveries-and-deployments",
+              "publishedAt": "2026-10-02",
+              "checkedAtUtc": "2026-11-09T11:41:12.487170Z"
+            }
+          ],
+          "rule": {
+            "type": "EVENT",
+            "minimumSources": 1,
+            "threshold": 486532,
+            "comparison": "GT",
+            "requiredHostGroups": [
+              [
+                "tesla.com"
+              ]
+            ]
+          },
+          "conditions": [
+            "只取 Tesla 官方首次发布的第四季度汽车交付总量；与第三季度 486,532 辆比较。",
+            "严格大于才判是，相等判否；不混用产量、累计交付或机器人投放数。",
+            "观察截止后仍无官方数字则未决；后续更正另留修订，不改首次发布口径。"
+          ]
+        },
+        {
+          "revision": "1",
+          "closeAtUtc": "2026-11-10T14:25:00Z",
+          "endAtUtc": "2026-12-31T21:00:00Z",
+          "deadlineLabel": "2026年12月31日（纽约时间）",
+          "kind": "BINARY",
+          "provenance": {
+            "origin": "ORIGINAL",
+            "author": "WOX",
+            "label": "云笈原创"
+          },
+          "backgroundAsOfUtc": "2026-11-09T11:41:12.487170Z",
+          "truth": null,
+          "id": "OPEN-MUSK-WEALTH",
+          "caseId": "OPEN-MUSK",
+          "label": "求财",
+          "prompt": "11 月 10 日开盘介入 TSLA，持有至 12 月 31 日收盘，模拟总回报能否为正？",
+          "subject": "马斯克",
+          "sources": [
+            {
+              "title": "Tesla 2026 年第三季度交付公告",
+              "url": "https://ir.tesla.com/press-release/tesla-third-quarter-2026-production-deliveries-and-deployments",
+              "publishedAt": "2026-10-02",
+              "checkedAtUtc": "2026-11-09T11:41:12.487170Z"
+            },
+            {
+              "title": "TSLA 历史行情（结案时查验）",
+              "url": "https://www.nasdaq.com/market-activity/stocks/tsla/historical",
+              "publishedAt": "",
+              "checkedAtUtc": "2026-11-09T11:41:12.487170Z"
+            }
+          ],
+          "rule": {
+            "type": "PRICE_RETURN",
+            "minimumSources": 1,
+            "symbol": "TSLA",
+            "entryEarly": "2026-11-10",
+            "entryLater": "2026-11-17",
+            "exit": "2026-12-31",
+            "fees": 0
+          },
+          "conditions": [
+            "演练以美元计价、相同本金，不使用杠杆；费用固定为零，现金不计息。",
+            "买价取指定交易日常规交易时段的开盘价，卖价取 2026 年 12 月 31 日常规交易收盘价。",
+            "使用未复权价格，另记拆股换股倍数及每初始股现金分红；不混用复权行情。",
+            "若停牌、退市或换股使规定行情无法按同一口径核定，保留未决，不擅自换日期。",
+            "总回报严格大于零判是，等于零或负值判否。"
+          ]
+        },
+        {
+          "revision": "1",
+          "closeAtUtc": "2026-11-10T14:25:00Z",
+          "endAtUtc": "2026-12-31T21:00:00Z",
+          "deadlineLabel": "2026年12月31日（纽约时间）",
+          "kind": "TIMING",
+          "provenance": {
+            "origin": "ORIGINAL",
+            "author": "WOX",
+            "label": "云笈原创"
+          },
+          "backgroundAsOfUtc": "2026-11-09T11:41:12.487170Z",
+          "truth": null,
+          "id": "OPEN-MUSK-TIMING",
+          "caseId": "OPEN-MUSK",
+          "label": "择时",
+          "prompt": "TSLA：11 月 10 日介入、11 月 17 日介入、暂不介入，哪一种期末资金较高？",
+          "subject": "马斯克",
+          "sources": [
+            {
+              "title": "Tesla 2026 年第三季度交付公告",
+              "url": "https://ir.tesla.com/press-release/tesla-third-quarter-2026-production-deliveries-and-deployments",
+              "publishedAt": "2026-10-02",
+              "checkedAtUtc": "2026-11-09T11:41:12.487170Z"
+            },
+            {
+              "title": "TSLA 历史行情（结案时查验）",
+              "url": "https://www.nasdaq.com/market-activity/stocks/tsla/historical",
+              "publishedAt": "",
+              "checkedAtUtc": "2026-11-09T11:41:12.487170Z"
+            }
+          ],
+          "rule": {
+            "type": "ENTRY_COMPARISON",
+            "minimumSources": 1,
+            "symbol": "TSLA",
+            "entryEarly": "2026-11-10",
+            "entryLater": "2026-11-17",
+            "exit": "2026-12-31",
+            "fees": 0
+          },
+          "conditions": [
+            "演练以美元计价、相同本金，不使用杠杆；费用固定为零，现金不计息。",
+            "买价取指定交易日常规交易时段的开盘价，卖价取 2026 年 12 月 31 日常规交易收盘价。",
+            "使用未复权价格，另记拆股换股倍数及每初始股现金分红；不混用复权行情。",
+            "若停牌、退市或换股使规定行情无法按同一口径核定，保留未决，不擅自换日期。",
+            "三种方案统一在 12 月 31 日结算，以期末资金较高为判据；并列时保留全部并列方案。",
+            "择时结果单列，不混入事件是非的准确率、敏感性和特异性。"
+          ],
+          "options": [
+            {
+              "value": "EARLY",
+              "label": "11月10日介入"
+            },
+            {
+              "value": "LATER",
+              "label": "11月17日介入"
+            },
+            {
+              "value": "CASH",
+              "label": "暂不介入"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OPEN-TRUMP",
+      "person": "特朗普",
+      "title": "经贸与企业，分别验断",
+      "subtitle": "政策 · 并购 · 求财 · 择时",
+      "company": "Trump Media & Technology Group",
+      "symbol": "DJT",
+      "facts": [
+        "USTR 于 2026 年 9 月 27 日公布中美贸易理事会相关建议，涉及非敏感商品的贸易待遇。",
+        "TMTG 于 2026 年 11 月 5 日披露合并注册文件生效，拟于 12 月 14 日召开股东特别会议，并预计在满足条件后于年末完成与 TAE 的交易。",
+        "政策题以国家间正式文书为准；DJT 题以公司与证券记录为准，两者不合并为特朗普个人的成败。"
+      ],
+      "sources": [
+        {
+          "title": "USTR 中美贸易理事会进展",
+          "url": "https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/september/ambassador-greer-issues-statement-announcement-recommendations-us-china-board-trade",
+          "publishedAt": "2026-09-27",
+          "checkedAtUtc": "2026-11-09T11:41:12.487170Z"
+        },
+        {
+          "title": "TMTG 与 TAE 合并进展（SEC）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926035284/djt20261105_425.htm",
+          "publishedAt": "2026-11-05",
+          "checkedAtUtc": "2026-11-09T11:41:12.487170Z"
+        }
+      ],
+      "birth": {
+        "date": "1946-06-14",
+        "time": "10:54",
+        "gender": "男",
+        "place": "美国纽约皇后区 Jamaica",
+        "timeZone": "America/New_York",
+        "longitude": -73.8,
+        "precision": "DOCUMENT_REPRODUCTION",
+        "note": "采用来源整理中所列出生证版本 10:54；资料同时讨论较早 09:51 版本。时区按纽约历史夏令时计算。",
+        "sources": [
+          {
+            "title": "Frank Clifford：Trump 出生时间来源整理",
+            "url": "https://frankclifford.co.uk/wp-content/uploads/2024/07/Trump-Data.pdf",
+            "publishedAt": "2017-08（现有文件于2024-07托管）",
+            "checkedAtUtc": "2026-11-09T11:41:12.487170Z"
+          }
+        ]
+      },
+      "questions": [
+        {
+          "revision": "1",
+          "closeAtUtc": "2026-11-10T14:25:00Z",
+          "endAtUtc": "2027-04-01T03:59:59Z",
+          "deadlineLabel": "2027年3月31日（纽约时间）",
+          "kind": "BINARY",
+          "provenance": {
+            "origin": "ORIGINAL",
+            "author": "WOX",
+            "label": "云笈原创"
+          },
+          "backgroundAsOfUtc": "2026-11-09T11:41:12.487170Z",
+          "truth": null,
+          "id": "OPEN-TRUMP-POLICY",
+          "caseId": "OPEN-TRUMP",
+          "label": "政策",
+          "prompt": "2026 年 11 月 10 日至 2027 年 3 月 31 日，中美是否正式签署一项新的双边贸易协定？",
+          "subject": "特朗普",
+          "sources": [
+            {
+              "title": "USTR 中美贸易理事会进展",
+              "url": "https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/september/ambassador-greer-issues-statement-announcement-recommendations-us-china-board-trade",
+              "publishedAt": "2026-09-27",
+              "checkedAtUtc": "2026-11-09T11:41:12.487170Z"
+            },
+            {
+              "title": "TMTG 与 TAE 合并进展（SEC）",
+              "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926035284/djt20261105_425.htm",
+              "publishedAt": "2026-11-05",
+              "checkedAtUtc": "2026-11-09T11:41:12.487170Z"
+            }
+          ],
+          "rule": {
+            "type": "EVENT",
+            "minimumSources": 2,
+            "requiredHostGroups": [
+              [
+                "ustr.gov",
+                "whitehouse.gov"
+              ],
+              [
+                "mofcom.gov.cn",
+                "gov.cn"
+              ]
+            ]
+          },
+          "conditions": [
+            "美、中双方官方来源都明确确认签署，且能对应同一份新协定。",
+            "会谈、单方声明、采购合同、已有安排延期或建议清单不计为新协定签署。",
+            "到期需核对双方官方记录；检索不完整或文书性质有争议时保留未决或存疑。"
+          ]
+        },
+        {
+          "revision": "1",
+          "closeAtUtc": "2026-11-10T14:25:00Z",
+          "endAtUtc": "2027-01-01T04:59:59Z",
+          "deadlineLabel": "2026年12月31日（纽约时间）",
+          "kind": "BINARY",
+          "provenance": {
+            "origin": "ORIGINAL",
+            "author": "WOX",
+            "label": "云笈原创"
+          },
+          "backgroundAsOfUtc": "2026-11-09T11:41:12.487170Z",
+          "truth": null,
+          "id": "OPEN-TRUMP-MERGER",
+          "caseId": "OPEN-TRUMP",
+          "label": "并购",
+          "prompt": "截至 2026 年 12 月 31 日，TMTG 与 TAE 的合并交易能否完成交割？",
+          "subject": "特朗普",
+          "sources": [
+            {
+              "title": "TMTG 与 TAE 合并进展（SEC）",
+              "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926035284/djt20261105_425.htm",
+              "publishedAt": "2026-11-05",
+              "checkedAtUtc": "2026-11-09T11:41:12.487170Z"
+            }
+          ],
+          "rule": {
+            "type": "EVENT",
+            "minimumSources": 1,
+            "requiredHostGroups": [
+              [
+                "sec.gov",
+                "tmtgcorp.com"
+              ]
+            ]
+          },
+          "conditions": [
+            "以公司公告或 SEC 文件明确记载的交易完成日期核定。",
+            "注册文件生效、股东投票通过或预计交割，都不等同于完成交割。",
+            "延期到截止之后判否；证据不足则保持未决。"
+          ]
+        },
+        {
+          "revision": "1",
+          "closeAtUtc": "2026-11-10T14:25:00Z",
+          "endAtUtc": "2026-12-31T21:00:00Z",
+          "deadlineLabel": "2026年12月31日（纽约时间）",
+          "kind": "BINARY",
+          "provenance": {
+            "origin": "ORIGINAL",
+            "author": "WOX",
+            "label": "云笈原创"
+          },
+          "backgroundAsOfUtc": "2026-11-09T11:41:12.487170Z",
+          "truth": null,
+          "id": "OPEN-TRUMP-WEALTH",
+          "caseId": "OPEN-TRUMP",
+          "label": "求财",
+          "prompt": "11 月 10 日开盘介入 DJT，持有至 12 月 31 日收盘，模拟总回报能否为正？",
+          "subject": "特朗普",
+          "sources": [
+            {
+              "title": "USTR 中美贸易理事会进展",
+              "url": "https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/september/ambassador-greer-issues-statement-announcement-recommendations-us-china-board-trade",
+              "publishedAt": "2026-09-27",
+              "checkedAtUtc": "2026-11-09T11:41:12.487170Z"
+            },
+            {
+              "title": "TMTG 与 TAE 合并进展（SEC）",
+              "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926035284/djt20261105_425.htm",
+              "publishedAt": "2026-11-05",
+              "checkedAtUtc": "2026-11-09T11:41:12.487170Z"
+            },
+            {
+              "title": "DJT 历史行情（结案时查验）",
+              "url": "https://www.nasdaq.com/market-activity/stocks/djt/historical",
+              "publishedAt": "",
+              "checkedAtUtc": "2026-11-09T11:41:12.487170Z"
+            }
+          ],
+          "rule": {
+            "type": "PRICE_RETURN",
+            "minimumSources": 1,
+            "symbol": "DJT",
+            "entryEarly": "2026-11-10",
+            "entryLater": "2026-11-17",
+            "exit": "2026-12-31",
+            "fees": 0
+          },
+          "conditions": [
+            "演练以美元计价、相同本金，不使用杠杆；费用固定为零，现金不计息。",
+            "买价取指定交易日常规交易时段的开盘价，卖价取 2026 年 12 月 31 日常规交易收盘价。",
+            "使用未复权价格，另记拆股换股倍数及每初始股现金分红；不混用复权行情。",
+            "若停牌、退市或换股使规定行情无法按同一口径核定，保留未决，不擅自换日期。",
+            "总回报严格大于零判是，等于零或负值判否。"
+          ]
+        },
+        {
+          "revision": "1",
+          "closeAtUtc": "2026-11-10T14:25:00Z",
+          "endAtUtc": "2026-12-31T21:00:00Z",
+          "deadlineLabel": "2026年12月31日（纽约时间）",
+          "kind": "TIMING",
+          "provenance": {
+            "origin": "ORIGINAL",
+            "author": "WOX",
+            "label": "云笈原创"
+          },
+          "backgroundAsOfUtc": "2026-11-09T11:41:12.487170Z",
+          "truth": null,
+          "id": "OPEN-TRUMP-TIMING",
+          "caseId": "OPEN-TRUMP",
+          "label": "择时",
+          "prompt": "DJT：11 月 10 日介入、11 月 17 日介入、暂不介入，哪一种期末资金较高？",
+          "subject": "特朗普",
+          "sources": [
+            {
+              "title": "USTR 中美贸易理事会进展",
+              "url": "https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/september/ambassador-greer-issues-statement-announcement-recommendations-us-china-board-trade",
+              "publishedAt": "2026-09-27",
+              "checkedAtUtc": "2026-11-09T11:41:12.487170Z"
+            },
+            {
+              "title": "TMTG 与 TAE 合并进展（SEC）",
+              "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926035284/djt20261105_425.htm",
+              "publishedAt": "2026-11-05",
+              "checkedAtUtc": "2026-11-09T11:41:12.487170Z"
+            },
+            {
+              "title": "DJT 历史行情（结案时查验）",
+              "url": "https://www.nasdaq.com/market-activity/stocks/djt/historical",
+              "publishedAt": "",
+              "checkedAtUtc": "2026-11-09T11:41:12.487170Z"
+            }
+          ],
+          "rule": {
+            "type": "ENTRY_COMPARISON",
+            "minimumSources": 1,
+            "symbol": "DJT",
+            "entryEarly": "2026-11-10",
+            "entryLater": "2026-11-17",
+            "exit": "2026-12-31",
+            "fees": 0
+          },
+          "conditions": [
+            "演练以美元计价、相同本金，不使用杠杆；费用固定为零，现金不计息。",
+            "买价取指定交易日常规交易时段的开盘价，卖价取 2026 年 12 月 31 日常规交易收盘价。",
+            "使用未复权价格，另记拆股换股倍数及每初始股现金分红；不混用复权行情。",
+            "若停牌、退市或换股使规定行情无法按同一口径核定，保留未决，不擅自换日期。",
+            "三种方案统一在 12 月 31 日结算，以期末资金较高为判据；并列时保留全部并列方案。",
+            "择时结果单列，不混入事件是非的准确率、敏感性和特异性。"
+          ],
+          "options": [
+            {
+              "value": "EARLY",
+              "label": "11月10日介入"
+            },
+            {
+              "value": "LATER",
+              "label": "11月17日介入"
+            },
+            {
+              "value": "CASH",
+              "label": "暂不介入"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

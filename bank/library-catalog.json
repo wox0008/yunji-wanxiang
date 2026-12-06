@@ -1,0 +1,231 @@
+{
+  "schemaVersion": "YunjiLibraryCatalog_v1",
+  "categories": [
+    {
+      "id": "people",
+      "title": "人物事件",
+      "description": "人生节点 · 流年际遇",
+      "version": "v3.4.0-open.1",
+      "caseCount": 1,
+      "questionCount": 15,
+      "methods": [
+        "紫微",
+        "八字",
+        "西占"
+      ],
+      "caseNames": [
+        "John F. Kennedy",
+        "约翰·F·肯尼迪"
+      ],
+      "origins": [
+        {
+          "kind": "PROJECT_ORIGINAL",
+          "label": "云笈原创",
+          "count": 15
+        }
+      ],
+      "providers": [
+        {
+          "title": "archives.gov",
+          "url": "https://www.archives.gov/"
+        },
+        {
+          "title": "nps.gov",
+          "url": "https://www.nps.gov/"
+        }
+      ]
+    },
+    {
+      "id": "investment",
+      "title": "科技投资",
+      "description": "介入时机 · 求财谋事 · 企业终局",
+      "version": "v3.3.0-launch.1",
+      "caseCount": 10,
+      "questionCount": 50,
+      "methods": [
+        "奇门",
+        "梅花"
+      ],
+      "caseNames": [
+        "Google",
+        "Virgin Orbit",
+        "Facebook",
+        "Solyndra",
+        "Rivian",
+        "eToys",
+        "Amazon",
+        "Netflix",
+        "Tesla",
+        "NVIDIA"
+      ],
+      "origins": [
+        {
+          "kind": "PROJECT_ORIGINAL",
+          "label": "云笈原创",
+          "count": 50
+        }
+      ],
+      "providers": [
+        {
+          "title": "Meta 公司资料",
+          "url": "https://about.fb.com/"
+        },
+        {
+          "title": "Applied Antitrust",
+          "url": "https://appliedantitrust.com/"
+        },
+        {
+          "title": "d18rn0p25nwr6d.cloudfront.net",
+          "url": "https://d18rn0p25nwr6d.cloudfront.net/"
+        },
+        {
+          "title": "Google 新闻档案",
+          "url": "https://googlepress.blogspot.com/"
+        },
+        {
+          "title": "NVIDIA 投资者关系",
+          "url": "https://investor.nvidia.com/"
+        },
+        {
+          "title": "ir.aboutamazon.com",
+          "url": "https://ir.aboutamazon.com/"
+        },
+        {
+          "title": "Tesla 投资者关系",
+          "url": "https://ir.tesla.com/"
+        },
+        {
+          "title": "press.aboutamazon.com",
+          "url": "https://press.aboutamazon.com/"
+        },
+        {
+          "title": "s22.q4cdn.com",
+          "url": "https://s22.q4cdn.com/"
+        },
+        {
+          "title": "Trellis 法律资料",
+          "url": "https://trellis.law/"
+        },
+        {
+          "title": "annualreports.com",
+          "url": "https://www.annualreports.com/"
+        },
+        {
+          "title": "美国能源部",
+          "url": "https://www.energy.gov/"
+        },
+        {
+          "title": "Paul, Weiss 律师事务所",
+          "url": "https://www.paulweiss.com/"
+        },
+        {
+          "title": "SEC EDGAR",
+          "url": "https://www.sec.gov/"
+        }
+      ]
+    },
+    {
+      "id": "wealth",
+      "title": "求财谋事",
+      "description": "债务回收 · 股票 · 预测市场",
+      "version": "v3.4.1-open.1",
+      "caseCount": 3,
+      "questionCount": 3,
+      "methods": [
+        "奇门",
+        "梅花"
+      ],
+      "caseNames": [
+        "科远智慧 · 本金回收",
+        "Facebook · 上市首笔价格",
+        "全球地表温度 · 预测市场题材"
+      ],
+      "origins": [
+        {
+          "kind": "PROJECT_ORIGINAL",
+          "label": "云笈原创",
+          "count": 3
+        }
+      ],
+      "providers": [
+        {
+          "title": "listingcenter.nasdaq.com",
+          "url": "https://listingcenter.nasdaq.com/"
+        },
+        {
+          "title": "巨潮资讯",
+          "url": "https://www.cninfo.com.cn/"
+        },
+        {
+          "title": "nasa.gov",
+          "url": "https://www.nasa.gov/"
+        }
+      ]
+    },
+    {
+      "id": "current",
+      "title": "时事待验",
+      "description": "当下人物 · 先断后验",
+      "version": null,
+      "caseCount": 3,
+      "questionCount": 10,
+      "methods": [
+        "六爻",
+        "梅花",
+        "奇门",
+        "八字",
+        "紫微"
+      ],
+      "caseNames": [
+        "黄仁勋",
+        "马斯克",
+        "特朗普"
+      ],
+      "origins": [
+        {
+          "kind": "PROJECT_ORIGINAL",
+          "label": "云笈原创",
+          "count": 10
+        }
+      ],
+      "providers": [
+        {
+          "title": "工程与科技史维基",
+          "url": "https://ethw.org/"
+        },
+        {
+          "title": "Frank Clifford",
+          "url": "https://frankclifford.co.uk/"
+        },
+        {
+          "title": "Tesla 投资者关系",
+          "url": "https://ir.tesla.com/"
+        },
+        {
+          "title": "NVIDIA 新闻",
+          "url": "https://nvidianews.nvidia.com/"
+        },
+        {
+          "title": "Astro-Databank",
+          "url": "https://www.astro.com/astro-databank/"
+        },
+        {
+          "title": "纳斯达克",
+          "url": "https://www.nasdaq.com/"
+        },
+        {
+          "title": "SEC EDGAR",
+          "url": "https://www.sec.gov/"
+        },
+        {
+          "title": "Simon & Schuster",
+          "url": "https://www.simonandschuster.com/"
+        },
+        {
+          "title": "美国贸易代表办公室",
+          "url": "https://www.ustr.gov/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "cards": [
+    {
+      "caseId": "WOX-OPEN-DEBT-01",
+      "episodeId": "public-event:WOX-OPEN-DEBT-01",
+      "subjectRef": "public-subject:WOX-OPEN-DEBT-01",
+      "eventRef": "public-event:WOX-OPEN-DEBT-01",
+      "informationCutoffUtc": "2025-06-21T02:00:00Z",
+      "domain": "DEBT",
+      "knownAtCutoff": [
+        "一审判决支付本金及逾期利息，2025 年 5 月终审维持。",
+        "只核这两案的本金到账，不计利息、迟延履行金或另案存款。"
+      ],
+      "cohort": "R",
+      "construction": {
+        "constructedQuestion": true,
+        "note": "历史资料切点用于练习；当前起盘不称历史原盘。"
+      },
+      "timeSemantics": {
+        "schemaVersion": "WOX_TimeSemantics_v1",
+        "askedAtUtc": "2025-06-21T02:00:00Z",
+        "judgmentAtUtc": "2025-06-21T02:00:00Z",
+        "windowStartUtc": "2025-06-21T02:00:00Z",
+        "windowEndUtc": "2025-07-21T15:59:59Z",
+        "eventDeadlineUtc": "2025-07-21T15:59:59Z",
+        "deadlineIsNotJudgmentAt": true
+      },
+      "questionType": "PUBLIC_RECORD_PRACTICE",
+      "cardId": "WOX-OPEN-DEBT-01::outcome",
+      "questionRevision": "OPEN-APP-20261111",
+      "practiceQuestion": "科远智慧所涉已生效判决中的 209,998,885.83 元本金，能否在 2025 年 7 月 21 日结束前实际收到？",
+      "originalQuestion": "科远智慧所涉已生效判决中的 209,998,885.83 元本金，能否在 2025 年 7 月 21 日结束前实际收到？",
+      "mode": "BINARY",
+      "layer": "target",
+      "answerType": "OCCURRENCE",
+      "targetType": "PRINCIPAL_IN_WINDOW",
+      "target": {
+        "predicate": "科远智慧所涉已生效判决中的 209,998,885.83 元本金，能否在 2025 年 7 月 21 日结束前实际收到？",
+        "window": {
+          "startUtc": "2025-06-21T02:00:00Z",
+          "endUtc": "2025-07-21T15:59:59Z"
+        }
+      },
+      "condition": "CURRENT_CAST",
+      "chartInput": null,
+      "machineAnswer": null,
+      "originType": "PUBLIC_RECORD_PRACTICE",
+      "practiceType": "JUDGMENT",
+      "judgmentOnly": true,
+      "excludedFromMethodAccuracy": true,
+      "scoringEligibility": "HUMAN_JUDGMENT_ONLY",
+      "judgmentEventKey": "public-event:WOX-OPEN-DEBT-01|PRINCIPAL_IN_WINDOW|2025-07-21T15:59:59Z",
+      "inputSources": [],
+      "label": {
+        "status": "RESOLVED",
+        "value": "YES",
+        "sourceRef": "https://static.cninfo.com.cn/finalpage/2025-07-22/1224237020.PDF",
+        "adjudicatedAtUtc": "2026-11-11T09:00:00Z",
+        "adjudicator": "WOX"
+      },
+      "labelBasis": "PUBLIC_RECORD_FACT",
+      "outcomeEvidence": {
+        "url": "https://static.cninfo.com.cn/finalpage/2025-07-22/1224237020.PDF",
+        "title": "结局原始资料",
+        "statement": "公司披露于 7 月 21 日收到法院划款，其中该两案本金为 209,998,885.83 元。"
+      },
+      "explanation": "公司披露于 7 月 21 日收到法院划款，其中该两案本金为 209,998,885.83 元。",
+      "spoilerFields": [
+        "label",
+        "outcomeEvidence",
+        "explanation"
+      ]
+    },
+    {
+      "caseId": "WOX-OPEN-EQUITY-01",
+      "episodeId": "public-event:WOX-OPEN-EQUITY-01",
+      "subjectRef": "public-subject:WOX-OPEN-EQUITY-01",
+      "eventRef": "public-event:WOX-OPEN-EQUITY-01",
+      "informationCutoffUtc": "2012-05-18T14:00:00Z",
+      "domain": "EQUITY",
+      "knownAtCutoff": [
+        "约定比较的是开盘集合成交价。38 美元是题设基准，不代表已有配售、可成交或实际回款。"
+      ],
+      "cohort": "R",
+      "construction": {
+        "constructedQuestion": true,
+        "note": "历史资料切点用于练习；当前起盘不称历史原盘。"
+      },
+      "timeSemantics": {
+        "schemaVersion": "WOX_TimeSemantics_v1",
+        "askedAtUtc": "2012-05-18T14:00:00Z",
+        "judgmentAtUtc": "2012-05-18T14:00:00Z",
+        "windowStartUtc": "2012-05-18T14:00:00Z",
+        "windowEndUtc": "2012-05-18T20:00:00Z",
+        "eventDeadlineUtc": "2012-05-18T20:00:00Z",
+        "deadlineIsNotJudgmentAt": true
+      },
+      "questionType": "PUBLIC_RECORD_PRACTICE",
+      "cardId": "WOX-OPEN-EQUITY-01::outcome",
+      "questionRevision": "OPEN-APP-20261111",
+      "practiceQuestion": "以题设每股 38 美元为比较基准，Facebook A 类股在 2012 年 5 月 18 日的纳斯达克首笔集合成交是否高于基准？",
+      "originalQuestion": "以题设每股 38 美元为比较基准，Facebook A 类股在 2012 年 5 月 18 日的纳斯达克首笔集合成交是否高于基准？",
+      "mode": "BINARY",
+      "layer": "target",
+      "answerType": "OCCURRENCE",
+      "targetType": "EQUITY_OPEN_ABOVE_REFERENCE",
+      "target": {
+        "predicate": "以题设每股 38 美元为比较基准，Facebook A 类股在 2012 年 5 月 18 日的纳斯达克首笔集合成交是否高于基准？",
+        "window": {
+          "startUtc": "2012-05-18T14:00:00Z",
+          "endUtc": "2012-05-18T20:00:00Z"
+        }
+      },
+      "condition": "CURRENT_CAST",
+      "chartInput": null,
+      "machineAnswer": null,
+      "originType": "PUBLIC_RECORD_PRACTICE",
+      "practiceType": "JUDGMENT",
+      "judgmentOnly": true,
+      "excludedFromMethodAccuracy": true,
+      "scoringEligibility": "HUMAN_JUDGMENT_ONLY",
+      "judgmentEventKey": "public-event:WOX-OPEN-EQUITY-01|EQUITY_OPEN_ABOVE_REFERENCE|2012-05-18T20:00:00Z",
+      "inputSources": [],
+      "label": {
+        "status": "RESOLVED",
+        "value": "YES",
+        "sourceRef": "https://listingcenter.nasdaq.com/assets/rulebook/nasdaq/filings/SR-NASDAQ-2012-090_Notice.pdf",
+        "adjudicatedAtUtc": "2026-11-11T09:00:00Z",
+        "adjudicator": "WOX"
+      },
+      "labelBasis": "PUBLIC_RECORD_FACT",
+      "outcomeEvidence": {
+        "url": "https://listingcenter.nasdaq.com/assets/rulebook/nasdaq/filings/SR-NASDAQ-2012-090_Notice.pdf",
+        "title": "结局原始资料",
+        "statement": "纳斯达克提交的记录列首笔集合成交价格为 42 美元；本题只比较两个价格。"
+      },
+      "explanation": "纳斯达克提交的记录列首笔集合成交价格为 42 美元；本题只比较两个价格。",
+      "spoilerFields": [
+        "label",
+        "outcomeEvidence",
+        "explanation"
+      ]
+    },
+    {
+      "caseId": "WOX-OPEN-MARKET-01",
+      "episodeId": "public-event:WOX-OPEN-MARKET-01",
+      "subjectRef": "public-subject:WOX-OPEN-MARKET-01",
+      "eventRef": "public-event:WOX-OPEN-MARKET-01",
+      "informationCutoffUtc": "2024-01-17T00:00:00Z",
+      "domain": "PREDICTION_MARKET",
+      "knownAtCutoff": [
+        "取题时点设为 2024 年 1 月。只核 NASA 年度记录，不按合约赔率、结算时间或投注收益计分。"
+      ],
+      "cohort": "R",
+      "construction": {
+        "constructedQuestion": true,
+        "note": "历史资料切点用于练习；当前起盘不称历史原盘。"
+      },
+      "timeSemantics": {
+        "schemaVersion": "WOX_TimeSemantics_v1",
+        "askedAtUtc": "2024-01-17T00:00:00Z",
+        "judgmentAtUtc": "2024-01-17T00:00:00Z",
+        "windowStartUtc": "2024-01-17T00:00:00Z",
+        "windowEndUtc": "2025-02-28T23:59:59Z",
+        "eventDeadlineUtc": "2025-02-28T23:59:59Z",
+        "deadlineIsNotJudgmentAt": true
+      },
+      "questionType": "PUBLIC_RECORD_PRACTICE",
+      "cardId": "WOX-OPEN-MARKET-01::outcome",
+      "questionRevision": "OPEN-APP-20261111",
+      "practiceQuestion": "按 NASA 首次发布的 2024 年全球地表温度年度分析，2024 年是否超过此前历年最高值？",
+      "originalQuestion": "按 NASA 首次发布的 2024 年全球地表温度年度分析，2024 年是否超过此前历年最高值？",
+      "mode": "BINARY",
+      "layer": "target",
+      "answerType": "OCCURRENCE",
+      "targetType": "PUBLIC_EVENT_NASA_ANNUAL_RECORD",
+      "target": {
+        "predicate": "按 NASA 首次发布的 2024 年全球地表温度年度分析，2024 年是否超过此前历年最高值？",
+        "window": {
+          "startUtc": "2024-01-17T00:00:00Z",
+          "endUtc": "2025-02-28T23:59:59Z"
+        }
+      },
+      "condition": "CURRENT_CAST",
+      "chartInput": null,
+      "machineAnswer": null,
+      "originType": "PUBLIC_RECORD_PRACTICE",
+      "practiceType": "JUDGMENT",
+      "judgmentOnly": true,
+      "excludedFromMethodAccuracy": true,
+      "scoringEligibility": "HUMAN_JUDGMENT_ONLY",
+      "judgmentEventKey": "public-event:WOX-OPEN-MARKET-01|PUBLIC_EVENT_NASA_ANNUAL_RECORD|2025-02-28T23:59:59Z",
+      "inputSources": [],
+      "label": {
+        "status": "RESOLVED",
+        "value": "YES",
+        "sourceRef": "https://www.nasa.gov/news-release/temperatures-rising-nasa-confirms-2024-warmest-year-on-record/",
+        "adjudicatedAtUtc": "2026-11-11T09:00:00Z",
+        "adjudicator": "WOX"
+      },
+      "labelBasis": "PUBLIC_RECORD_FACT",
+      "outcomeEvidence": {
+        "url": "https://www.nasa.gov/news-release/temperatures-rising-nasa-confirms-2024-warmest-year-on-record/",
+        "title": "结局原始资料",
+        "statement": "NASA 于 2025 年 1 月 10 日发布分析，2024 年是其观测记录中最暖的一年。"
+      },
+      "explanation": "NASA 于 2025 年 1 月 10 日发布分析，2024 年是其观测记录中最暖的一年。",
+      "spoilerFields": [
+        "label",
+        "outcomeEvidence",
+        "explanation"
+      ]
+    }
+  ]
+}

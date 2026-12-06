@@ -1,0 +1,30 @@
+name: 校一条出处 / Source correction
+description: 一个题号、一条来源、一处具体修改即可，无需整理完整案例
+title: "[校勘] "
+body:
+  - type: markdown
+    attributes:
+      value: "感谢一起复按。可用代称；请勿上传私人出生资料、备份或授权原件。没有再分发许可的材料只给定位与链接。 / Please omit private case records and personal data."
+  - type: input
+    id: location
+    attributes:
+      label: 题号或页面 / Case or page
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: 原内容与建议修改 / Current text and proposed correction
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: 依据 / Source
+      description: 书名、版本与页码，或公开链接与段落；不确定可写待核。
+    validations:
+      required: true
+  - type: input
+    id: credit
+    attributes:
+      label: 希望的署名 / Optional credit

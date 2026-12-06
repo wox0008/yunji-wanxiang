@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "引用具体案例请保留原题来源、事实出处、整理者与版本。"
+title: "云笈万象：经典科技企业研习案例"
+type: dataset
+authors:
+  - name: "WOX"
+version: "v3.3.0-launch.1"
+license: "CC-BY-SA-4.0"

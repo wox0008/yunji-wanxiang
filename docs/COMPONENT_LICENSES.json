@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "reviewedAtUtc": "2026-11-10T20:09:11.400Z",
+  "components": [
+    {
+      "component": "MrJelly/QiMenDunJia",
+      "commit": "bc39883e39311208586697e3e60138b1590429a6",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2026 Qi Men Dun Jia Contributors",
+      "path": "core/qimen-core.mjs",
+      "bundleSha256": "6bed2f1763b80ff88931b71db0b09cfc680b92a69931538abbc211df81257dac",
+      "licensePath": "vendor/QIMEN_UPSTREAM_LICENSE",
+      "licenseSha256": "ae0c1f2e60367238dc39d943dad15e55b645bb98d105f87239dd2229e1f94898",
+      "upstreamLicenseUrl": "https://raw.githubusercontent.com/MrJelly/QiMenDunJia/bc39883e39311208586697e3e60138b1590429a6/LICENSE",
+      "upstreamArchiveUrl": "https://codeload.github.com/MrJelly/QiMenDunJia/zip/bc39883e39311208586697e3e60138b1590429a6",
+      "retrievedArchiveSha256": "efa5e5df2591217ec034da75ab5464a41eb0ad145b81e2abe0c19fbe1b975db1",
+      "originalLocalNotice": "vendor/QIMEN_LICENSE",
+      "originalLocalNoticeSha256": "afb11426e09da40a1ae4f8fa17ddcc6b6a52d14df04c29bc5bcd06eb8730624d",
+      "bindingEvidence": "Existing Node reference binds this exact local bundle SHA-256 to the pinned commit; pinned repository archive and license retrieved independently",
+      "reviewedAtUtc": "2026-11-10T20:09:11.400Z",
+      "reproducibleBuild": "NOT_RERUN",
+      "note": "保留旧本地 2017 通知；新增固定提交 2026 上游 MIT 文本。历史参考中的归档哈希与本次 ZIP 是不同记录，未据此声称构建已复现。"
+    },
+    {
+      "component": "astronomy-engine",
+      "version": "2.1.19",
+      "license": "MIT",
+      "path": "vendor/astronomy-engine.browser.min.js",
+      "bundleSha256": "f41139a87941ea017ab902b954c9389fa27ea72083d7fab4971756d7769d14e6",
+      "licensePath": "LICENSES/Astronomy-Engine-MIT.txt",
+      "licenseSha256": "690dd98cb13ba4db77c6327deea852a816892bb9debbad5943405c66972f8023",
+      "upstreamLicenseUrl": "https://raw.githubusercontent.com/cosinekitty/astronomy/v2.1.19/LICENSE",
+      "upstreamArchiveUrl": "https://registry.npmjs.org/astronomy-engine/-/astronomy-engine-2.1.19.tgz",
+      "upstreamArchiveIntegrity": "sha512-8yWKNf7UeNbH458h3sAJ6ZgAjE5jTXp/mNNRFoC20j2SHwZIjAQeEsBB2Q3uCFRaTCCJRv33K2XhkhZQMXoX6w==",
+      "registryGitHead": "61dc07020aaa6885d2c7f688a4d82beaf6edb9ef",
+      "upstreamArchiveMember": "package/astronomy.browser.min.js",
+      "bindingEvidence": "The local browser bundle matches the pinned npm distribution and the local MIT text matches the upstream tag license byte for byte.",
+      "reviewedAtUtc": "2026-11-11T05:32:46Z"
+    },
+    {
+      "component": "iztro",
+      "version": "2.6.1",
+      "license": "MIT",
+      "path": "vendor/iztro-2.6.1.min.js",
+      "bundleSha256": "01258d870a672430cc02a7c2d958fd8083853ab1fecc6f412a0a855c331cee3b",
+      "licensePath": "vendor/IZTRO_LICENSE",
+      "licenseSha256": "e6c7b6e313cbda3135b41bccc66c98be132cb8319d0d465903d17e669e748b36",
+      "upstreamLicenseUrl": "https://raw.githubusercontent.com/SylarLong/iztro/v2.6.1/LICENSE",
+      "upstreamArchiveUrl": "https://registry.npmjs.org/iztro/-/iztro-2.6.1.tgz",
+      "upstreamArchiveIntegrity": "sha512-IvGE/xsiAgcFyePUYMA55K2SEtBb84kA4XzPJeSKOefrmoqGPDgi/yGVIeHp8FcfkCR1IIovhNpNDrxuamJKOQ==",
+      "registryGitHead": "ed41ed537a5037906fae659ae3268bc89482949d",
+      "upstreamArchiveMember": "package/dist/iztro.min.js",
+      "bindingEvidence": "The local browser bundle matches the pinned npm distribution and the local MIT text matches the upstream tag license byte for byte.",
+      "reviewedAtUtc": "2026-11-11T05:32:46Z",
+      "bundledNoticesPath": "vendor/IZTRO_BUNDLE_NOTICES.txt",
+      "bundledNoticesSha256": "bf84de5520f235be0b5983ccb0abc9cea7c9798d40fa8a5fb4f7c7bb06d2949e",
+      "bundledDependencies": [
+        {
+          "name": "dayjs",
+          "version": "1.11.10",
+          "license": "MIT",
+          "archiveUrl": "https://registry.npmjs.org/dayjs/-/dayjs-1.11.10.tgz",
+          "archiveIntegrity": "sha512-vjAczensTgRcqDERK0SR2XMwsF/tSvnvlv6VcF2GIhg6Sx4yOIt/irsr1RDJsKiIyBzJDpCoXiWWq28MqH2cnQ==",
+          "licenseMember": "package/LICENSE",
+          "licenseSha256": "5faab7526d055651be3aab769d58897be6bd91f3d39d137f25f12dba1b31d5dc",
+          "bundleSourceMatches": [
+            "dayjs.min.js"
+          ]
+        },
+        {
+          "name": "i18next",
+          "version": "23.5.1",
+          "license": "MIT",
+          "archiveUrl": "https://registry.npmjs.org/i18next/-/i18next-23.5.1.tgz",
+          "archiveIntegrity": "sha512-JelYzcaCoFDaa+Ysbfz2JsGAKkrHiMG6S61+HLBUEIPaF40WMwW9hCPymlQGrP+wWawKxKPuSuD71WZscCsWHg==",
+          "licenseMember": "package/LICENSE",
+          "licenseSha256": "a52b099c62f30d32e0773c3e2c36a80cf5521520639860d7d809ee62cee69a67",
+          "bundleSourceMatches": [
+            "dist/esm/i18next.js"
+          ]
+        },
+        {
+          "name": "lunar-lite",
+          "version": "0.2.8",
+          "license": "MIT",
+          "archiveUrl": "https://registry.npmjs.org/lunar-lite/-/lunar-lite-0.2.8.tgz",
+          "archiveIntegrity": "sha512-Y4tba4RaIFI0ikImJhgoEsyqtDE64lJIM3yFwRX01dbmagCDq7rNmpDQFrSFFy4WXeuywdRVFpIBoT1GGCEizw==",
+          "licenseMember": "package/LICENSE",
+          "licenseSha256": "21c79dc1c4df538c682573291f8824be1b1313e309a32f1e2367e3fd4c66d62a",
+          "bundleSourceMatches": [
+            "lib/index.js",
+            "lib/misc.js",
+            "lib/constants.js",
+            "lib/convertor.js",
+            "lib/ganzhi.js",
+            "lib/utils.js"
+          ]
+        },
+        {
+          "name": "lunar-typescript",
+          "version": "1.7.8",
+          "license": "MIT",
+          "archiveUrl": "https://registry.npmjs.org/lunar-typescript/-/lunar-typescript-1.7.8.tgz",
+          "archiveIntegrity": "sha512-i1rjc1eDHUF4k8NfpYxar3ZKtxyVHOGnR+yVTMS8jMy74ugq7KeHI+8T1XIvB3uojpBq6asywe7z25PmI3VLPw==",
+          "licenseMember": "package/LICENSE",
+          "licenseSha256": "097ec7989106eb9a27b6eff71dbaf1cd6bb04a9b35b6c94b54fff0829a041a8c",
+          "bundleSourceMatches": [
+            "dist/index.mjs"
+          ]
+        },
+        {
+          "name": "lunar-typescript",
+          "version": "1.8.6",
+          "license": "MIT",
+          "archiveUrl": "https://registry.npmjs.org/lunar-typescript/-/lunar-typescript-1.8.6.tgz",
+          "archiveIntegrity": "sha512-5Eo4T/cnuXfrgO4k5LCpOGHIUOuz5hCF/IfNv0T29WY2shR36Hiz+ecN9WjnUuxUKhql9gbOkPaQoqLFKtPRNA==",
+          "licenseMember": "package/LICENSE",
+          "licenseSha256": "097ec7989106eb9a27b6eff71dbaf1cd6bb04a9b35b6c94b54fff0829a041a8c",
+          "bundleSourceMatches": [
+            "lunar-lite/node_modules/lunar-typescript/dist/index.cjs"
+          ]
+        }
+      ]
+    }
+  ]
+}
